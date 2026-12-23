@@ -1,0 +1,37 @@
+﻿NHAL
+Supervivencia para 1 a 4 jugadores. Windows 10 u 11 de 64 bits.
+
+PARA JUGAR
+Con el instalador: ábrelo y sigue los pasos. Quedará un icono de Nhal en el escritorio.
+Con el .zip: descomprímelo en una carpeta (clic derecho > Extraer todo) y abre Nhal.exe.
+Si Windows muestra un aviso azul ("Windows protegió su PC"), es porque el juego no
+lleva firma de pago: pulsa "Más información" y luego "Ejecutar de todas formas".
+
+JUGAR JUNTOS POR INTERNET (cada uno en su casa)
+1. Todos instaláis Tailscale, gratis: https://tailscale.com/download
+   Cada uno entra con su propia cuenta y lo deja conectado mientras juega.
+2. Quien va a abrir la partida entra en https://login.tailscale.com/admin/machines,
+   busca su ordenador, abre el menú "..." > "Share" y copia el enlace de invitación.
+   Lo envía a sus amigos (uno a cada uno) y ellos lo aceptan.
+3. Quien abre la partida: empieza o continúa, pulsa Esc y "Abrir a la red local".
+   Salen una o varias direcciones: la de internet es la que empieza por 100.
+   Si Windows pregunta, permite el acceso.
+4. Los demás: "Unirse a una partida" y escriben esa dirección que empieza por 100.
+
+JUGAR JUNTOS EN LA MISMA CASA (mismo wifi o cable)
+Igual, pero sin Tailscale y con la otra dirección, por ejemplo 192.168.1.20.
+
+- Todos tienen que tener la misma copia del juego.
+- La partida se guarda en el ordenador de quien la abrió.
+
+CONTROLES
+Moverse: WASD o flechas      Correr: Mayúsculas    Saltar: Espacio    Agacharse: C
+Golpear: clic izquierdo      Golpe fuerte: clic derecho con un arma
+Comer, beber, curarse: clic derecho sin arma
+Usar, recoger, hablar: E     Mochila: Tab          Diario: J
+Colocar: F                   Construir: B (con un martillo en la mano)
+Mapa: M                      Guiarme al objetivo: H
+Bloquear: Q    Esquivar: X   Lanzar la lanza: G    Trotón: T          Pausa: Esc
+(Las teclas se pueden cambiar en los ajustes del juego. También vale un mando.)
+
+Los créditos de los modelos, texturas y sonidos están en CREDITOS.txt.

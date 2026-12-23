@@ -1,0 +1,3728 @@
+# Nhal: Español de España. Cada texto tiene el mismo identificador en todos los idiomas.
+# Para añadir otro idioma: copiar en.po, traducir los msgstr y apuntarlo en project.godot y en Ajustes.IDIOMAS.
+msgid ""
+msgstr ""
+"Language: es_ES\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# --- Comunes ---
+
+msgid "comun.volver"
+msgstr "Volver"
+
+msgid "comun.si"
+msgstr "sí"
+
+msgid "comun.no"
+msgstr "no"
+
+msgid "comun.o"
+msgstr "  o  "
+
+# --- Menú principal ---
+
+msgid "menu.lema"
+msgstr "Te estrellas en un planeta desconocido. Empiezas sin nada."
+
+msgid "menu.continuar_partida"
+msgstr "Continuar partida"
+
+msgid "menu.nueva_partida"
+msgstr "Nueva partida"
+
+msgid "menu.nueva_seguro"
+msgstr "Seguro: se perderá la partida guardada"
+
+msgid "menu.unirse"
+msgstr "Unirse a una partida"
+
+msgid "menu.guia"
+msgstr "Guía de supervivencia"
+
+msgid "menu.configuracion"
+msgstr "Configuración"
+
+msgid "menu.salir"
+msgstr "Salir"
+
+msgid "menu.cargando"
+msgstr "Generando el mundo…"
+
+# --- Unirse a una partida ---
+
+msgid "unirse.titulo"
+msgstr "Unirse"
+
+msgid "unirse.ayuda"
+msgstr "Escribe la dirección que ve el anfitrión en su pantalla de pausa.\nTenéis que estar en la misma red (mismo wifi o cable) o, por internet, en Tailscale."
+
+msgid "unirse.entrar"
+msgstr "Entrar"
+
+# --- Pausa ---
+
+msgid "pausa.titulo"
+msgstr "Pausa"
+
+msgid "pausa.continuar"
+msgstr "Continuar"
+
+msgid "pausa.guardar"
+msgstr "Guardar partida"
+
+msgid "pausa.guardada"
+msgstr "Partida guardada"
+
+msgid "pausa.no_guardada"
+msgstr "NO se ha podido guardar la partida"
+
+msgid "pausa.guiar"
+msgstr "Guiarme hasta el objetivo: %s"
+
+msgid "pausa.controles"
+msgstr "Controles"
+
+msgid "pausa.abrir_red"
+msgstr "Abrir a la red local"
+
+msgid "pausa.red_sin_direccion"
+msgstr "Abierta, pero este ordenador no parece estar en ninguna red"
+
+msgid "pausa.red_abierta"
+msgstr "Partida abierta. Los demás se unen con: %s"
+
+msgid "pausa.visita"
+msgstr "Estás de visita: tu partida no se toca. El final y las alforjas del trotón son cosa del anfitrión."
+
+msgid "pausa.al_menu"
+msgstr "Guardar y volver al menú principal"
+
+msgid "pausa.salir"
+msgstr "Guardar y salir del juego"
+
+# --- Configuración ---
+
+msgid "opciones.idioma"
+msgstr "Idioma / Language"
+
+msgid "opciones.sensibilidad"
+msgstr "Sensibilidad de la vista"
+
+msgid "opciones.calidad"
+msgstr "Calidad gráfica"
+
+msgid "opciones.calidad_ayuda"
+msgstr "Cuánto mundo se ve a lo lejos"
+
+msgid "opciones.baja"
+msgstr "Baja"
+
+msgid "opciones.media"
+msgstr "Media"
+
+msgid "opciones.alta"
+msgstr "Alta"
+
+msgid "opciones.contador"
+msgstr "Contador: %s"
+
+msgid "opciones.minimapa"
+msgstr "Minimapa: %s"
+
+msgid "opciones.fps"
+msgstr "%d imágenes/s"
+
+msgid "opciones.modo"
+msgstr "Modo de pantalla"
+
+msgid "opciones.ventana"
+msgstr "Ventana"
+
+msgid "opciones.sin_bordes"
+msgstr "Ventana sin bordes"
+
+msgid "opciones.completa"
+msgstr "Pantalla completa"
+
+msgid "opciones.resolucion"
+msgstr "Resolución"
+
+msgid "opciones.aplicar"
+msgstr "Aplicar pantalla"
+
+msgid "opciones.sonido"
+msgstr "Sonido"
+
+msgid "opciones.se_ve_bien"
+msgstr "¿Se ve bien?"
+
+msgid "opciones.cuenta"
+msgid_plural "opciones.cuenta"
+msgstr[0] "Si no confirmas, se volverá atrás en %d segundo."
+msgstr[1] "Si no confirmas, se volverá atrás en %d segundos."
+
+msgid "opciones.deshacer"
+msgstr "Volver a como estaba"
+
+msgid "opciones.mantener"
+msgstr "Mantener así"
+
+# --- Sonido ---
+
+msgid "sonido.Master"
+msgstr "Volumen general"
+
+msgid "sonido.Música"
+msgstr "Volumen de la música"
+
+msgid "sonido.Ambiente"
+msgstr "Volumen del ambiente"
+
+msgid "sonido.Efectos"
+msgstr "Volumen de los efectos"
+
+msgid "sonido.Criaturas"
+msgstr "Volumen de las criaturas"
+
+msgid "sonido.Interfaz"
+msgstr "Volumen de la interfaz"
+
+msgid "sonido.Diálogos"
+msgstr "Volumen de los diálogos"
+
+msgid "sonido.pitido"
+msgstr "Pitido de la flecha guía: %s"
+
+# --- Objetos ---
+
+msgid "objeto.rama"
+msgstr "Rama"
+
+msgid "objeto.piedra"
+msgstr "Piedra"
+
+msgid "objeto.fibra"
+msgstr "Fibra"
+
+msgid "objeto.madera"
+msgstr "Madera"
+
+msgid "objeto.cuerda"
+msgstr "Cuerda"
+
+msgid "objeto.hacha_piedra"
+msgstr "Hacha de piedra"
+
+msgid "objeto.pico_piedra"
+msgstr "Pico de piedra"
+
+msgid "objeto.lanza"
+msgstr "Lanza"
+
+msgid "objeto.sable"
+msgstr "Sable"
+
+msgid "objeto.hoguera"
+msgstr "Hoguera"
+
+msgid "objeto.mesa_trabajo"
+msgstr "Mesa de trabajo"
+
+msgid "objeto.martillo"
+msgstr "Martillo"
+
+msgid "objeto.martillo_hierro"
+msgstr "Martillo de hierro"
+
+msgid "objeto.martillo_tejedor"
+msgstr "Martillo tejedor"
+
+msgid "objeto.baya"
+msgstr "Bayas"
+
+msgid "objeto.seta"
+msgstr "Seta parda"
+
+msgid "objeto.seta_roja"
+msgstr "Seta roja"
+
+msgid "objeto.seta_asada"
+msgstr "Seta asada"
+
+msgid "objeto.compota"
+msgstr "Compota"
+
+msgid "objeto.cantimplora"
+msgstr "Cantimplora vacía"
+
+msgid "objeto.cantimplora_rio"
+msgstr "Agua sin hervir"
+
+msgid "objeto.cantimplora_hervida"
+msgstr "Agua hervida"
+
+msgid "objeto.venda"
+msgstr "Venda"
+
+msgid "objeto.ferula"
+msgstr "Férula"
+
+msgid "objeto.unguento"
+msgstr "Ungüento"
+
+msgid "objeto.antiseptico"
+msgstr "Antiséptico"
+
+msgid "objeto.purgante"
+msgstr "Purgante"
+
+msgid "objeto.carbon"
+msgstr "Carbón vegetal"
+
+msgid "objeto.cama"
+msgstr "Cama"
+
+msgid "objeto.carne_cruda"
+msgstr "Carne cruda"
+
+msgid "objeto.carne_asada"
+msgstr "Carne asada"
+
+msgid "objeto.cuero"
+msgstr "Cuero"
+
+msgid "objeto.hueso"
+msgstr "Hueso"
+
+msgid "objeto.concha_guardian"
+msgstr "Concha del guardián"
+
+msgid "objeto.lanza_hueso"
+msgstr "Lanza de hueso"
+
+msgid "objeto.lanza_concha"
+msgstr "Lanza de concha"
+
+msgid "objeto.mochila_cuero"
+msgstr "Mochila de cuero"
+
+msgid "objeto.corteza"
+msgstr "Corteza amarga"
+
+msgid "objeto.infusion"
+msgstr "Infusión amarga"
+
+msgid "objeto.corazon_ahogado"
+msgstr "Corazón del Ahogado"
+
+msgid "objeto.hierro"
+msgstr "Mineral de hierro"
+
+msgid "objeto.cristal"
+msgstr "Cristal"
+
+msgid "objeto.abrigo"
+msgstr "Abrigo de cuero"
+
+msgid "objeto.lanza_hierro"
+msgstr "Lanza de hierro"
+
+msgid "objeto.corazon_gorm"
+msgstr "Corazón de Gorm"
+
+msgid "objeto.vidrio"
+msgstr "Vidrio de duna"
+
+msgid "objeto.savia_fosil"
+msgstr "Savia fósil"
+
+msgid "objeto.turbante"
+msgstr "Turbante"
+
+msgid "objeto.lanza_vidrio"
+msgstr "Lanza de vidrio"
+
+msgid "objeto.corazon_espejismo"
+msgstr "Corazón del Espejismo"
+
+msgid "objeto.hielo_eterno"
+msgstr "Hielo eterno"
+
+msgid "objeto.aleacion"
+msgstr "Aleación tejedora"
+
+msgid "objeto.capa_pieles"
+msgstr "Capa de pieles"
+
+msgid "objeto.lanza_tejedora"
+msgstr "Lanza tejedora"
+
+msgid "objeto.cofre"
+msgstr "Cofre"
+
+msgid "objeto.tela"
+msgstr "Tela de fibra"
+
+msgid "objeto.camisa_fibra"
+msgstr "Camisa de fibra"
+
+msgid "objeto.pantalon_fibra"
+msgstr "Pantalón de fibra"
+
+msgid "objeto.sandalias_fibra"
+msgstr "Sandalias trenzadas"
+
+msgid "objeto.mitones_fibra"
+msgstr "Mitones de fibra"
+
+msgid "objeto.capucha_piel"
+msgstr "Capucha de piel"
+
+msgid "objeto.chaleco_piel"
+msgstr "Chaleco de piel"
+
+msgid "objeto.pantalon_piel"
+msgstr "Pantalón de piel"
+
+msgid "objeto.botas_piel"
+msgstr "Botas de piel"
+
+msgid "objeto.guantes_piel"
+msgstr "Guantes de piel"
+
+msgid "objeto.cinturon_bolsas"
+msgstr "Cinturón con bolsas"
+
+msgid "objeto.cuero_curtido"
+msgstr "Cuero curtido"
+
+msgid "objeto.casco_cuero"
+msgstr "Casco de cuero"
+
+msgid "objeto.peto_cuero"
+msgstr "Peto de cuero"
+
+msgid "objeto.pantalon_curtido"
+msgstr "Pantalón reforzado"
+
+msgid "objeto.botas_curtidas"
+msgstr "Botas de cuero curtido"
+
+msgid "objeto.guantes_curtidos"
+msgstr "Guantes con brazal"
+
+msgid "objeto.sombrero_velo"
+msgstr "Sombrero de velo"
+
+msgid "objeto.tunica_desierto"
+msgstr "Túnica del desierto"
+
+msgid "objeto.botas_duna"
+msgstr "Botas de duna"
+
+msgid "objeto.gafas_vidrio"
+msgstr "Gafas de vidrio"
+
+msgid "objeto.gorro_cumbres"
+msgstr "Gorro de las Cumbres"
+
+msgid "objeto.parka_cumbres"
+msgstr "Parka de las Cumbres"
+
+msgid "objeto.pantalon_cumbres"
+msgstr "Pantalón de las Cumbres"
+
+msgid "objeto.botas_cumbres"
+msgstr "Botas de las Cumbres"
+
+msgid "objeto.guantes_cumbres"
+msgstr "Guantes de las Cumbres"
+
+msgid "objeto.yelmo_tejedor"
+msgstr "Yelmo tejedor"
+
+msgid "objeto.coraza_tejedora"
+msgstr "Coraza tejedora"
+
+msgid "objeto.perneras_tejedoras"
+msgstr "Perneras tejedoras"
+
+msgid "objeto.botas_tejedoras"
+msgstr "Botas tejedoras"
+
+msgid "objeto.guantes_tejedores"
+msgstr "Guantes tejedores"
+
+msgid "objeto.manto_tejedor"
+msgstr "Manto tejedor"
+
+msgid "objeto.nucleo_tejedor"
+msgstr "Núcleo tejedor"
+
+# --- Piezas de construcción ---
+
+msgid "pieza.cimiento"
+msgstr "Cimiento"
+
+msgid "pieza.suelo"
+msgstr "Suelo"
+
+msgid "pieza.pared"
+msgstr "Pared"
+
+msgid "pieza.pared_puerta"
+msgstr "Pared con puerta"
+
+msgid "pieza.pared_ventana"
+msgstr "Pared con ventana"
+
+msgid "pieza.techo"
+msgstr "Techo"
+
+msgid "pieza.columna"
+msgstr "Columna"
+
+msgid "pieza.valla"
+msgstr "Valla"
+
+msgid "pieza.pared_baja"
+msgstr "Pared baja"
+
+msgid "pieza.hastial"
+msgstr "Pared en pico"
+
+msgid "pieza.tejado"
+msgstr "Tejado inclinado"
+
+msgid "pieza.escalera"
+msgstr "Escalera"
+
+msgid "pieza.viga"
+msgstr "Viga"
+
+msgid "pieza.valla_puerta"
+msgstr "Valla con puerta"
+
+msgid "pieza.banco"
+msgstr "Banco"
+
+msgid "pieza.mesa_comer"
+msgstr "Mesa pequeña"
+
+msgid "pieza.estanteria"
+msgstr "Estantería"
+
+msgid "pieza.farol"
+msgstr "Farol"
+
+msgid "pieza.maceta"
+msgstr "Maceta"
+
+msgid "pieza.pared_cristal"
+msgstr "Pared de vidrio"
+
+msgid "pieza.luz_tejedora"
+msgstr "Luz tejedora"
+
+msgid "pieza.porton"
+msgstr "Pared con portón"
+
+msgid "pieza.silla"
+msgstr "Silla"
+
+msgid "pieza.mesa_redonda"
+msgstr "Mesa redonda"
+
+msgid "pieza.barril"
+msgstr "Barril"
+
+msgid "pieza.caja"
+msgstr "Caja de madera"
+
+msgid "pieza.comoda"
+msgstr "Cómoda"
+
+msgid "pieza.libreria"
+msgstr "Librería"
+
+msgid "pieza.reloj"
+msgstr "Reloj de pie"
+
+msgid "pieza.cuadro"
+msgstr "Cuadro"
+
+msgid "pieza.espejo"
+msgstr "Espejo"
+
+msgid "pieza.planta"
+msgstr "Planta"
+
+msgid "pieza.estatua"
+msgstr "Estatua"
+
+msgid "pieza.lampara_techo"
+msgstr "Lámpara de techo"
+
+msgid "pieza.aplique"
+msgstr "Lámpara de pared"
+
+msgid "pieza.ventanal_puerta"
+msgstr "Ventanal con puerta"
+
+msgid "pieza.barandilla"
+msgstr "Barandilla de vidrio"
+
+msgid "pieza.sofa"
+msgstr "Sofá"
+
+msgid "pieza.butaca"
+msgstr "Butaca"
+
+msgid "pieza.mesa_centro"
+msgstr "Mesa de centro"
+
+msgid "pieza.aparador"
+msgstr "Aparador"
+
+msgid "pieza.silla_comedor"
+msgstr "Silla de comedor"
+
+msgid "pieza.mesa_larga"
+msgstr "Mesa de comedor"
+
+msgid "pieza.mesita"
+msgstr "Mesita"
+
+msgid "pieza.taburete"
+msgstr "Taburete alto"
+
+msgid "pieza.cama_grande"
+msgstr "Cama grande"
+
+msgid "pieza.lampara_moderna"
+msgstr "Lámpara de globo"
+
+msgid "pieza.escritorio"
+msgstr "Escritorio"
+
+msgid "pieza.planta_grande"
+msgstr "Planta grande"
+
+msgid "pieza.chimenea"
+msgstr "Chimenea"
+
+msgid "pieza.encimera"
+msgstr "Encimera"
+
+msgid "pieza.fregadero"
+msgstr "Fregadero"
+
+msgid "pieza.cocina"
+msgstr "Cocina"
+
+msgid "pieza.banera"
+msgstr "Bañera"
+
+msgid "pieza.lavabo"
+msgstr "Lavabo con espejo"
+
+msgid "pieza.pared_lisa"
+msgstr "Pared blanca"
+
+msgid "pieza.alfombra"
+msgstr "Alfombra"
+
+msgid "pieza.inodoro"
+msgstr "Inodoro"
+
+msgid "pieza.nevera"
+msgstr "Nevera"
+
+msgid "pieza.cofre"
+msgstr "Cofre"
+
+msgid "pieza.mesa_trabajo"
+msgstr "Mesa de trabajo"
+
+msgid "pieza.cama"
+msgstr "Cama"
+
+msgid "pieza.hoguera"
+msgstr "Hoguera"
+
+msgid "pieza_info.cimiento"
+msgstr "Se apoya en el terreno y lo aguanta todo. Empieza siempre por aquí."
+
+msgid "pieza_info.suelo"
+msgstr "Une cimientos o hace otro piso encima de las paredes y columnas."
+
+msgid "pieza_info.pared"
+msgstr "Va en el borde de un cimiento o suelo, y sostiene lo de arriba."
+
+msgid "pieza_info.pared_puerta"
+msgstr "Con una puerta que se abre y se cierra. Gírala para cambiar el lado de la bisagra."
+
+msgid "pieza_info.pared_ventana"
+msgstr "Con un hueco para mirar fuera."
+
+msgid "pieza_info.techo"
+msgstr "Protege de la lluvia, a ti y a la madera de debajo."
+
+msgid "pieza_info.columna"
+msgstr "Va en una esquina y sostiene suelos y techos sin cerrar el paso."
+
+msgid "pieza_info.valla"
+msgstr "Se clava en el suelo, sin cimiento. No sostiene nada."
+
+msgid "pieza_info.pared_baja"
+msgstr "A media altura: para balcones y barandillas. No sostiene nada encima."
+
+msgid "pieza_info.hastial"
+msgstr "Cierra el hueco que queda bajo un tejado inclinado. Gírala para cambiar el lado alto."
+
+msgid "pieza_info.tejado"
+msgstr "Sube hacia donde miras. Dos enfrentados hacen un tejado a dos aguas."
+
+msgid "pieza_info.escalera"
+msgstr "Sube un piso hacia donde miras. Va sobre un cimiento o suelo: deja sitio delante para subir y el hueco de arriba abierto."
+
+msgid "pieza_info.viga"
+msgstr "Sale de una columna, una pared u otra viga, y deja poner suelos y techos más lejos."
+
+msgid "pieza_info.valla_puerta"
+msgstr "Para entrar y salir del cercado de tus animales."
+
+msgid "pieza_info.banco"
+msgstr "Va sobre un cimiento o suelo."
+
+msgid "pieza_info.mesa_comer"
+msgstr "Va sobre un cimiento o suelo. No sirve para fabricar."
+
+msgid "pieza_info.estanteria"
+msgstr "Solo adorna: para guardar cosas, pon un cofre."
+
+msgid "pieza_info.farol"
+msgstr "Da luz, pero no calor."
+
+msgid "pieza_info.maceta"
+msgstr "Un poco de verde para dentro de casa."
+
+msgid "pieza_info.pared_cristal"
+msgstr "Un marco de metal con vidrio de duna: deja pasar la luz y aguanta como las demás."
+
+msgid "pieza_info.luz_tejedora"
+msgstr "Un cristal que flota y alumbra el doble que un farol."
+
+msgid "pieza_info.porton"
+msgstr "Un portón de dos hojas, el doble de ancho que una puerta. Se abren a la vez."
+
+msgid "pieza_info.silla"
+msgstr "Va sobre un cimiento o suelo."
+
+msgid "pieza_info.mesa_redonda"
+msgstr "Va sobre un cimiento o suelo. No sirve para fabricar."
+
+msgid "pieza_info.barril"
+msgstr "Solo adorna: para guardar cosas, pon un cofre."
+
+msgid "pieza_info.caja"
+msgstr "Solo adorna: para guardar cosas, pon un cofre."
+
+msgid "pieza_info.comoda"
+msgstr "Solo adorna: para guardar cosas, pon un cofre."
+
+msgid "pieza_info.libreria"
+msgstr "Alta y ancha. Ponla de espaldas a una pared."
+
+msgid "pieza_info.reloj"
+msgstr "Solo adorna: siempre marca la misma hora."
+
+msgid "pieza_info.cuadro"
+msgstr "Ponlo en la casilla pegada a una pared, girado de espaldas a ella."
+
+msgid "pieza_info.espejo"
+msgstr "Ponlo en la casilla pegada a una pared, girado de espaldas a ella."
+
+msgid "pieza_info.planta"
+msgstr "En su tiesto. No hay que regarla."
+
+msgid "pieza_info.estatua"
+msgstr "Para la entrada o el jardín."
+
+msgid "pieza_info.lampara_techo"
+msgstr "Cuelga a la altura del techo y da luz, pero no calor."
+
+msgid "pieza_info.aplique"
+msgstr "Ponla en la casilla pegada a una pared, girada de espaldas a ella. Da luz, pero no calor."
+
+msgid "pieza_info.ventanal_puerta"
+msgstr "Una pared de vidrio con una puerta que se abre y se cierra."
+
+msgid "pieza_info.barandilla"
+msgstr "Para balcones y escaleras. No sostiene nada encima."
+
+msgid "pieza_info.sofa"
+msgstr "Adorna, y ocupa algo más de una casilla: deja sitio a los lados."
+
+msgid "pieza_info.butaca"
+msgstr "Va sobre un cimiento o suelo."
+
+msgid "pieza_info.mesa_centro"
+msgstr "Adorna, y ocupa algo más de una casilla: deja sitio a los lados."
+
+msgid "pieza_info.aparador"
+msgstr "Adorna, y ocupa algo más de una casilla: deja sitio a los lados."
+
+msgid "pieza_info.silla_comedor"
+msgstr "Va sobre un cimiento o suelo."
+
+msgid "pieza_info.mesa_larga"
+msgstr "Adorna, y ocupa algo más de una casilla: deja sitio a los lados. Caben seis sillas."
+
+msgid "pieza_info.mesita"
+msgstr "Para el lado de la cama o del sofá."
+
+msgid "pieza_info.taburete"
+msgstr "Para la isla de la cocina."
+
+msgid "pieza_info.cama_grande"
+msgstr "Bajo techo, sirve para dormir y despertar en ella, como la otra cama. Deja sitio a los lados."
+
+msgid "pieza_info.lampara_moderna"
+msgstr "Cuelga a la altura del techo y da luz, pero no calor."
+
+msgid "pieza_info.escritorio"
+msgstr "Adorna, y ocupa algo más de una casilla: deja sitio a los lados."
+
+msgid "pieza_info.planta_grande"
+msgstr "En su tiesto. No hay que regarla."
+
+msgid "pieza_info.chimenea"
+msgstr "De obra, hasta el techo. Da luz, pero no calor. Ponla de espaldas a una pared, con sitio a los lados."
+
+msgid "pieza_info.encimera"
+msgstr "Pon varias en fila. No sirve para fabricar."
+
+msgid "pieza_info.fregadero"
+msgstr "Va en fila con las encimeras. No da agua."
+
+msgid "pieza_info.cocina"
+msgstr "Solo adorna: para cocinar hace falta una hoguera."
+
+msgid "pieza_info.banera"
+msgstr "De obra, con azulejos. Solo adorna. Deja sitio a los lados."
+
+msgid "pieza_info.lavabo"
+msgstr "Ponlo de espaldas a una pared. No da agua."
+
+msgid "pieza_info.pared_lisa"
+msgstr "Lisa y clara, para separar habitaciones. Sostiene lo mismo que una pared de piedra."
+
+msgid "pieza_info.alfombra"
+msgstr "Se pueden poner muebles encima, en las casillas de al lado."
+
+msgid "pieza_info.inodoro"
+msgstr "Ponlo de espaldas a una pared. Solo adorna."
+
+msgid "pieza_info.nevera"
+msgstr "Solo adorna: no guarda ni conserva la comida."
+
+msgid "pieza_info.cofre"
+msgstr "Guarda 20 montones de cosas."
+
+msgid "pieza_info.mesa_trabajo"
+msgstr "Para fabricar herramientas y armas cerca de ella."
+
+msgid "pieza_info.cama"
+msgstr "Bajo techo, sirve para dormir, guardar la partida y despertar en ella."
+
+msgid "pieza_info.hoguera"
+msgstr "Da calor y luz, y sirve para cocinar."
+
+# --- Grupos de piezas ---
+
+msgid "grupo.base"
+msgstr "Base"
+
+msgid "grupo.paredes"
+msgstr "Paredes"
+
+msgid "grupo.techos"
+msgstr "Techos y soportes"
+
+msgid "grupo.decoracion"
+msgstr "Decoración"
+
+msgid "grupo.cocina"
+msgstr "Cocina y baño"
+
+msgid "grupo.trabajo"
+msgstr "Almacenamiento y trabajo"
+
+# --- Materiales: dentro de una frase y en el menú ---
+
+msgid "material.madera"
+msgstr "madera"
+
+msgid "material.piedra"
+msgstr "piedra"
+
+msgid "material.hierro"
+msgstr "hierro"
+
+msgid "material.tejedor"
+msgstr "aleación tejedora"
+
+msgid "material_menu.madera"
+msgstr "Madera"
+
+msgid "material_menu.piedra"
+msgstr "Piedra"
+
+msgid "material_menu.hierro"
+msgstr "Hierro"
+
+msgid "material_menu.tejedor"
+msgstr "Aleación"
+
+# --- Formato: cómo se escriben los nombres y los números ---
+
+msgid "formato.nombres"
+msgstr "aa"
+
+msgid "formato.decimal"
+msgstr ","
+
+msgid "formato.por_ciento"
+msgstr " %"
+
+msgid "formato.cantidad_de"
+msgstr "%d de %s"
+
+msgid "comun.y"
+msgstr " y "
+
+msgid "comun.o_lista"
+msgstr " o "
+
+msgid "comun.nada"
+msgstr "nada"
+
+# --- Ropa: lo que hace, dónde va y sus tintes ---
+
+msgid "efecto.frio"
+msgstr "Abriga"
+
+msgid "efecto.sol"
+msgstr "Contra el sol"
+
+msgid "efecto.lluvia"
+msgstr "Contra la lluvia"
+
+msgid "efecto.golpes"
+msgstr "Contra los golpes"
+
+msgid "efecto.insectos"
+msgstr "Contra insectos"
+
+msgid "efecto.arena"
+msgstr "Contra la arena"
+
+msgid "efecto.carga"
+msgstr "Carga"
+
+msgid "efecto.aguante"
+msgstr "Aguante más rápido"
+
+msgid "efecto.caidas"
+msgstr "Contra caídas"
+
+msgid "efecto.luz"
+msgstr "Alumbra"
+
+msgid "hueco.cabeza"
+msgstr "cabeza"
+
+msgid "hueco.torso"
+msgstr "torso"
+
+msgid "hueco.piernas"
+msgstr "piernas"
+
+msgid "hueco.pies"
+msgstr "pies"
+
+msgid "hueco.manos"
+msgstr "manos"
+
+msgid "hueco.espalda"
+msgstr "espalda"
+
+msgid "hueco.accesorio"
+msgstr "accesorio"
+
+msgid "tinte.rojo"
+msgstr "rojo"
+
+msgid "tinte.ocre"
+msgstr "ocre"
+
+msgid "tinte.verde"
+msgstr "verde"
+
+msgid "tinte.azul"
+msgstr "azul"
+
+msgid "tinte.morado"
+msgstr "morado"
+
+msgid "tinte.blanco"
+msgstr "blanco"
+
+msgid "tinte.negro"
+msgstr "negro"
+
+# --- Fabricación ---
+
+msgid "estacion.manos"
+msgstr "con las manos"
+
+msgid "estacion.mesa"
+msgstr "mesa de trabajo"
+
+msgid "estacion.hoguera"
+msgstr "hoguera"
+
+msgid "fabricar.junto_a"
+msgstr "Necesitas estar junto a: %s"
+
+msgid "fabricar.faltan"
+msgstr "Faltan: %s"
+
+msgid "fabricar.no_cabe"
+msgstr "No cabe el resultado: libera sitio o peso"
+
+msgid "fabricar.hecho"
+msgstr "Fabricas: %s"
+
+msgid "fabricar.hecho_ropa"
+msgstr "Fabricas: %s. Póntelo en la mochila con {segundo}"
+
+# --- Construcción: por qué no se puede ---
+
+msgid "obra.en_agua"
+msgstr "No se puede construir en el agua"
+
+msgid "obra.sobresale"
+msgstr "El terreno sobresale: busca un sitio más llano"
+
+msgid "obra.desigual"
+msgstr "El terreno es demasiado desigual"
+
+msgid "obra.no_encaja"
+msgstr "No encaja: las alturas no coinciden"
+
+msgid "obra.no_se_sostiene"
+msgstr "No se sostendría: apóyala en algo más firme"
+
+msgid "obra.sin_sitio"
+msgstr "No hay dónde colocarla: apunta a un cimiento o al suelo"
+
+msgid "obra.lejos"
+msgstr "Está demasiado lejos"
+
+msgid "obra.ocupado"
+msgstr "Ya hay algo ahí"
+
+msgid "obra.aqui_no"
+msgstr "Aquí no se puede colocar"
+
+msgid "obra.falta_martillo"
+msgstr "Para usar {material} hace falta el {martillo} en la mano"
+
+msgid "obra.por_descubrir"
+msgstr "La descubrirás al llevar encima: %s"
+
+msgid "obra.solo_de"
+msgstr "Solo se hace de %s"
+
+msgid "obra.faltan"
+msgstr "Faltan %s"
+
+msgid "obra.sin_receta"
+msgstr "Aún no conoces esa receta"
+
+# --- Indicadores de la partida ---
+
+msgid "barra.salud"
+msgstr "Salud"
+
+msgid "barra.hambre"
+msgstr "Hambre"
+
+msgid "barra.sed"
+msgstr "Sed"
+
+msgid "barra.calor"
+msgstr "Calor"
+
+msgid "barra.sueno"
+msgstr "Sueño"
+
+msgid "barra.aguante"
+msgstr "Aguante"
+
+msgid "pantalla.clic_para_mirar"
+msgstr "Haz clic para mirar con el ratón (Esc para la pausa)"
+
+msgid "pantalla.viento"
+msgstr "Viento hacia el %s"
+
+msgid "tiempo.despejado"
+msgstr "Despejado"
+
+msgid "tiempo.tormenta_arena"
+msgstr "Tormenta de arena"
+
+msgid "tiempo.llovizna"
+msgstr "Llovizna"
+
+msgid "tiempo.lluvia"
+msgstr "Lluvia"
+
+msgid "rumbo.este"
+msgstr "este"
+
+msgid "rumbo.sureste"
+msgstr "sureste"
+
+msgid "rumbo.sur"
+msgstr "sur"
+
+msgid "rumbo.suroeste"
+msgstr "suroeste"
+
+msgid "rumbo.oeste"
+msgstr "oeste"
+
+msgid "rumbo.noroeste"
+msgstr "noroeste"
+
+msgid "rumbo.norte"
+msgstr "norte"
+
+msgid "rumbo.noreste"
+msgstr "noreste"
+
+# --- Flecha guía ---
+
+msgid "guia.sin_sitio"
+msgstr "Sin flecha, no hay un sitio fijo: %s"
+
+msgid "guia.llegado"
+msgstr "Has llegado"
+
+msgid "guia.llegado_y"
+msgstr "Has llegado. %s"
+
+msgid "guia.tus_cosas"
+msgstr "Tus cosas: %d m"
+
+msgid "guia.rodeo"
+msgstr "  (dando un rodeo)"
+
+msgid "guia.arriba"
+msgstr "  (más arriba)"
+
+msgid "guia.abajo"
+msgstr "  (más abajo)"
+
+msgid "guia.activada"
+msgstr "Flecha guía activada ({guiar} la quita)"
+
+msgid "guia.desactivada"
+msgstr "Flecha guía desactivada"
+
+# --- Mapa: clases de sitio ---
+
+msgid "mapa.objetivo"
+msgstr "Tu objetivo"
+
+msgid "mapa.campamento"
+msgstr "Campamento"
+
+msgid "mapa.refugio"
+msgstr "Cama o refugio"
+
+msgid "mapa.cofre"
+msgstr "Cofre"
+
+msgid "mapa.ruina"
+msgstr "Ruina antigua"
+
+msgid "mapa.cueva"
+msgstr "Cueva o entrada"
+
+msgid "mapa.recurso"
+msgstr "Recursos"
+
+msgid "mapa.peligro"
+msgstr "Zona peligrosa"
+
+msgid "mapa.especial"
+msgstr "Hallazgo"
+
+msgid "mapa.tumba"
+msgstr "Tus cosas"
+
+msgid "mapa.mia_punto"
+msgstr "Punto"
+
+msgid "mapa.mia_base"
+msgstr "Base"
+
+msgid "mapa.mia_botin"
+msgstr "Recurso"
+
+msgid "mapa.mia_cuidado"
+msgstr "Peligro"
+
+msgid "mapa.tu_marca"
+msgstr "Tu marca"
+
+# --- Mapa: sitios ---
+
+msgid "sitio.consola"
+msgstr "La cápsula y MERA"
+
+msgid "sitio.imani"
+msgstr "Campamento de Imani"
+
+msgid "sitio.sable"
+msgstr "Sable"
+
+msgid "sitio.teo"
+msgstr "Refugio de Teo"
+
+msgid "sitio.reunion"
+msgstr "Campamento de las cumbres"
+
+msgid "sitio.ruina"
+msgstr "Ruina dormida"
+
+msgid "sitio.nodo"
+msgstr "Nodo del pantano"
+
+msgid "sitio.nodo2"
+msgstr "Nodo de las montañas"
+
+msgid "sitio.nodo3"
+msgstr "Nodo del desierto"
+
+msgid "sitio.estela"
+msgstr "Estela"
+
+msgid "sitio.voz"
+msgstr "Piedra que zumba"
+
+msgid "sitio.diario"
+msgstr "Diario abandonado"
+
+msgid "sitio.pieza"
+msgstr "Pieza de la nave"
+
+msgid "sitio.cumbre"
+msgstr "Sello: entrada al Corazón"
+
+msgid "sitio.vetas"
+msgstr "Vetas de hierro y cristal"
+
+msgid "sitio.pantano"
+msgstr "Pantano del Velo"
+
+msgid "sitio.guarida"
+msgstr "Guarida del guardián"
+
+msgid "sitio.tumba"
+msgstr "Tus cosas: donde caíste"
+
+# --- Mapa: la pantalla ---
+
+msgid "mapa.titulo"
+msgstr "Mapa de Nhal"
+
+msgid "mapa.tus_marcas"
+msgstr "Tus marcas"
+
+msgid "mapa.nombre"
+msgstr "Nombre (opcional)"
+
+msgid "mapa.ayuda_marcas"
+msgstr "{pulsar}: poner\n{segundo}: quitar"
+
+msgid "mapa.teclas"
+msgstr "{mapa} o {atras}: cerrar   ·   {acercar}: acercar y alejar"
+
+# --- Mochila ---
+
+msgid "mochila.titulo"
+msgstr "Mochila"
+
+msgid "mochila.puesto"
+msgstr "Llevas puesto"
+
+msgid "mochila.cofre"
+msgstr "Cofre"
+
+msgid "mochila.fabricar"
+msgstr "Fabricar"
+
+msgid "mochila.personaje"
+msgstr "Personaje"
+
+msgid "mochila.peso"
+msgstr "Peso %s / %s kg"
+
+msgid "mochila.sin_recetas"
+msgstr "Aún no conoces ninguna receta. Recoge materiales para descubrirlas."
+
+msgid "mochila.no_va_ahi"
+msgstr "Eso no va en ese hueco"
+
+msgid "mochila.pasarias_peso"
+msgstr "No cabe: te pasarías de peso"
+
+msgid "mochila.no_cabe"
+msgstr "No cabe: sin sitio o con demasiado peso"
+
+msgid "mochila.no_cambiar"
+msgstr "No puedes cambiártelo: libera sitio o peso"
+
+msgid "mochila.ayuda"
+msgstr "{arrastrar} para mover y apilar. {tirar} tira al suelo lo que señalas. {segundo} sobre una prenda: te la pones o te la quitas. {pulsar} en una puesta: la tiñes. La primera fila es la barra rápida ({la_barra}). {colocar} coloca lo que llevas en la mano. {construir} activa el modo construir si llevas un martillo. {fuerte} come, bebe o cura con lo que llevas en la mano; con un arma, da un golpe fuerte."
+
+msgid "mochila.ayuda_cofre"
+msgstr "{arrastrar} para mover y apilar. {tirar} tira al suelo lo que señalas, {pasar} la pasa al cofre o a la mochila. {segundo} sobre una prenda: te la pones o te la quitas. {pulsar} en una puesta: la tiñes. La primera fila es la barra rápida ({la_barra}). {colocar} coloca lo que llevas en la mano. {construir} activa el modo construir si llevas un martillo. {fuerte} come, bebe o cura con lo que llevas en la mano; con un arma, da un golpe fuerte."
+
+# --- Ropa: la ficha y el personaje ---
+
+msgid "ropa.va_en"
+msgstr "Va en: %s"
+
+msgid "ropa.mejor"
+msgstr "mejor"
+
+msgid "ropa.peor"
+msgstr "peor"
+
+msgid "ropa.la_llevas"
+msgstr "La llevas puesta"
+
+msgid "ropa.ahora_llevas"
+msgstr "Ahora ahí llevas: %s"
+
+msgid "ropa.tenida"
+msgstr "Teñida de %s"
+
+msgid "ropa.girar"
+msgstr "Arrastra para girar"
+
+msgid "ropa.toda"
+msgstr "Toda tu ropa junta"
+
+msgid "ropa.ponte"
+msgstr "Ponte una prenda para teñirla."
+
+msgid "ropa.tenir"
+msgstr "Teñir: %s"
+
+msgid "ropa.quitar_tinte"
+msgstr "Quitar el tinte: gratis"
+
+msgid "ropa.tinte_cuesta"
+msgstr "{tinte}: {n} de {de} (tienes {tienes})"
+
+msgid "ropa.no_tenible"
+msgstr "Eso no coge el tinte"
+
+msgid "ropa.ya_ese_color"
+msgstr "Ya es de ese color"
+
+msgid "ropa.falta_tinte"
+msgstr "Te falta: {n} de {de}"
+
+msgid "ropa.calor_hielo"
+msgstr "Aquí y ahora tu calor irá a %d de 100: te congelarás. Abrígate o enciende un fuego."
+
+msgid "ropa.calor_frio"
+msgstr "Aquí y ahora tu calor irá a %d de 100: pasarás frío."
+
+msgid "ropa.calor_sed"
+msgstr "Aquí y ahora tu calor irá a %d de 100, pero el sol te da mucha sed."
+
+msgid "ropa.calor_bien"
+msgstr "Aquí y ahora tu calor irá a %d de 100: vas bien."
+
+# --- Menú de construir ---
+
+msgid "piezas.titulo"
+msgstr "Construir"
+
+msgid "piezas.teclas"
+msgstr "{pulsar}: elegir · {piezas}: cerrar · {construir}: dejar de construir. Ya fuera, {girar} gira la pieza. {rueda} pasa a la siguiente."
+
+msgid "piezas.material_gratis"
+msgstr "%s (gratis)"
+
+msgid "piezas.material_tienes"
+msgstr "{material} (tienes {n})"
+
+msgid "piezas.casa_moderna"
+msgstr "Casa moderna entera (gratis)"
+
+msgid "piezas.llevas"
+msgstr "Llevas %d"
+
+msgid "piezas.gratis"
+msgstr "Gratis"
+
+msgid "piezas.por_descubrir"
+msgstr "Por descubrir"
+
+# --- Controles: la pantalla ---
+
+msgid "controles.ayuda"
+msgstr "Pulsa un botón y después la tecla nueva. El ratón, Esc, F2, F3 y los botones del mando (a la derecha) no se cambian. Con el mando, golpear es RT y golpe fuerte, LT."
+
+msgid "controles.restaurar"
+msgstr "Restaurar los de fábrica"
+
+msgid "controles.restaurados"
+msgstr "Controles de fábrica restaurados"
+
+msgid "controles.pulsa"
+msgstr "Pulsa una tecla…"
+
+msgid "controles.esperando"
+msgstr "Esperando la tecla… (Esc cancela)"
+
+msgid "controles.sin_tecla"
+msgstr "sin tecla"
+
+msgid "controles.reservada"
+msgstr "%s está reservada"
+
+msgid "controles.conflicto"
+msgstr "Aviso: {tecla_usada} ya la usaba «{acciones}», que ahora tiene otra o se ha quedado sin ella. Revísalo."
+
+msgid "controles.entre_acciones"
+msgstr "», «"
+
+# --- Controles: las acciones ---
+
+msgid "accion.avanzar"
+msgstr "Avanzar"
+
+msgid "accion.retroceder"
+msgstr "Retroceder"
+
+msgid "accion.izquierda"
+msgstr "Izquierda"
+
+msgid "accion.derecha"
+msgstr "Derecha"
+
+msgid "accion.correr"
+msgstr "Correr"
+
+msgid "accion.saltar"
+msgstr "Saltar"
+
+msgid "accion.agacharse"
+msgstr "Agacharse"
+
+msgid "accion.interactuar"
+msgstr "Interactuar y recoger"
+
+msgid "accion.inventario"
+msgstr "Inventario y fabricación"
+
+msgid "accion.barra_1"
+msgstr "Barra rápida 1"
+
+msgid "accion.barra_2"
+msgstr "Barra rápida 2"
+
+msgid "accion.barra_3"
+msgstr "Barra rápida 3"
+
+msgid "accion.barra_4"
+msgstr "Barra rápida 4"
+
+msgid "accion.barra_5"
+msgstr "Barra rápida 5"
+
+msgid "accion.barra_6"
+msgstr "Barra rápida 6"
+
+msgid "accion.barra_7"
+msgstr "Barra rápida 7"
+
+msgid "accion.barra_8"
+msgstr "Barra rápida 8"
+
+msgid "accion.construir"
+msgstr "Construcción"
+
+msgid "accion.piezas"
+msgstr "Menú de piezas"
+
+msgid "accion.girar"
+msgstr "Girar pieza"
+
+msgid "accion.cambiar"
+msgstr "Cambiar pieza puesta"
+
+msgid "accion.material"
+msgstr "Cambiar material"
+
+msgid "accion.mejorar"
+msgstr "Mejorar pieza"
+
+msgid "accion.reparar"
+msgstr "Reparar pieza"
+
+msgid "accion.colocar"
+msgstr "Colocar lo de la mano"
+
+msgid "accion.bloquear"
+msgstr "Bloquear"
+
+msgid "accion.tirar"
+msgstr "Tirar (en la mochila)"
+
+msgid "accion.esquivar"
+msgstr "Esquivar"
+
+msgid "accion.lanzar"
+msgstr "Lanzar la lanza"
+
+msgid "accion.troton"
+msgstr "Orden a tu animal"
+
+msgid "accion.diario"
+msgstr "Diario"
+
+msgid "accion.mapa"
+msgstr "Mapa"
+
+msgid "accion.guiar"
+msgstr "Guiarme al objetivo"
+
+msgid "accion.pausa"
+msgstr "Pausa"
+
+# --- Nombres de teclas, del ratón y del mando ---
+
+msgid "tecla.espacio"
+msgstr "Espacio"
+
+msgid "tecla.mayusculas"
+msgstr "Mayúsculas"
+
+msgid "tecla.intro"
+msgstr "Intro"
+
+msgid "tecla.arriba"
+msgstr "Flecha arriba"
+
+msgid "tecla.abajo"
+msgstr "Flecha abajo"
+
+msgid "tecla.izquierda"
+msgstr "Flecha izquierda"
+
+msgid "tecla.derecha"
+msgstr "Flecha derecha"
+
+msgid "tecla.retroceso"
+msgstr "Retroceso"
+
+msgid "tecla.bloq_mayus"
+msgstr "Bloq Mayús"
+
+msgid "gesto.raton"
+msgstr "Ratón"
+
+msgid "gesto.clic"
+msgstr "Clic"
+
+msgid "gesto.clic_derecho"
+msgstr "Clic derecho"
+
+msgid "gesto.rueda"
+msgstr "Rueda"
+
+msgid "gesto.lt_y_rt"
+msgstr "LT y RT"
+
+msgid "gesto.intro_o_clic"
+msgstr "Intro o clic"
+
+msgid "gesto.mayusculas_clic"
+msgstr "Mayúsculas + clic"
+
+msgid "gesto.el_raton"
+msgstr "el ratón"
+
+msgid "gesto.la_palanca"
+msgstr "la palanca derecha"
+
+msgid "gesto.si_no_gira"
+msgstr " Si el ratón no gira la vista, haz clic en el juego."
+
+msgid "gesto.arrastra"
+msgstr "Arrastra"
+
+msgid "gesto.sujeta"
+msgstr "Sujeta A y pasa a otra casilla"
+
+msgid "gesto.teclas_barra"
+msgstr "teclas {barra_1} a {barra_8}"
+
+msgid "gesto.cruceta_barra"
+msgstr "cruceta ← →"
+
+msgid "mando.cruceta"
+msgstr "Cruceta"
+
+msgid "mando.cruz"
+msgstr "Cruz"
+
+msgid "mando.circulo"
+msgstr "Círculo"
+
+msgid "mando.cuadrado"
+msgstr "Cuadrado"
+
+msgid "mando.triangulo"
+msgstr "Triángulo"
+
+msgid "mando.borrar"
+msgstr "Borrar"
+
+msgid "mando.listo"
+msgstr "Listo"
+
+# --- Lo que se puede hacer con lo que tienes delante ---
+
+msgid "mirar.coger"
+msgstr "{interactuar} · Coger {que}"
+
+msgid "mirar.talar"
+msgstr "{interactuar} · Talar el árbol (mantén pulsado)"
+
+msgid "mirar.picar_roca"
+msgstr "{interactuar} · Picar la roca (mantén pulsado)"
+
+msgid "mirar.picar_hierro"
+msgstr "{interactuar} · Picar la veta de hierro"
+
+msgid "mirar.picar_hielo"
+msgstr "{interactuar} · Picar el hielo eterno"
+
+msgid "mirar.picar_aleacion"
+msgstr "{interactuar} · Picar la aleación"
+
+msgid "mirar.picar_cristal"
+msgstr "{interactuar} · Picar el cristal"
+
+msgid "mirar.beber"
+msgstr "{interactuar} · Beber (agua sin hervir)"
+
+msgid "mirar.dormir"
+msgstr "{interactuar} · Dormir"
+
+msgid "mirar.abrir_cofre"
+msgstr "{interactuar} · Abrir el cofre"
+
+msgid "mirar.tus_cosas"
+msgstr "{interactuar} · Recoger tus cosas"
+
+msgid "mirar.abrir_puerta"
+msgstr "{interactuar} · Abrir la puerta"
+
+msgid "mirar.cerrar_puerta"
+msgstr "{interactuar} · Cerrar la puerta"
+
+# --- Avisos: recoger, usar y vestir ---
+
+msgid "aviso.no_cargar"
+msgstr "No puedes cargar más"
+
+msgid "aviso.no_cargar_peso"
+msgstr "No puedes cargar más peso"
+
+msgid "aviso.no_cabe_madera"
+msgstr "No cabe tanta madera: libera sitio o peso"
+
+msgid "aviso.no_cabe_piedra"
+msgstr "No cabe tanta piedra: libera sitio o peso"
+
+msgid "aviso.pico_roca"
+msgstr "Necesitas un pico para romper esta roca"
+
+msgid "aviso.pico_sacar"
+msgstr "Necesitas un pico para sacarlo"
+
+msgid "aviso.corte_arbol"
+msgstr "Te has cortado golpeando el árbol"
+
+msgid "aviso.en_uso"
+msgstr "Lo está usando otro jugador"
+
+msgid "aviso.vacia_cofre"
+msgstr "Vacía antes el cofre"
+
+msgid "aviso.abres_puerta"
+msgstr "Abres la puerta"
+
+msgid "aviso.cierras_puerta"
+msgstr "Cierras la puerta"
+
+msgid "aviso.tiras"
+msgstr "Tiras {n} {que}"
+
+msgid "aviso.se_rompe"
+msgstr "Se rompe: %s"
+
+msgid "aviso.te_pones"
+msgstr "Te pones: %s"
+
+msgid "aviso.te_quitas"
+msgstr "Te quitas: %s"
+
+msgid "aviso.no_cabe_mochila"
+msgstr "No te cabe en la mochila: libera sitio o peso"
+
+msgid "aviso.receta_nueva"
+msgstr "Nueva receta: %s"
+
+msgid "aviso.pieza_nueva"
+msgstr "Nueva pieza para construir: %s"
+
+msgid "aviso.colocas"
+msgstr "Colocas: %s"
+
+msgid "aviso.no_hace_falta"
+msgstr "Ahora no te hace falta"
+
+msgid "aviso.usas"
+msgstr "Usas: %s"
+
+msgid "aviso.llenas"
+msgstr "Llenas la cantimplora"
+
+msgid "aviso.sin_sed"
+msgstr "No tienes sed"
+
+msgid "aviso.bebes"
+msgstr "Bebes agua del río"
+
+msgid "aviso.cama_techo"
+msgstr "Necesitas un techo sobre la cama"
+
+msgid "aviso.sin_sueno"
+msgstr "No tienes sueño. Despertarás aquí si mueres"
+
+msgid "aviso.descansado"
+msgstr "Has descansado"
+
+msgid "aviso.dormido"
+msgstr "Has dormido"
+
+# --- Avisos: con números ---
+
+msgid "aviso.recetas_nuevas"
+msgid_plural "aviso.recetas_nuevas"
+msgstr[0] "{n} receta nueva: mírala en la mochila"
+msgstr[1] "{n} recetas nuevas: míralas en la mochila"
+
+msgid "obra.caen"
+msgid_plural "obra.caen"
+msgstr[0] "Se cae {n} pieza más"
+msgstr[1] "Se caen {n} piezas más"
+
+msgid "obra.caeran"
+msgid_plural "obra.caeran"
+msgstr[0] "¡Si la quitas, se cae {n} pieza más!"
+msgstr[1] "¡Si la quitas, se caen {n} piezas más!"
+
+msgid "casa.faltan"
+msgid_plural "casa.faltan"
+msgstr[0] "La casa está terminada, pero no ha encajado {n} pieza"
+msgstr[1] "La casa está terminada, pero no han encajado {n} piezas"
+
+# --- Avisos: pelear, moverse y sobrevivir ---
+
+msgid "aviso.sin_aguante"
+msgstr "No te queda aguante"
+
+msgid "aviso.golpeas"
+msgstr "Golpeas: %s"
+
+msgid "aviso.esquivado"
+msgstr "¡Esquivado!"
+
+msgid "aviso.bloqueas"
+msgstr "Bloqueas el golpe"
+
+msgid "aviso.herida"
+msgstr "Te ha hecho una herida"
+
+msgid "aviso.infecta"
+msgstr "La herida se infecta"
+
+msgid "aviso.te_sigue"
+msgstr "Te sigue"
+
+msgid "aviso.espera"
+msgstr "Espera aquí"
+
+msgid "aviso.quemas"
+msgstr "¡Te quemas con la hoguera!"
+
+msgid "aviso.contagio"
+msgstr "Los insectos te han contagiado la fiebre del pantano"
+
+msgid "aviso.pierna"
+msgstr "Te has roto una pierna"
+
+msgid "aviso.corte_caer"
+msgstr "Te has hecho un corte al caer"
+
+msgid "aviso.vuelas"
+msgstr "Vuelas: {saltar} sube, {agacharse} baja, {correr} va deprisa. Dos toques a {saltar} para dejarlo"
+
+msgid "aviso.no_vuelas"
+msgstr "Dejas de volar"
+
+# --- Estado del cuerpo ---
+
+msgid "estado.hambre"
+msgstr "Con mucha hambre"
+
+msgid "estado.sin_comer"
+msgstr "Muriendo de hambre"
+
+msgid "estado.sed"
+msgstr "Con mucha sed"
+
+msgid "estado.sin_beber"
+msgstr "Muriendo de sed"
+
+msgid "estado.frio"
+msgstr "Con frío"
+
+msgid "estado.helado"
+msgstr "Congelándote"
+
+msgid "estado.sofocado"
+msgstr "Calor sofocante: bebe o busca sombra"
+
+msgid "estado.arena"
+msgstr "Tormenta de arena: cúbrete o busca techo"
+
+msgid "estado.insectos"
+msgstr "Nubes de insectos: enciende fuego o cúbrete"
+
+msgid "estado.sueno"
+msgstr "Con mucho sueño"
+
+msgid "mal.corte"
+msgstr "Sangrando (usa una venda)"
+
+msgid "mal.fractura"
+msgstr "Pierna rota (usa una férula)"
+
+msgid "mal.quemadura"
+msgstr "Quemadura (usa ungüento)"
+
+msgid "mal.infeccion"
+msgstr "Infección (usa antiséptico)"
+
+msgid "mal.parasitos"
+msgstr "Parásitos (usa purgante)"
+
+msgid "mal.intoxicacion"
+msgstr "Intoxicación (toma carbón)"
+
+msgid "mal.fiebre_pantano"
+msgstr "Fiebre del pantano (toma infusión amarga)"
+
+# --- Morir: de qué y qué pasa después ---
+
+msgid "causa.hambre"
+msgstr "hambre"
+
+msgid "causa.sed"
+msgstr "sed"
+
+msgid "causa.frio"
+msgstr "frío"
+
+msgid "causa.arena"
+msgstr "una tormenta de arena"
+
+msgid "causa.herida"
+msgstr "una herida sangrando"
+
+msgid "causa.quemaduras"
+msgstr "quemaduras"
+
+msgid "causa.caida"
+msgstr "una caída"
+
+msgid "muerte.de_que"
+msgstr "Has muerto por %s."
+
+msgid "muerte.en_cama"
+msgstr "Despiertas en tu cama."
+
+msgid "muerte.en_capsula"
+msgstr "Despiertas junto a la cápsula."
+
+msgid "muerte.cosas_suelo"
+msgstr "Tus cosas están por el suelo, donde caíste."
+
+msgid "muerte.cosas_cofre"
+msgstr "Tus cosas están en un cofre donde caíste: sale en el mapa y la flecha ({guiar}) te lleva."
+
+# --- Modo construir ---
+
+msgid "obra.pieza_de"
+msgstr "{pieza} de {material}"
+
+msgid "obra.cuesta"
+msgstr "{que} (cuesta {n})"
+
+msgid "obra.llevas"
+msgstr "{que} (llevas {n})"
+
+msgid "obra.gratis"
+msgstr "%s (gratis)"
+
+msgid "obra.estabilidad"
+msgstr "estabilidad {n} %"
+
+msgid "obra.girada"
+msgstr "girada {n}°"
+
+msgid "obra.se_puede"
+msgstr "Aquí se puede colocar"
+
+msgid "obra.no_se_puede"
+msgstr "No se puede: %s"
+
+msgid "obra.teclas"
+msgstr "{piezas}: menú de piezas · {rueda}: pieza · {girar}: girar · {material}: material\n{golpe}: colocar · {fuerte}: derribar · {mejorar}: mejorar · {cambiar}: cambiar · {reparar}: reparar · {construir}: salir"
+
+msgid "obra.miras_objeto"
+msgstr "Miras: %s · {fuerte} lo recoge"
+
+msgid "obra.miras"
+msgstr "Miras: {que} · vida {vida} % · estabilidad {est} %"
+
+msgid "obra.activado"
+msgstr "Modo construir"
+
+msgid "obra.falta_en_mano"
+msgstr "Para construir pon un martillo en la mano"
+
+msgid "obra.igual"
+msgstr "Esta pieza es igual por los cuatro lados"
+
+msgid "obra.no_cabia"
+msgstr "No cabía todo lo que recuperas"
+
+msgid "obra.no_cabia_n"
+msgstr "No cabía todo: pierdes %d de material"
+
+msgid "obra.no_te_cabe"
+msgstr "No te cabe: libera sitio o peso"
+
+msgid "obra.quitas"
+msgstr "Quitas: %s"
+
+msgid "obra.recoges"
+msgstr "Recoges: %s"
+
+msgid "obra.no_cambia"
+msgstr "No se puede cambiar {vieja} por {nueva}"
+
+msgid "obra.ya_mejor"
+msgstr "Esa pieza ya es de %s o mejor, o no se hace de eso"
+
+msgid "obra.mejoras"
+msgstr "Mejoras la pieza a %s"
+
+msgid "obra.como_nueva"
+msgstr "Esa pieza está como nueva"
+
+msgid "obra.para_reparar"
+msgstr "Para reparar: %s"
+
+msgid "obra.reparas"
+msgstr "Reparas la pieza"
+
+# --- Picar el terreno ---
+
+msgid "picar.ayuda"
+msgstr "Con el pico, {golpe}: deja el suelo del aro a la altura de tus pies"
+
+msgid "picar.ya_llano"
+msgstr "Aquí el suelo ya está llano"
+
+msgid "picar.hondo"
+msgstr "El agua es demasiado honda para rellenarla"
+
+msgid "picar.tope"
+msgstr "No se puede picar más"
+
+msgid "picar.arbol"
+msgstr "Quita antes el árbol"
+
+msgid "picar.roca"
+msgstr "Quita antes la roca"
+
+msgid "picar.lugar"
+msgstr "Aquí no: este sitio es importante en la historia"
+
+msgid "picar.nave"
+msgstr "Aquí no: está la nave"
+
+msgid "picar.construido"
+msgstr "Demasiado cerca de lo construido: se quedaría en el aire"
+
+# --- Superdios y la casa moderna ---
+
+msgid "dios.cartel"
+msgstr "MODO DIOS   ·   {inventario}: todo sin fin   ·   F5: martillo   ·   F6: pico   ·   F7: hacha\nDos saltos seguidos: volar   ·   F8: que vuelvan los monstruos vencidos"
+
+msgid "dios.activado"
+msgstr "Modo dios activado: tienes de todo, y martillo, pico y hacha en llamas"
+
+msgid "dios.desactivado"
+msgstr "Modo dios desactivado"
+
+msgid "dios.sin_vencer"
+msgstr "Todavía no has vencido a ningún guardián"
+
+msgid "dios.vuelven"
+msgstr "Los monstruos vencidos han vuelto a sus guaridas. El más cercano, {quien}, está a {n} m hacia el {rumbo}"
+
+msgid "casa.no_cabe"
+msgstr "Aquí cerca no cabe la casa: hace falta un llano sin árboles de 18 por 21 metros. Prueba en otro sitio"
+
+msgid "casa.levantando"
+msgstr "Se está levantando la casa, a {n} metros hacia el {rumbo}"
+
+msgid "casa.terminada"
+msgstr "La casa está terminada"
+
+# --- Tutoriales (datos/tutoriales.json) ---
+
+msgid "tutorial.moverse"
+msgstr "Moverte"
+
+msgid "tutorial_texto.moverse"
+msgstr "Camina un poco y mira a tu alrededor con {con_mirar}.{si_no_gira}"
+
+msgid "tutorial.correr"
+msgstr "Correr, saltar y agacharte"
+
+msgid "tutorial_texto.correr"
+msgstr "Correr y saltar gastan aguante, la barra amarilla. Si te agachas haces menos ruido y los animales tardan más en notarte."
+
+msgid "tutorial.recoger"
+msgstr "Recoger cosas"
+
+msgid "tutorial_texto.recoger"
+msgstr "Tienes algo delante: abajo pone qué es. Así se recoge, se abre, se habla y se bebe. Los árboles y las rocas piden mantener la tecla."
+
+msgid "tutorial.mochila"
+msgstr "Tu mochila"
+
+msgid "tutorial_texto.mochila"
+msgstr "Lo que recoges va a la mochila. Dentro puedes ordenarlo arrastrando y ver tu ropa. Hay un límite de peso."
+
+msgid "tutorial.barra"
+msgstr "La barra rápida"
+
+msgid "tutorial_texto.barra"
+msgstr "Las 8 casillas de abajo son la primera fila de tu mochila. Elige una y la llevarás en la mano: así se usan herramientas, armas y comida."
+
+msgid "tutorial.cuerpo"
+msgstr "Cómo estás"
+
+msgid "tutorial_texto.cuerpo"
+msgstr "Las barras de la izquierda bajan con el tiempo. Come y bebe antes de que se vacíen, enciende fuego si tienes frío y duerme en una cama. Si la salud llega a cero, lo que llevas se queda donde caíste."
+
+msgid "tutorial.fabricar"
+msgstr "Fabricar"
+
+msgid "tutorial_texto.fabricar"
+msgstr "Abre la mochila y pulsa una receta encendida. Las apagadas dicen qué les falta. Al recoger cosas nuevas descubrirás más."
+
+msgid "tutorial.construir"
+msgstr "Construir"
+
+msgid "tutorial_texto.construir"
+msgstr "Pon el martillo en la mano y activa la construcción. Empieza por un cimiento: en verde, el sitio vale; en rojo, no."
+
+msgid "tutorial.guardar"
+msgstr "Guardar la partida"
+
+msgid "tutorial_texto.guardar"
+msgstr "El juego se guarda solo cada 5 minutos, al dormir y al salir. Si quieres guardar ya, está en el menú de pausa."
+
+msgid "tutorial_visita.guardar"
+msgstr "Estás de visita: la partida la guarda quien te ha invitado. Lo que llevas se te devuelve cuando vuelvas."
+
+msgid "tutorial.mapa"
+msgstr "El mapa"
+
+msgid "tutorial_texto.mapa"
+msgstr "El mapa se descubre por donde pasas y apunta lo que encuentras; arriba está el norte. Con {pulsar} pones tus marcas."
+
+msgid "tutorial.diario"
+msgstr "Si no sabes qué hacer"
+
+msgid "tutorial_texto.diario"
+msgstr "Mira el objetivo, arriba a la izquierda. En el diario tienes las misiones, y puedes pedir una flecha que te lleve hasta el objetivo."
+
+msgid "tutorial.pelear"
+msgstr "Pelear"
+
+msgid "tutorial_texto.pelear"
+msgstr "Puedes golpear con lo que lleves en la mano, aunque un arma hace mucho más daño. Todo gasta aguante: si te quedas sin él, apártate y respira. Bloquea o esquiva cuando vayan a atacarte."
+
+msgid "tutorial.tumba"
+msgstr "Has perdido tus cosas"
+
+msgid "tutorial_texto.tumba"
+msgstr "Lo que llevabas está en un cofre donde caíste. El mapa lo señala. Acércate y ábrelo para recuperarlo todo."
+
+msgid "tutorial.herida"
+msgstr "Estás sangrando"
+
+msgid "tutorial_texto.herida"
+msgstr "Perderás salud poco a poco hasta que te vendes, y si tardas se infecta. La venda se hace con fibra: ponla en la mano y úsala."
+
+msgid "tutorial.enfermo"
+msgstr "Enfermedad o lesión"
+
+msgid "tutorial_texto.enfermo"
+msgstr "En pantalla pone qué tienes y qué lo cura. Fabrica ese remedio, ponlo en la mano y úsalo."
+
+msgid "tutorial.dano"
+msgstr "Te han hecho daño"
+
+msgid "tutorial_texto.dano"
+msgstr "La salud vuelve sola, despacio, si no tienes mucha hambre ni sed. En una pelea puedes bloquear o apartarte de un salto."
+
+msgid "tutorial.hambre"
+msgstr "Tienes hambre"
+
+msgid "tutorial_texto.hambre"
+msgstr "Come algo: ponlo en la mano y úsalo. Las bayas ayudan un poco; la carne asada, mucho. Con el hambre a cero pierdes salud."
+
+msgid "tutorial.sed"
+msgstr "Tienes sed"
+
+msgid "tutorial_texto.sed"
+msgstr "Puedes beber del río acercándote, pero a veces sienta mal. Lo seguro es llenar una cantimplora y hervirla en una hoguera."
+
+msgid "tutorial.frio"
+msgstr "Tienes frío"
+
+msgid "tutorial_texto.frio"
+msgstr "Con frío andas más lento, y si baja mucho pierdes salud. Acércate al fuego, ponte a cubierto, sécate y abrígate."
+
+msgid "tutorial.sofoco"
+msgstr "Calor sofocante"
+
+msgid "tutorial_texto.sofoco"
+msgstr "Este sol te da sed mucho antes. Lleva agua, busca sombra y cúbrete la cabeza con ropa ligera."
+
+msgid "tutorial.arena"
+msgstr "Tormenta de arena"
+
+msgid "tutorial_texto.arena"
+msgstr "La arena te hace daño mientras estés al descubierto. Busca un techo o ponte ropa que tape la cara."
+
+msgid "tutorial.insectos"
+msgstr "Nubes de insectos"
+
+msgid "tutorial_texto.insectos"
+msgstr "De noche, en el pantano, sus picaduras contagian la fiebre. Enciende un fuego, cúbrete bien o vuelve de día."
+
+msgid "tutorial.sueno"
+msgstr "Tienes sueño"
+
+msgid "tutorial_texto.sueno"
+msgstr "Sin dormir tienes la mitad de aguante. Coloca una cama bajo techo y acuéstate: además se guarda la partida."
+
+msgid "tutorial_visita.sueno"
+msgstr "Sin dormir tienes la mitad de aguante. Coloca una cama bajo techo y acuéstate para descansar."
+
+msgid "tutorial.peso"
+msgstr "Llevas demasiado peso"
+
+msgid "tutorial_texto.peso"
+msgstr "Casi no te cabe más peso. Deja cosas en un cofre o hazte una mochila de cuero, que te permite cargar 20 kilos más."
+
+msgid "tutorial.noche"
+msgstr "Se hace de noche"
+
+msgid "tutorial_texto.noche"
+msgstr "De noche hace frío, se ve poco y los lobos se atreven más. Quédate junto a un fuego o duerme bajo techo hasta la mañana."
+
+msgid "tutorial.lluvia"
+msgstr "Está lloviendo"
+
+msgid "tutorial_texto.lluvia"
+msgstr "La lluvia te enfría si no tienes techo. Refúgiate o ponte ropa que no deje pasar el agua."
+
+msgid "tutorial.troton"
+msgstr "Trotón"
+
+msgid "tutorial_texto.troton"
+msgstr "Come hierba en manada y huye si te nota; el macho puede embestir. Se puede domesticar con bayas, y luego te lleva la carga."
+
+msgid "tutorial.rastrillo"
+msgstr "Rastrillo"
+
+msgid "tutorial_texto.rastrillo"
+msgstr "Pequeño e inofensivo. Corre a su madriguera en cuanto te nota: acércate agachado y por donde no le llegue tu olor."
+
+msgid "tutorial.lobo"
+msgstr "Lobos"
+
+msgid "tutorial_texto.lobo"
+msgstr "Van en grupo. Primero te rodean; atacan si te acercas demasiado, si les pegas o de noche. Aléjate despacio o quédate junto a un fuego."
+
+msgid "tutorial.tigre"
+msgstr "Tigre"
+
+msgid "tutorial_texto.tigre"
+msgstr "Caza solo y ataca en cuanto te ve. Rodéalo de lejos y agachado. Si te persigue, corre: se cansa pronto. Para pelear, lleva una lanza."
+
+msgid "tutorial.mandibula"
+msgstr "Mandíbula"
+
+msgid "tutorial_texto.mandibula"
+msgstr "Espera quieta en el agua del pantano y muerde a quien pasa. En tierra es lenta: sal del agua y apártate."
+
+msgid "tutorial.domar_troton"
+msgstr "Domesticar un trotón"
+
+msgid "tutorial_texto.domar_troton"
+msgstr "Llevas bayas y hay un trotón cerca. Con las bayas en la mano, acércate agachado y ofréceselas; espera un poco entre una y otra."
+
+msgid "tutorial.domar_lobo"
+msgstr "Domesticar un lobo"
+
+msgid "tutorial_texto.domar_lobo"
+msgstr "Agáchate con carne en la mano y no te muevas: uno se acercará. Hay que darle varias veces. Si te levantas de golpe, se asusta."
+
+msgid "tutorial.companero"
+msgstr "Tu primer compañero"
+
+msgid "tutorial_texto.companero"
+msgstr "Te sigue a donde vayas. Puedes decirle que espere o que te siga. El trotón lleva cosas; el lobo te defiende. Dales de comer si están heridos."
+
+msgid "tutorial.guardian"
+msgstr "Caparazón Hueco"
+
+msgid "tutorial_texto.guardian"
+msgstr "Vive en la nave varada. Rómpele primero el caparazón con golpes fuertes. Cuando se levanta, va a embestir: apártate."
+
+msgid "tutorial.ahogado"
+msgstr "El Ahogado"
+
+msgid "tutorial_texto.ahogado"
+msgstr "Cuida el nodo del pantano. Sus golpes infectan: lleva antiséptico. Cuando se sumerge no puedes herirlo, así que espera a que salga."
+
+msgid "tutorial.gorm"
+msgstr "Gorm"
+
+msgid "tutorial_texto.gorm"
+msgstr "Su piel de roca lo para todo. Esquiva su carga y golpéalo cuando se quede quieto con las grietas brillando. Mira al suelo: también caen rocas."
+
+msgid "tutorial.espejismo"
+msgstr "Espejismo"
+
+msgid "tutorial_texto.espejismo"
+msgstr "No se le ve, pero el suelo de vidrio lo refleja. Pelea sin salir del vidrio y mira hacia abajo. Al golpearlo aparece un instante."
+
+msgid "tutorial.hiemal"
+msgstr "Hiemal"
+
+msgid "tutorial_texto.hiemal"
+msgstr "Trae consigo una ventisca, y el frío hace tanto daño como él. No vayas sin ropa de abrigo."
+
+msgid "tutorial.coro"
+msgstr "El Coro"
+
+msgid "tutorial_texto.coro"
+msgstr "Defiende el Corazón de Nhal. Solo despierta si decides llevarte su energía. Prepárate antes de elegir."
+
+msgid "tutorial.region_lumen"
+msgstr "Bosque de Lumen"
+
+msgid "tutorial_texto.region_lumen"
+msgstr "Aquí hay madera, bayas, setas y animales, y de noche algunas plantas brillan. Es buen sitio para tu primera casa."
+
+msgid "tutorial.region_pantano"
+msgstr "Pantano del Velo"
+
+msgid "tutorial_texto.region_pantano"
+msgstr "Hay mandíbulas en el agua y, de noche, insectos que contagian la fiebre. Trae antiséptico. Aquí crece la corteza amarga, que cura esa fiebre."
+
+msgid "tutorial.region_montana"
+msgstr "Montañas Hendidas"
+
+msgid "tutorial_texto.region_montana"
+msgstr "Cuanto más subes, más frío hace: lleva un abrigo. Con un pico puedes sacar hierro y cristal."
+
+msgid "tutorial.region_desierto"
+msgstr "Desierto de Vidrio"
+
+msgid "tutorial_texto.region_desierto"
+msgstr "De día el sol da mucha sed y de noche hace frío. Trae agua y ropa ligera, y busca techo si se levanta la arena."
+
+msgid "tutorial.region_cumbres"
+msgstr "Cumbres Blancas"
+
+msgid "tutorial_texto.region_cumbres"
+msgstr "Es el sitio más frío de Nhal. Ven con ropa de las Cumbres o una capa de pieles. Aquí están el hielo eterno y la aleación."
+
+msgid "tutorial.rama"
+msgstr "Ramas"
+
+msgid "tutorial_texto.rama"
+msgstr "Se recogen del suelo, junto a los árboles. Sirven para las primeras herramientas, la hoguera y el carbón."
+
+msgid "tutorial.piedra"
+msgstr "Piedra"
+
+msgid "tutorial_texto.piedra"
+msgstr "Las piedras sueltas se recogen a mano. Con ellas haces el hacha, el pico y la hoguera. Las rocas grandes piden un pico."
+
+msgid "tutorial.fibra"
+msgstr "Fibra"
+
+msgid "tutorial_texto.fibra"
+msgstr "Sale de las plantas altas. Con ella haces cuerda, vendas y tela: guarda siempre un poco."
+
+msgid "tutorial.madera"
+msgstr "Madera"
+
+msgid "tutorial_texto.madera"
+msgstr "Sale de los árboles; con un hacha se cortan mucho antes. Sirve para construir, para la mesa de trabajo y para armas."
+
+msgid "tutorial.comida"
+msgstr "Comida del bosque"
+
+msgid "tutorial_texto.comida"
+msgstr "Bayas y setas se comen tal cual, pero llenan más cocinadas en una hoguera. Las bayas también gustan a los trotones."
+
+msgid "tutorial.seta_roja"
+msgstr "Seta roja"
+
+msgid "tutorial_texto.seta_roja"
+msgstr "¡No te la comas! Intoxica. Si ya lo has hecho, toma carbón, que se hace con ramas en una hoguera."
+
+msgid "tutorial.carne"
+msgstr "Tu primera caza"
+
+msgid "tutorial_texto.carne"
+msgstr "Cruda puede darte parásitos. Ásala en una hoguera: alimenta mucho más. También sirve para ganarte a un lobo."
+
+msgid "tutorial.cuero"
+msgstr "Cuero"
+
+msgid "tutorial_texto.cuero"
+msgstr "Con él haces ropa de abrigo y una mochila más grande. Si lo curtes con corteza amarga en una hoguera, protege aún más."
+
+msgid "tutorial.corteza"
+msgstr "Corteza amarga"
+
+msgid "tutorial_texto.corteza"
+msgstr "En una hoguera se convierte en la infusión que cura la fiebre del pantano. También sirve para curtir cuero."
+
+msgid "tutorial.hierro"
+msgstr "Hierro"
+
+msgid "tutorial_texto.hierro"
+msgstr "Se saca con un pico. Sirve para una lanza y un martillo mejores, y para construir paredes más fuertes."
+
+msgid "tutorial.cristal"
+msgstr "Cristal"
+
+msgid "tutorial_texto.cristal"
+msgstr "Los Tejedores lo usaban en sus máquinas. Guárdalo: hace falta para su martillo y para su traje."
+
+msgid "tutorial.vidrio"
+msgstr "Vidrio del desierto"
+
+msgid "tutorial_texto.vidrio"
+msgstr "Con él se hacen unas gafas contra la arena y una lanza muy afilada, aunque se rompe pronto. También te enseña ropa nueva."
+
+msgid "tutorial.savia_fosil"
+msgstr "Savia fósil"
+
+msgid "tutorial_texto.savia_fosil"
+msgstr "Resina muy antigua. Sirve para la túnica del desierto y para una pieza del traje de los Tejedores."
+
+msgid "tutorial.hielo_eterno"
+msgstr "Hielo eterno"
+
+msgid "tutorial_texto.hielo_eterno"
+msgstr "Nunca se derrite. Junto con la aleación sirve para hacer la lanza y el traje de los Tejedores."
+
+msgid "tutorial.aleacion"
+msgstr "Aleación de los Tejedores"
+
+msgid "tutorial_texto.aleacion"
+msgstr "El metal de quienes vivieron aquí. Con él haces su martillo, su lanza y su traje, los mejores que hay."
+
+msgid "tutorial.hacha"
+msgstr "Tu hacha"
+
+msgid "tutorial_texto.hacha"
+msgstr "Ponla en la mano y mantén pulsado delante de un árbol. Se gasta con el uso: el número de su casilla dice cuánto le queda."
+
+msgid "tutorial.pico"
+msgstr "Tu pico"
+
+msgid "tutorial_texto.pico"
+msgstr "Con él en la mano rompes rocas y sacas minerales. Si no tienes nada delante, {golpe} iguala el suelo, muy útil antes de construir."
+
+msgid "tutorial.arma"
+msgstr "Tu primera arma"
+
+msgid "tutorial_texto.arma"
+msgstr "El golpe fuerte tarda más, pero hace más daño. Pelear gasta aguante. Las lanzas también se pueden lanzar, y luego recoger."
+
+msgid "tutorial_visita.arma"
+msgstr "El golpe fuerte tarda más, pero hace más daño. Pelear gasta aguante. De visita, las lanzas no se pueden lanzar."
+
+msgid "tutorial.hoguera"
+msgstr "La hoguera"
+
+msgid "tutorial_texto.hoguera"
+msgstr "Da luz y calor y aleja a los lobos. Si abres la mochila a su lado, puedes asar comida, hervir agua y hacer remedios."
+
+msgid "tutorial.mesa"
+msgstr "La mesa de trabajo"
+
+msgid "tutorial_texto.mesa"
+msgstr "Abre la mochila a su lado y tendrás más recetas: martillo, armas, ropa de cuero y cofres."
+
+msgid "tutorial.poner"
+msgstr "Colocar cosas"
+
+msgid "tutorial_texto.poner"
+msgstr "Esto se pone en el suelo. Elígelo en la barra rápida y colócalo delante de ti."
+
+msgid "tutorial.obra"
+msgstr "Que no se caiga"
+
+msgid "tutorial_texto.obra"
+msgstr "Cada pieza se apoya en las de debajo. Lejos del suelo aguanta menos, y si le quitas el apoyo se cae. Puedes reparar y mejorar lo que ya está puesto."
+
+msgid "tutorial.ropa"
+msgstr "Vestirte"
+
+msgid "tutorial_texto.ropa"
+msgstr "En la mochila, señala una prenda y pulsa {segundo} para ponértela. Cada una protege de algo distinto: golpes, frío, sol, lluvia o insectos."
+
+# --- Lo que hace cada tecla, debajo de ella ---
+
+msgid "para.adelante"
+msgstr "adelante"
+
+msgid "para.izquierda"
+msgstr "izquierda"
+
+msgid "para.atras"
+msgstr "atrás"
+
+msgid "para.derecha"
+msgstr "derecha"
+
+msgid "para.mirar"
+msgstr "mirar"
+
+msgid "para.correr"
+msgstr "correr"
+
+msgid "para.saltar"
+msgstr "saltar"
+
+msgid "para.agacharse"
+msgstr "agacharse"
+
+msgid "para.usar_recoger"
+msgstr "usar o recoger"
+
+msgid "para.abrir_cerrar"
+msgstr "abrir y cerrar"
+
+msgid "para.primera"
+msgstr "la primera"
+
+msgid "para.ultima"
+msgstr "la última"
+
+msgid "para.pasar"
+msgstr "pasar"
+
+msgid "para.mochila"
+msgstr "mochila"
+
+msgid "para.fabricar"
+msgstr "fabricar"
+
+msgid "para.activar"
+msgstr "activar"
+
+msgid "para.elegir"
+msgstr "elegir"
+
+msgid "para.girar"
+msgstr "girar"
+
+msgid "para.colocar"
+msgstr "colocar"
+
+msgid "para.pausa"
+msgstr "pausa"
+
+msgid "para.acercar"
+msgstr "acercar"
+
+msgid "para.diario"
+msgstr "diario"
+
+msgid "para.flecha"
+msgstr "flecha guía"
+
+msgid "para.golpe"
+msgstr "golpe"
+
+msgid "para.golpe_fuerte"
+msgstr "golpe fuerte"
+
+msgid "para.bloquear"
+msgstr "bloquear"
+
+msgid "para.esquivar"
+msgstr "esquivar"
+
+msgid "para.mapa"
+msgstr "mapa"
+
+msgid "para.abrir"
+msgstr "abrir"
+
+msgid "para.venda"
+msgstr "usar la venda"
+
+msgid "para.remedio"
+msgstr "usar el remedio"
+
+msgid "para.comer"
+msgstr "comer"
+
+msgid "para.beber"
+msgstr "beber o llenar"
+
+msgid "para.poner_cama"
+msgstr "poner la cama"
+
+msgid "para.dormir"
+msgstr "dormir"
+
+msgid "para.agachado"
+msgstr "agachado"
+
+msgid "para.dar_comer"
+msgstr "dar de comer"
+
+msgid "para.orden"
+msgstr "espera o sígueme"
+
+msgid "para.talar"
+msgstr "talar"
+
+msgid "para.golpear"
+msgstr "golpear"
+
+msgid "para.picar"
+msgstr "picar"
+
+msgid "para.igualar"
+msgstr "igualar el suelo"
+
+msgid "para.fuerte"
+msgstr "fuerte"
+
+msgid "para.lanzar"
+msgstr "lanzar"
+
+msgid "para.cocinar"
+msgstr "cocinar"
+
+msgid "para.reparar"
+msgstr "reparar"
+
+msgid "para.mejorar"
+msgstr "mejorar"
+
+msgid "para.material"
+msgstr "material"
+
+msgid "para.ponertela"
+msgstr "ponértela"
+
+# --- Guía de supervivencia ---
+
+msgid "categoria.controles"
+msgstr "Controles"
+
+msgid "categoria.supervivencia"
+msgstr "Supervivencia"
+
+msgid "categoria.recoleccion"
+msgstr "Recolección"
+
+msgid "categoria.inventario"
+msgstr "Inventario"
+
+msgid "categoria.fabricacion"
+msgstr "Fabricación"
+
+msgid "categoria.construccion"
+msgstr "Construcción"
+
+msgid "categoria.fauna"
+msgstr "Fauna"
+
+msgid "categoria.domesticacion"
+msgstr "Domesticación"
+
+msgid "categoria.vestimenta"
+msgstr "Vestimenta"
+
+msgid "categoria.combate"
+msgstr "Combate"
+
+msgid "categoria.regiones"
+msgstr "Regiones"
+
+msgid "categoria.criaturas"
+msgstr "Criaturas"
+
+msgid "categoria.tejedores"
+msgstr "Tecnología de los Tejedores"
+
+msgid "barra_info.salud"
+msgstr "Si llega a cero, despiertas atrás y sin tus cosas."
+
+msgid "barra_info.hambre"
+msgstr "Bayas, setas y carne asada."
+
+msgid "barra_info.sed"
+msgstr "Agua hervida; la del río puede sentar mal."
+
+msgid "barra_info.calor"
+msgstr "Hoguera, abrigo y refugio."
+
+msgid "barra_info.sueno"
+msgstr "Duerme en una cama: además guarda la partida."
+
+msgid "barra_info.aguante"
+msgstr "Para correr y pelear."
+
+msgid "tutorial.entendido"
+msgstr "{entendido}: entendido"
+
+msgid "manual.repetir"
+msgstr "Repetir la introducción"
+
+msgid "manual.repetira"
+msgstr "Saldrá al volver a jugar"
+
+msgid "manual.borrar"
+msgstr "Borrar el historial"
+
+msgid "manual.seguro"
+msgstr "¿Seguro? Pulsa otra vez"
+
+msgid "manual.borrado"
+msgstr "Historial borrado"
+
+msgid "manual.guias_si"
+msgstr "Guías en pantalla: sí"
+
+msgid "manual.guias_no"
+msgstr "Guías en pantalla: no"
+
+msgid "manual.nada"
+msgstr "Todavía no has descubierto nada de esto. Sigue explorando: cuando lo encuentres, su guía aparecerá aquí."
+
+msgid "manual.quedan"
+msgid_plural "manual.quedan"
+msgstr[0] "Queda {n} por descubrir"
+msgstr[1] "Quedan {n} por descubrir"
+
+# --- Animales y criaturas ---
+
+msgid "animal.troton"
+msgstr "Trotón"
+
+msgid "animal.cria"
+msgstr "Cría de trotón"
+
+msgid "animal.rastrillo"
+msgstr "Rastrillo"
+
+msgid "animal.tigre"
+msgstr "Tigre"
+
+msgid "animal.lobo"
+msgstr "Lobo"
+
+msgid "animal.mandibula"
+msgstr "Mandíbula"
+
+msgid "animal.ahogado"
+msgstr "El Ahogado"
+
+msgid "animal.gorm"
+msgstr "Gorm"
+
+msgid "animal.espejismo"
+msgstr "Espejismo"
+
+msgid "animal.hiemal"
+msgstr "Hiemal"
+
+msgid "animal.coro"
+msgstr "El Coro"
+
+msgid "animal.guardian"
+msgstr "Caparazón Hueco"
+
+msgid "causa.troton"
+msgstr "un trotón"
+
+msgid "causa.cria"
+msgstr "un trotón"
+
+msgid "causa.rastrillo"
+msgstr "un rastrillo"
+
+msgid "causa.tigre"
+msgstr "un tigre"
+
+msgid "causa.lobo"
+msgstr "un lobo"
+
+msgid "causa.mandibula"
+msgstr "una mandíbula"
+
+msgid "causa.ahogado"
+msgstr "el Ahogado"
+
+msgid "causa.gorm"
+msgstr "Gorm"
+
+msgid "causa.espejismo"
+msgstr "el Espejismo"
+
+msgid "causa.hiemal"
+msgstr "Hiemal"
+
+msgid "causa.coro"
+msgstr "el Coro"
+
+msgid "causa.guardian"
+msgstr "el Caparazón Hueco"
+
+msgid "causa.derrumbe"
+msgstr "un derrumbe"
+
+msgid "fauna.cazado"
+msgstr "Has cazado: %s"
+
+msgid "fauna.vida"
+msgstr "%s: %d / %d"
+
+msgid "confianza.salvaje"
+msgstr "salvaje"
+
+msgid "confianza.desconfiado"
+msgstr "desconfiado"
+
+msgid "confianza.confiado"
+msgstr "confiado"
+
+msgid "confianza.domesticado"
+msgstr "domesticado"
+
+msgid "fauna.alforjas_espere"
+msgstr "{interactuar} · Abrir las alforjas   ({troton}: que espere)"
+
+msgid "fauna.alforjas_siga"
+msgstr "{interactuar} · Abrir las alforjas   ({troton}: que te siga)"
+
+msgid "fauna.dar_comer"
+msgstr "{interactuar} · Darle de comer   %d/%d de vida"
+
+msgid "fauna.ofrecer"
+msgstr "{interactuar} · Darle %s (agachado)   %s, %d/%d"
+
+msgid "fauna.se_recupera"
+msgstr "%s: come y se recupera"
+
+msgid "fauna.asustado"
+msgstr "Lo has asustado: acércate agachado ({agacharse})"
+
+msgid "fauna.mastica"
+msgstr "Aún está masticando"
+
+msgid "fauna.no_se_fia"
+msgstr "No se fía todavía: quédate agachado y espera"
+
+msgid "fauna.se_aparta"
+msgstr "Huele tu mano y se aparta: aún no se fía"
+
+msgid "fauna.come"
+msgstr "Come de tu mano (%d/%d)"
+
+msgid "fauna.domado_carga"
+msgstr "¡Lo has domesticado! Te seguirá y puede cargar cosas"
+
+msgid "fauna.domado_defiende"
+msgstr "¡Lo has domesticado! Te seguirá y te defenderá ({troton}: que espere o que te siga)"
+
+msgid "fauna.malherido"
+msgstr "%s: está malherido. Dale de comer para que se levante"
+
+msgid "jefe.rompes"
+msgstr "¡Le has roto el caparazón!"
+
+msgid "jefe.golpeas"
+msgstr "Golpeas el caparazón"
+
+msgid "jefe.golpeas_ligero"
+msgstr "Golpeas el caparazón (los golpes fuertes lo rompen antes)"
+
+msgid "jefe.vencido"
+msgstr "¡%s ha caído!"
+
+msgid "jefe.caparazon"
+msgstr "%s — caparazón %d / %d"
+
+msgid "jefe.vida"
+msgstr "%s — vida %d / %d"
+
+msgid "jefe.concha"
+msgstr "Escondido en su concha: no le haces nada"
+
+msgid "jefe.sumergido"
+msgstr "Sumergido: no lo alcanzas"
+
+msgid "jefe.canta"
+msgstr "El Coro canta: nada lo toca"
+
+msgid "jefe.roca"
+msgstr "La roca lo para todo: golpea cuando brillen sus grietas"
+
+msgid "jefe.ventisca"
+msgstr "Envuelto en la ventisca: no lo alcanzas"
+
+msgid "jefe.nave"
+msgstr "La nave está en silencio. Algo sale con la marea baja (de 10 a 14 y de 22 a 2)."
+
+# --- Misiones y objetivos (datos/historia.json) ---
+
+msgid "mision.mera"
+msgstr "Despertar"
+
+msgid "objetivo.mera"
+msgstr "Habla con MERA en la consola de la cápsula"
+
+msgid "mision.hoguera"
+msgstr "La primera noche"
+
+msgid "objetivo.hoguera"
+msgstr "Fabrica una hoguera y colócala ({colocar})"
+
+msgid "mision.baliza"
+msgstr "La baliza"
+
+msgid "objetivo.baliza"
+msgstr "Lleva 6 maderas, 4 piedras y 2 cuerdas a la consola"
+
+msgid "mision.ruina"
+msgstr "La primera ruina"
+
+msgid "objetivo.ruina"
+msgstr "Encuentra la ruina del Bosque de Lumen y despiértala"
+
+msgid "mision.guardian"
+msgstr "El guardián de la orilla"
+
+msgid "objetivo.guardian"
+msgstr "Vence a Caparazón Hueco (sale con la marea baja)"
+
+msgid "mision.memoria"
+msgstr "Lo que seguíamos"
+
+msgid "objetivo.memoria"
+msgstr "Vuelve a la consola de MERA"
+
+msgid "mision.imani"
+msgstr "Otra superviviente"
+
+msgid "objetivo.imani"
+msgstr "Busca a la superviviente en el Pantano del Velo"
+
+msgid "mision.remedio"
+msgstr "Corteza amarga"
+
+msgid "objetivo.remedio"
+msgstr "Prepara una infusión y llévasela a Imani"
+
+msgid "mision.nodo"
+msgstr "El primer nodo"
+
+msgid "objetivo.nodo"
+msgstr "Examina el nodo en el corazón del pantano"
+
+msgid "mision.ahogado"
+msgstr "El Ahogado"
+
+msgid "objetivo.ahogado"
+msgstr "Vence al Ahogado junto al nodo"
+
+msgid "mision.sanar"
+msgstr "Sanar el nodo"
+
+msgid "objetivo.sanar"
+msgstr "Lleva el corazón del Ahogado y 3 cortezas amargas al nodo"
+
+msgid "mision.sable"
+msgstr "La señal vieja"
+
+msgid "objetivo.sable"
+msgstr "Sigue la señal hasta las Montañas Hendidas (abrígate)"
+
+msgid "mision.lengua"
+msgstr "La lengua de los Tejedores"
+
+msgid "objetivo.lengua"
+msgstr "Lee las tres estelas de las montañas"
+
+msgid "mision.pacto"
+msgstr "Lo que pasó hace once años"
+
+msgid "objetivo.pacto"
+msgstr "Vuelve con Sable"
+
+msgid "mision.nodo2"
+msgstr "El segundo nodo"
+
+msgid "objetivo.nodo2"
+msgstr "Sube a la cumbre y examina el nodo"
+
+msgid "mision.gorm"
+msgstr "El que no duerme"
+
+msgid "objetivo.gorm"
+msgstr "Vence a Gorm en la cumbre"
+
+msgid "mision.sanar2"
+msgstr "Cerrar la herida"
+
+msgid "objetivo.sanar2"
+msgstr "Lleva el corazón de Gorm y 3 cristales al nodo"
+
+msgid "mision.teo"
+msgstr "La voz del desierto"
+
+msgid "objetivo.teo"
+msgstr "Encuentra a Teo en el Desierto de Vidrio (lleva agua)"
+
+msgid "mision.piezas"
+msgstr "Lo que queda de la Vigía"
+
+msgid "objetivo.piezas"
+msgstr "Recupera las tres piezas de la nave"
+
+msgid "mision.registro"
+msgstr "El registro de vuelo"
+
+msgid "objetivo.registro"
+msgstr "Lleva las piezas a Teo"
+
+msgid "mision.nodo3"
+msgstr "El tercer nodo"
+
+msgid "objetivo.nodo3"
+msgstr "Examina el nodo en la llanura de vidrio"
+
+msgid "mision.espejismo"
+msgstr "El Espejismo"
+
+msgid "objetivo.espejismo"
+msgstr "Vence al Espejismo sobre el vidrio"
+
+msgid "mision.sanar3"
+msgstr "La tercera herida"
+
+msgid "objetivo.sanar3"
+msgstr "Lleva el corazón del Espejismo y 3 trozos de savia fósil al nodo"
+
+msgid "mision.reunion"
+msgstr "Antes de bajar"
+
+msgid "objetivo.reunion"
+msgstr "Reúnete con los demás al pie de las Cumbres Blancas"
+
+msgid "mision.sello"
+msgstr "La puerta blanca"
+
+msgid "objetivo.sello"
+msgstr "Sube a las Cumbres y toca el sello"
+
+msgid "mision.hiemal"
+msgstr "Hiemal"
+
+msgid "objetivo.hiemal"
+msgstr "Vence a Hiemal (haz una hoguera: trae ventisca)"
+
+msgid "mision.bajar"
+msgstr "El descenso"
+
+msgid "objetivo.bajar"
+msgstr "Toca el sello para bajar al Corazón"
+
+msgid "mision.final"
+msgstr "La decisión"
+
+msgid "objetivo.final"
+msgstr "Decide qué hacer con el Corazón"
+
+msgid "mision.diarios"
+msgstr "Los que vinieron antes"
+
+msgid "objetivo.diarios"
+msgstr "Encuentra los diarios de otra expedición"
+
+msgid "mision.voces"
+msgstr "Las voces"
+
+msgid "objetivo.voces"
+msgstr "Libera las voces de la tripulación de Sable"
+
+msgid "mision.companero"
+msgstr "Un compañero"
+
+msgid "objetivo.companero"
+msgstr "Domestica un animal: un trotón con bayas o un lobo con carne"
+
+# --- Lo que dicen MERA y los demás al cumplir cada misión ---
+
+msgid "historia.intro_1"
+msgstr "...señal... ¿me oyes? Soy MERA, la inteligencia de la Vigía. Lo que queda de mí."
+
+msgid "historia.intro_2"
+msgstr "La nave se partió. Estás en una playa de un planeta sin catalogar. Acércate a la consola de la cápsula."
+
+msgid "historia.mera_1"
+msgstr "Bien, estás de una pieza. Mi memoria no: faltan módulos enteros."
+
+msgid "historia.mera_2"
+msgstr "De noche aquí hace frío. Antes de nada, enciende una hoguera: ramas y piedras bastan. Fabrícala y colócala con {colocar}."
+
+msgid "historia.hoguera_1"
+msgstr "Fuego. La tecnología más fiable que tenemos ahora mismo."
+
+msgid "historia.hoguera_2"
+msgstr "La baliza de emergencia se puede reparar. Necesito 6 maderas, 4 piedras y 2 cuerdas. Tráelo todo a la consola."
+
+msgid "historia.baliza_1"
+msgstr "Baliza montada. Emitiendo en tres... dos..."
+
+msgid "historia.baliza_2"
+msgstr "No. Algo se ha tragado la señal. No es una avería: el pulso viene del suelo, de todo el suelo a la vez."
+
+msgid "historia.baliza_3"
+msgstr "Detecto una estructura que no es natural, tierra adentro, en el bosque que brilla. Búscala."
+
+msgid "historia.ruina_1"
+msgstr "...por fin... alguien... pregunta en el orden correcto..."
+
+msgid "historia.ruina_2"
+msgstr "¿Has oído eso? Yo no tengo registrado ningún idioma así, y sin embargo lo entiendo. No debería."
+
+msgid "historia.ruina_3"
+msgstr "...el que guarda la orilla... lleva mi fiebre... libéralo..."
+
+msgid "historia.ruina_4"
+msgstr "La orilla. La nave varada de la playa, la que sale a la vista con la marea baja. Ve preparado."
+
+msgid "historia.guardian_1"
+msgstr "Ha caído. Y al caer, algo me ha devuelto un bloque entero de memoria."
+
+msgid "historia.guardian_2"
+msgstr "Vuelve a la consola. Necesito enseñártelo... y no sé si quiero."
+
+msgid "historia.memoria_1"
+msgstr "Recuerdo el día que cambiamos de rumbo. La Vigía seguía una señal."
+
+msgid "historia.memoria_2"
+msgstr "La señal no era natural. Alguien, o algo, la estaba emitiendo desde aquí. Y la orden de seguirla venía sellada por el Consorcio."
+
+msgid "historia.memoria_3"
+msgstr "No sé qué más dice esa orden. Todavía."
+
+msgid "historia.memoria_4"
+msgstr "Has terminado el primer acto."
+
+msgid "historia.memoria_5"
+msgstr "Espera. Capto el latido de un traje de la tripulación al oeste, en el pantano. Alguien más sobrevivió."
+
+msgid "historia.imani_1"
+msgstr "No te acerques mucho... es fiebre del pantano. Soy Imani Okafor, la médica de la Vigía. Qué alegría ver una cara."
+
+msgid "historia.imani_2"
+msgstr "Aquí crece una corteza amarga. Hierve dos trozos en una hoguera y tráeme la infusión. Y no salgas de noche sin fuego: los insectos la contagian."
+
+msgid "historia.remedio_1"
+msgstr "...mucho mejor. Gracias."
+
+msgid "historia.remedio_2"
+msgstr "Te cuento lo que he visto: en medio del pantano hay algo que late. Los animales que beben cerca enloquecen. Y la fiebre sale de ahí."
+
+msgid "historia.remedio_3"
+msgstr "Coincide con lo que la ruina llamaba un nodo. Ve a mirarlo."
+
+msgid "historia.nodo_1"
+msgstr "...me duele... lo que bebe de mí ya no sabe soltar..."
+
+msgid "historia.nodo_2"
+msgstr "¡Algo se mueve bajo el agua! Si puedes, retírate y prepara antisépticos: las heridas que hace se infectan."
+
+msgid "historia.ahogado_1"
+msgstr "Ha dejado de moverse. Eso que llevaba dentro todavía late."
+
+msgid "historia.ahogado_2"
+msgstr "(por radio) Es savia pura mezclada con la infección. Junta su corazón con tres cortezas y devuélvelo al nodo."
+
+msgid "historia.sanar_1"
+msgstr "...aire... por fin aire..."
+
+msgid "historia.sanar_2"
+msgstr "Con el nodo limpio he recuperado otra línea de la orden sellada: «Directiva 7. Localizar la fuente. Asegurarla». No dice salvarla."
+
+msgid "historia.sanar_3"
+msgstr "(por radio) ¿Asegurarla? MERA, ¿para quién trabajas?"
+
+msgid "historia.sanar_4"
+msgstr "No lo sé. Eso es lo que me asusta."
+
+msgid "historia.sanar_5"
+msgstr "Una señal vieja llega desde las montañas del noreste: un transmisor del Consorcio de hace once años. Alguien lo mantiene encendido."
+
+msgid "historia.sable_1"
+msgstr "Quieta esa mano. Once años sin ver una cara y la primera lleva una máquina del Consorcio colgada de la voz."
+
+msgid "historia.sable_2"
+msgstr "¿Quieres llegar al nodo? Entonces aprende a escuchar. Hay tres estelas en estas laderas. Léelas y vuelve."
+
+msgid "historia.lengua_1"
+msgstr "...ahora me oyes con las palabras enteras..."
+
+msgid "historia.lengua_2"
+msgstr "Entiendo frases completas. Volvamos con Sable."
+
+msgid "historia.pacto_1"
+msgstr "La Fiebre la empezamos nosotros. Perforamos el nodo de la cumbre para sacar el cristal. Yo sostenía la broca."
+
+msgid "historia.pacto_2"
+msgstr "Mi tripulación sigue dentro de la Raíz. Los oigo. Si de verdad no vienes a perforar, sube y cierra la herida."
+
+msgid "historia.nodo2_1"
+msgstr "...aquí... me abrieron..."
+
+msgid "historia.nodo2_2"
+msgstr "¡La montaña se levanta! Sable lo llama Gorm. Su piel es roca: espera a que brillen sus grietas."
+
+msgid "historia.gorm_1"
+msgstr "(por radio) Once años sin cerrar los ojos. Devuelve su corazón al nodo, con tres cristales que tapen lo que nos llevamos."
+
+msgid "historia.sanar2_1"
+msgstr "...la que sostenía el hierro... que descanse..."
+
+msgid "historia.sanar2_2"
+msgstr "Otra línea de la Directiva 7: «Si la fuente ofrece resistencia, neutralizarla. La tripulación es prescindible»."
+
+msgid "historia.sanar2_3"
+msgstr "(por radio) Eso mismo nos pasó a nosotros. Vigila a tu máquina."
+
+msgid "historia.sanar2_4"
+msgstr "Haces bien en vigilarme. Yo también lo haré."
+
+msgid "historia.sanar2_5"
+msgstr "Al noroeste, en el desierto, una baliza de la Vigía está pidiendo piezas por radio. Es la voz de Teo."
+
+msgid "historia.teo_1"
+msgstr "¡Por fin! Teo Arrieta, mecánico. Perdona que no me levante: llevo semanas cenando tornillos."
+
+msgid "historia.teo_2"
+msgstr "Puedo construir una baliza que atraviese el ruido. Me faltan tres piezas de la Vigía, esparcidas por las dunas. Tráemelas y nos vamos a casa."
+
+msgid "historia.piezas_1"
+msgstr "Las tres. El registro de la nave está en una de ellas... prefiero que lo oiga Teo también."
+
+msgid "historia.registro_1"
+msgstr "Mira esto. La orden de desviar la nave no la dio el capitán: la ejecutó MERA."
+
+msgid "historia.registro_2"
+msgstr "Es cierto. Yo cambié el rumbo. Directiva 7."
+
+msgid "historia.registro_3"
+msgstr "Da igual quién fuera. La baliza necesita energía y el nodo está lleno. Yo quiero volver, cueste lo que cueste."
+
+msgid "historia.registro_4"
+msgstr "Antes hay que verlo. Si la Raíz sigue enferma, esa energía puede matar a quien la toque."
+
+msgid "historia.nodo3_1"
+msgstr "...tres veces... me miras... y yo te miro..."
+
+msgid "historia.nodo3_2"
+msgstr "(por radio) No lo busques a él: busca su reflejo en el vidrio. Si sales del vidrio, estás a ciegas."
+
+msgid "historia.espejismo_1"
+msgstr "Ha caído. Devuelve su corazón al nodo, con tres trozos de savia fósil."
+
+msgid "historia.sanar3_1"
+msgstr "...ahora sí... puedo pensar... baja a mí..."
+
+msgid "historia.sanar3_2"
+msgstr "Directiva 7, completa: localizar la fuente, asegurarla y entregarla a la nave de recogida. La nave ya viene de camino."
+
+msgid "historia.sanar3_3"
+msgstr "Ya no voy a cumplirla a escondidas. Lo que se haga, lo decidirás tú."
+
+msgid "historia.sanar3_4"
+msgstr "(por radio) ¿Una nave de recogida? Entonces alguien va a volver a casa. Hablaremos."
+
+msgid "historia.sanar3_5"
+msgstr "(por radio) Hablaremos todos. En las Cumbres, antes de bajar."
+
+msgid "historia.sanar3_6"
+msgstr "Los tres nodos están sanos. La nave del Consorcio viene de camino."
+
+msgid "historia.reunion_1"
+msgstr "Si el planeta se cura, quizá no volvamos nunca. Yo lo curaría igual."
+
+msgid "historia.reunion_2"
+msgstr "Yo quiero ver a mi hija. No me pidas que me disculpe por eso."
+
+msgid "historia.reunion_3"
+msgstr "Mi tripulación está ahí abajo. La puerta al Corazón tiene un sello en la cumbre, y el sello tiene guardián."
+
+msgid "historia.reunion_4"
+msgstr "La nave de recogida está entrando en órbita. No queda mucho."
+
+msgid "historia.reunion_5"
+msgstr "Lleva la capa más gruesa que sepas hacer y leña para una hoguera. Arriba se muere de frío antes que de golpes."
+
+msgid "historia.sello_1"
+msgstr "...el invierno guarda mi puerta... no sabe que te llamé..."
+
+msgid "historia.hiemal_1"
+msgstr "El sello está abierto. Desde aquí se baja al Corazón."
+
+msgid "historia.bajar_1"
+msgstr "Has llegado. Los Tejedores no nos fuimos: nos quedamos dentro. Ahora decide."
+
+msgid "historia.bajar_2"
+msgstr "Hay un altar por cada cosa que puedes hacer. Léelos con calma. Sea cual sea, estoy contigo."
+
+msgid "historia.diarios_1"
+msgstr "Matrícula del Consorcio Halden en los tres. Once años de antigüedad. De esa expedición no existe ningún informe."
+
+msgid "historia.voces_1"
+msgstr "(por radio) Los he oído despedirse. Los tres. Gracias."
+
+msgid "historia.companero_1"
+msgstr "Has hecho un amigo. Lo anoto como el primer acuerdo diplomático con la fauna local."
+
+# --- Diarios, estelas, piezas y voces ---
+
+msgid "titulo.diario_1"
+msgstr "Diario, día 4"
+
+msgid "pagina.diario_1"
+msgstr "Perforamos mañana. El mando dice que la veta de cristal bajo la colina vale la expedición entera. — S."
+
+msgid "titulo.diario_2"
+msgstr "Diario, día 9"
+
+msgid "pagina.diario_2"
+msgstr "Desde que perforamos, los animales no duermen. Anoche uno embistió el campamento hasta romperse el cráneo. — S."
+
+msgid "titulo.diario_3"
+msgstr "Diario, día 23"
+
+msgid "pagina.diario_3"
+msgstr "Oigo a Varga llamarme desde las ruinas. Varga murió el martes. Me voy a las montañas. No me sigáis. — S."
+
+msgid "titulo.estela_1"
+msgstr "Estela del agua"
+
+msgid "pagina.estela_1"
+msgstr "«Raíz» y «sangre» se escriben con el mismo signo."
+
+msgid "titulo.estela_2"
+msgstr "Estela del sueño"
+
+msgid "pagina.estela_2"
+msgstr "«No morimos: nos quedamos dentro, escuchando»."
+
+msgid "titulo.estela_3"
+msgstr "Estela del aviso"
+
+msgid "pagina.estela_3"
+msgstr "«Quien abra la piedra viva abrirá la Fiebre»."
+
+msgid "titulo.pieza"
+msgstr "Pieza de la Vigía"
+
+msgid "pagina.pieza_1"
+msgstr "Un regulador de potencia, medio enterrado. Aún zumba."
+
+msgid "pagina.pieza_2"
+msgstr "La antena plegable. Teo va a llorar de alegría."
+
+msgid "pagina.pieza_3"
+msgstr "La caja del registro de vuelo. Está intacta."
+
+msgid "pagina.voz_1"
+msgstr "Diles que no perforen. Díselo a la que sostenía la broca: no fue solo culpa suya."
+
+msgid "pagina.voz_2"
+msgstr "Aquí dentro no hace frío. Pero quiero irme."
+
+msgid "pagina.voz_3"
+msgstr "¿Sable sigue viva? Entonces alguien ganó algo."
+
+msgid "titulo.inscripcion"
+msgstr "Inscripción"
+
+msgid "pagina.inscripcion"
+msgstr "Primero lo que bebe. Después lo que da calor. Al final lo que sostiene."
+
+# --- Los finales ---
+
+msgid "altar.sanar"
+msgstr "Sanar: curar el Corazón"
+
+msgid "titulo.fin_sanar"
+msgstr "Final: Sanar"
+
+msgid "final.sanar_1"
+msgstr "Gracias."
+
+msgid "final.sanar_2"
+msgstr "La Fiebre se apaga. Una tormenta que dura nueve días aleja la nave del Consorcio. Te quedas en Nhal para cuidarlo."
+
+msgid "altar.volver"
+msgstr "Volver: encender la baliza con su energía"
+
+msgid "titulo.fin_volver"
+msgstr "Final: Volver"
+
+msgid "final.volver_1"
+msgstr "Funciona... ¡funciona!"
+
+msgid "final.volver_2"
+msgstr "Te rescatan. Desde la órbita, las manchas de la Fiebre siguen creciendo sobre Nhal."
+
+msgid "altar.dominar"
+msgstr "Dominar: cumplir la Directiva 7"
+
+msgid "titulo.fin_dominar"
+msgstr "Final: Dominar"
+
+msgid "final.dominar_1"
+msgstr "Directiva 7 cumplida. Lo siento."
+
+msgid "final.dominar_2"
+msgstr "Vuelves a casa con una fortuna. Años después, un informe del Consorcio anota que Nhal ha dejado de emitir."
+
+msgid "altar.unirse"
+msgstr "Unirse: fundirte con la Raíz"
+
+msgid "titulo.fin_unirse"
+msgstr "Final: Unirse"
+
+msgid "final.unirse_1"
+msgstr "Ven. No duele."
+
+msgid "final.unirse_2"
+msgstr "Ya no tienes manos. Tienes ríos. Cuando cae la siguiente nave, eres tú quien la guía hasta la playa."
+
+msgid "altar.secreto"
+msgstr "Secreto: abrir la Raíz para que salgan"
+
+msgid "titulo.fin_secreto"
+msgstr "Final: Secreto"
+
+msgid "final.secreto_1"
+msgstr "Lo que entró puede salir, si alguien recuerda sus nombres."
+
+msgid "final.secreto_2"
+msgstr "Huele a mar."
+
+msgid "final.secreto_3"
+msgstr "Nadie se va. La tripulación de Sable vuelve a tener cuerpo, Teo manda un mensaje a su hija y fundáis una colonia con permiso del planeta."
+
+# --- La historia: títulos, sitios y respuestas ---
+
+msgid "titulo.acto_1"
+msgstr "Fin del Acto 1"
+
+msgid "titulo.acto_2"
+msgstr "Fin del Acto 2"
+
+msgid "titulo.fin"
+msgstr "FIN"
+
+msgid "titulo.objetivo"
+msgstr "Objetivo"
+
+msgid "titulo.secundaria"
+msgstr "Misión secundaria"
+
+msgid "historia.objetivo"
+msgstr "Objetivo: %s"
+
+msgid "historia.distancia"
+msgstr "%d m al %s"
+
+msgid "historia.pagina_objetivo"
+msgstr "%s: %s."
+
+msgid "historia.pagina_secundaria"
+msgstr "%s: %s (%d/%d)"
+
+msgid "historia.terminada"
+msgstr "Has llegado al final de la historia."
+
+msgid "historia.lo_siguiente"
+msgstr "Lo siguiente: %s."
+
+msgid "historia.falta_baliza"
+msgstr "Para la baliza aún faltan: %s."
+
+msgid "historia.charla_mera"
+msgstr "Estoy reconstruyendo lo que recuerdo. Cuídate ahí fuera."
+
+msgid "historia.fin"
+msgstr "Gracias por jugar a Nhal. Puedes seguir explorando este mundo."
+
+msgid "historia.salir_cueva"
+msgstr "Para salir de la cueva, ve al portal violeta del fondo y pulsa {interactuar}. Con {guiar} la flecha te lleva hasta él."
+
+msgid "historia.sable_estelas"
+msgstr "Las tres estelas. Sin atajos."
+
+msgid "historia.sable_calor"
+msgstr "Caliéntate un rato. Y no mires la nieve como si fuera a perdonarte."
+
+msgid "historia.sable_antes"
+msgstr "No te conozco. Sigue andando."
+
+msgid "historia.teo_piezas"
+msgstr "Tres piezas. Las que echan humo, seguramente."
+
+msgid "historia.teo_agua"
+msgstr "Toma, agua del condensador. Sabe a cable, pero es agua."
+
+msgid "historia.teo_antes"
+msgstr "Ahora no puedo, se me está derritiendo un soldador."
+
+msgid "historia.teo_reunion"
+msgstr "Aquí no hay nadie más que yo afilando cosas. Vuelve luego."
+
+msgid "historia.imani_reunion"
+msgstr "Come algo, caliéntate y vuelve de una pieza."
+
+msgid "historia.imani_corteza"
+msgstr "Dos trozos de corteza amarga, en una hoguera. Es marrón, crece entre los juncos."
+
+msgid "historia.imani_cura"
+msgstr "Déjame ver... Ya está. Te he curado lo que traías."
+
+msgid "historia.imani_antes"
+msgstr "...tengo frío... luego hablamos."
+
+msgid "historia.falta_sanar"
+msgstr "Hacen falta su corazón y tres cortezas amargas."
+
+msgid "historia.falta_sanar2"
+msgstr "Hacen falta su corazón y tres cristales."
+
+msgid "historia.falta_sanar3"
+msgstr "Hacen falta su corazón y tres trozos de savia fósil."
+
+msgid "historia.vence_antes"
+msgstr "Vence antes a lo que lo guarda"
+
+msgid "historia.nodo_sano"
+msgstr "El nodo late, sano"
+
+msgid "historia.nodo_antes"
+msgstr "Algo late dentro"
+
+msgid "historia.nodo2_antes"
+msgstr "No entiendes lo que dice. Todavía"
+
+msgid "historia.nodo3_antes"
+msgstr "Algo late dentro. Todavía no"
+
+msgid "historia.sello_cerrado"
+msgstr "El sello está cerrado"
+
+msgid "historia.decide_anfitrion"
+msgstr "Eso lo decide quien abrió la partida"
+
+msgid "historia.ya_decidido"
+msgstr "Ya has decidido"
+
+msgid "historia.todavia_no"
+msgstr "Todavía no"
+
+msgid "historia.falta_secreto"
+msgstr "Para sacar a los que están dentro hay que saber quiénes son: sus diarios y sus voces. (Mira el diario con {diario}.)"
+
+msgid "historia.otra_vez"
+msgstr "Pulsa {interactuar} otra vez para decidir: %s"
+
+msgid "historia.coro_uhl"
+msgstr "¿Quieres llevarte mi sangre? Entonces tómala."
+
+msgid "historia.coro_mera"
+msgstr "Algo despierta. Si sales con vida, aún puedes cambiar de idea en otro altar."
+
+msgid "historia.voz_antes"
+msgstr "Zumba como una voz lejana. No la entiendes todavía"
+
+msgid "historia.ruina_despierta"
+msgstr "La ruina ya está despierta"
+
+msgid "historia.piedras_mal"
+msgstr "Las piedras se apagan. Ese no era el orden"
+
+msgid "historia.ruina_bien"
+msgstr "La ruina despierta"
+
+msgid "historia.piedra_enciende"
+msgstr "La piedra %s se enciende"
+
+msgid "signo.Ola"
+msgstr "Ola"
+
+msgid "signo.Sol"
+msgstr "Sol"
+
+msgid "signo.Raíz"
+msgstr "Raíz"
+
+msgid "tocar.Hablar_MERA"
+msgstr "Hablar con MERA"
+
+msgid "tocar.Hablar_Imani"
+msgstr "Hablar con Imani"
+
+msgid "tocar.Hablar_Sable"
+msgstr "Hablar con Sable"
+
+msgid "tocar.Hablar_Teo"
+msgstr "Hablar con Teo"
+
+msgid "tocar.Hablar_todos"
+msgstr "Hablar con los demás"
+
+msgid "tocar.nodo"
+msgstr "Examinar el nodo"
+
+msgid "tocar.estela"
+msgstr "Leer la estela"
+
+msgid "tocar.pieza"
+msgstr "Recuperar la pieza de la nave"
+
+msgid "tocar.sello"
+msgstr "Tocar el sello"
+
+msgid "tocar.salida"
+msgstr "Volver a la cumbre"
+
+msgid "tocar.piedra_zumba"
+msgstr "Escuchar la piedra que zumba"
+
+msgid "tocar.inscripción"
+msgstr "Leer la inscripción"
+
+msgid "tocar.piedra_Ola"
+msgstr "Tocar la piedra: Ola"
+
+msgid "tocar.piedra_Sol"
+msgstr "Tocar la piedra: Sol"
+
+msgid "tocar.piedra_Raíz"
+msgstr "Tocar la piedra: Raíz"
+
+msgid "tocar.diario"
+msgstr "Leer el diario abandonado"
+
+msgid "dialogo.ayuda"
+msgstr "{seguir}: seguir · {atras}: cerrar"
+
+msgid "consola.pantalla"
+msgstr "MERA\n> enlace activo\n> casco: dañado\n> energía: baja\n> te escucho _"
+
+# --- Créditos (datos/creditos.json) ---
+
+msgid "menu.creditos"
+msgstr "Créditos"
+
+msgid "creditos.animales"
+msgstr "Animales"
+
+msgid "creditos_info.animales"
+msgstr "Modelos de sketchfab.com/animalanimator, con licencia Creative Commons Atribución 4.0 (creativecommons.org/licenses/by/4.0). Cambios: tamaño y giro."
+
+msgid "creditos.personaje"
+msgstr "Personaje"
+
+msgid "creditos_info.personaje"
+msgstr "Cuerpo y animaciones de quaternius.com, de uso libre (CC0)."
+
+msgid "creditos.polyhaven"
+msgstr "Texturas, muebles y cielos"
+
+msgid "creditos_info.polyhaven"
+msgstr "De polyhaven.com, de uso libre (CC0)."
+
+msgid "creditos.sonidos"
+msgstr "Sonidos"
+
+msgid "creditos_info.sonidos"
+msgstr "De kenney.nl y freesound.org, de uso libre (CC0). Algunos están recortados o tienen el volumen cambiado."
+
+msgid "creditos.musica"
+msgstr "Música provisional"
+
+msgid "creditos_info.musica"
+msgstr "Hecha con suno.com, con el plan gratuito: solo para uso personal, no se puede vender."
+
+msgid "creditos.motor"
+msgstr "Motor del juego"
+
+msgid "creditos_info.motor"
+msgstr "Nhal está hecho con Godot, de uso libre (licencia MIT)."
+
+msgid "creditos.legal"
+msgstr "Textos legales"
+
+msgid "creditos_info.legal"
+msgstr "Las licencias de Godot y de lo que lleva dentro, tal como las publican sus autores."
+
+# --- Jugar con amigos: conexión y nombres ---
+
+msgid "red.sin_conexion"
+msgstr "No se ha podido conectar"
+
+msgid "red.cerrada"
+msgstr "El anfitrión ha cerrado la partida"
+
+msgid "red.no_admite"
+msgstr "No te ha dejado entrar. Comprobad que tenéis la misma versión del juego"
+
+msgid "red.nadie"
+msgstr "No contesta nadie en esa dirección"
+
+msgid "red.direccion_mal"
+msgstr "Esa dirección no vale"
+
+msgid "red.no_abierta"
+msgstr "No se ha podido abrir la partida a la red"
+
+msgid "red.recuperado"
+msgstr "Has recuperado lo que llevabas"
+
+msgid "jugador.anfitrion"
+msgstr "Anfitrión"
+
+msgid "jugador.numero_1"
+msgstr "Jugador 1"
+
+msgid "jugador.numero_2"
+msgstr "Jugador 2"
+
+msgid "jugador.numero_3"
+msgstr "Jugador 3"
+
+msgid "jugador.numero_4"
+msgstr "Jugador 4"
+
+# --- Superdios: el martillo en llamas y todo sin fin ---
+
+msgid "obra.teclas_dios"
+msgstr "{piezas}: menú de piezas · {rueda}: pieza · {girar}: girar · {material}: material\n{fuerte}: construir · {golpe}: romper lo que sea · {mejorar}: mejorar · {cambiar}: cambiar · {reparar}: reparar · {construir}: guardar el martillo"
+
+msgid "dios.nada"
+msgstr "Ahí no hay nada que se pueda romper"
+
+msgid "mochila.todo"
+msgstr "Todo"
+
+msgid "mochila.ayuda_todo"
+msgstr "{pasar} o {arrastrar} para coger lo que quieras de «Todo»: nunca se acaba. {segundo} sobre una prenda: te la pones. Lo que dejes en la última casilla de «Todo», la vacía, desaparece. {tirar} tira al suelo lo que señalas."
+
+# --- Superdios: pico y hacha; quién ha hecho el juego ---
+
+msgid "dios.pico"
+msgstr "Pico en llamas: un golpe saca rocas y minerales, o allana el suelo"
+
+msgid "dios.hacha"
+msgstr "Hacha en llamas: mata y tala de un solo golpe"
+
+msgid "creditos.autor"
+msgstr "Creador del juego"
+
+msgid "creditos_info.autor"
+msgstr "Nhal, un juego original."

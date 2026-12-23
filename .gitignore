@@ -1,0 +1,34 @@
+# Lo que Godot regenera solo (incluye export_credentials.cfg, con claves de firma)
+.godot/
+.import/
+export_credentials.cfg
+
+# Secretos y datos privados
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.keystore
+secrets*
+secretos*
+credenciales*
+
+# Partidas, ajustes y registros del jugador
+*.sav
+*.sav.anterior
+*.sav.nuevo
+ajustes.cfg
+*.log
+
+# Ejecutables y paquetes
+*.exe
+*.pck
+*.zip
+
+# La única partida que sí se guarda: la de prueba, sin datos de nadie
+!pruebas/datos/partida_referencia.sav
+
+# Fotos que se vuelven a generar solas
+arte/capturas/

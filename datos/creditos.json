@@ -1,0 +1,68 @@
+[
+	{"id": "autor", "lineas": [
+		["Instagram", "@jonathansoto06"],
+		["GitHub", "github.com/jsoto-06"]
+	]},
+	{"id": "animales", "lineas": [
+		["Animal Animator", "Nile Crocodile (Crocodylus niloticus) Animated"],
+		["Animal Animator", "Akhal-Teke Stallion — Rigged & Animated 3D Model"],
+		["Animal Animator", "Fennec Fox - 97-Bone Rig, Fur, Teeth & Anims"],
+		["Animal Animator", "Monarch Butterfly (Danaus plexippus) - Animated"],
+		["Animal Animator", "Siberian Tiger - Rigged, Animated, Fur (Amur)"]
+	]},
+	{"id": "personaje", "lineas": [
+		["Quaternius", "Universal Base Characters, Universal Animation Library"]
+	]},
+	{"id": "polyhaven", "lineas": [
+		["Amal Kumar", "Marble Cliff 05, Rusty Metal 04, Planter Pot Clay, Worn Mossy Plasterwall"],
+		["Amin", "Modern Coffee Table 01"],
+		["Benny Weimer", "Gothic Statue"],
+		["Charlotte Baglioni", "Laminate Floor 02, Metasequoia Bark, Bark Willow 02, Jolcham Oak Bark 01, Plastered Wall 05, Concrete Wall 004"],
+		["colormass", "Wool Boucle, Rough Linen"],
+		["Dairon Sanchez", "Bar Chair Round 01"],
+		["Dario Barresi", "Rock Face 03, Laminate Floor 02, Brushed Concrete 2, Concrete Wall 004"],
+		["Dennis Halbeck", "Picke Dirty 01"],
+		["Dimitrios Savva", "Worn Planks, Cracked Concrete, Pine Bark, Weathered Plank Siding, Rock Embedded Concrete, Brushed Concrete 2, Rust Coarse 01, Container Side, Metal Grate Rusty"],
+		["Ethan Place", "School Desk 01"],
+		["Gabriel Radić", "Shelf 01"],
+		["Jack Mava", "Old Military Crate"],
+		["James Ray Cock", "Planter Box 03, Planter Box 02, Wine Barrel 01, Wooden Crate 01, Vintage Grandfather Clock 01, Ornate Mirror 01, Potted Plant 04, Dining Chair 02, Modern Ceiling Lamp 01, Side Table 01, Ornate War Hammer"],
+		["Jenelle van Heerden", "Rock 07, Rock 09, Flour, Long White Tiles"],
+		["Josh Dean", "Street Lamp 02, Large Iron Gate"],
+		["Kirill Sannikov", "Gothic Cabinet 01, Gothic Commode 01, Lantern Chandelier 01, Sofa 02, Painted Wooden Table"],
+		["Kuutti Siitonen", "Wooden Stool 02, Mid Century Lounge Chair, Painted Wooden Chair 01, Industrial Wall Lamp, Electric Stove"],
+		["Michał Wiśniewski", "Vintage Spacecraft Instrument"],
+		["Patrik Pangerl", "Modern Wooden Cabinet"],
+		["Poly Haven", "Forest Leaves 02, Brown Mud Leaves 01, Sand 01, Snow 02, Tree Bark 03, Tiger Rock, Coral Fort Wall 01, Dark Rock 02, Rock Boulder Dry, Curly Teddy Natural, Leather White, Kloofendal Overcast Puresky, Kloppenheim 07 Puresky, Belfast Sunset Puresky, Goegap, Qwantani Night Puresky, Small Cave, Kloofendal 48D Partly Cloudy Puresky, Kloppenheim 06 Puresky, Overcast Soil Puresky, Wooden Axe, Wooden Handle Saber, Sledgehammer 01"],
+		["Rajil Jose Macatangay", "Lantern 01"],
+		["Rico Cilliers", "Rock Face 03, Treasure Chest, Wool Boucle, Rough Linen, Rust Coarse 01, Fancy Picture Frame 01, Potted Plant 02"],
+		["Rob Tuytel", "Coast Sand 01, Coast Sand Rocks 02, Forest Ground 01, Plywood, Bark Brown 02, Concrete Layers 02, Red Brick, Metal Plate 02, Green Metal Rust, Metal Plate, Roof Tiles 14, Metal Grate Rusty, Blue Metal Plate, Fancy Picture Frame 01"],
+		["Savva Zakharov", "Tool Cart"],
+		["Sebastian Platen", "Stone Fire Pit"],
+		["Sergej Majboroda", "Long White Tiles"],
+		["Serhii Khromov", "Wooden Table 02"],
+		["Tina", "Large Castle Door"],
+		["Ulan Cabanilla", "Folding Wooden Stool, Steel Frame Shelves 03, Round Wooden Table 02, Wooden Bookshelf Worn, Metal Office Desk, Ornate War Hammer, Wooden Axe 03"],
+		["Vibrant Nordic", "Modern Arm Chair 01"],
+		["Yann Kervran", "Vintage Grandfather Clock 01"]
+	]},
+	{"id": "sonidos", "lineas": [
+		["Kenney", "Impact Sounds, RPG Audio, Interface Sounds, Sci-Fi Sounds"],
+		["kkenny101", "Gentle Ocean Waves Loop"],
+		["NomadApe", "Wind through trees (loop)"],
+		["unfa", "Slowly Raining Loop"],
+		["KaleidacousticsAudio", "freesound.org/s/628978"],
+		["Setzilla", "freesound.org/s/173188"],
+		["lauramellis", "freesound.org/s/263115"],
+		["craigsmith", "freesound.org/s/437933"],
+		["ecfike", "freesound.org/s/132874"],
+		["MalikArsYasakani", "freesound.org/s/876576"],
+		["NearTheAtmoshphere", "freesound.org/s/676477"]
+	]},
+	{"id": "musica", "lineas": [
+		["Suno", "Vast alien world, Tide of Glass, Bosque de Lumen, Pantano del Velo, Montañas Hendidas, Desierto de Vidrio, Cumbres Blancas"]
+	]},
+	{"id": "motor", "lineas": [
+		["Godot Engine", "godotengine.org"]
+	]}
+]

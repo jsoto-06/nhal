@@ -1,0 +1,66 @@
+{
+	"intro": [["MERA", "historia.intro_1"], ["MERA", "historia.intro_2"]],
+	"principales": [
+		{"id": "mera", "lugar": "consola", "al_cumplir": [["MERA", "historia.mera_1"], ["MERA", "historia.mera_2"]]},
+		{"id": "hoguera", "lugar": "", "al_cumplir": [["MERA", "historia.hoguera_1"], ["MERA", "historia.hoguera_2"]]},
+		{"id": "baliza", "lugar": "consola", "al_cumplir": [["MERA", "historia.baliza_1"], ["MERA", "historia.baliza_2"], ["MERA", "historia.baliza_3"]]},
+		{"id": "ruina", "lugar": "ruina", "al_cumplir": [["Uhl", "historia.ruina_1"], ["MERA", "historia.ruina_2"], ["Uhl", "historia.ruina_3"], ["MERA", "historia.ruina_4"]]},
+		{"id": "guardian", "lugar": "guarida", "al_cumplir": [["MERA", "historia.guardian_1"], ["MERA", "historia.guardian_2"]]},
+		{"id": "memoria", "lugar": "consola", "al_cumplir": [["MERA", "historia.memoria_1"], ["MERA", "historia.memoria_2"], ["MERA", "historia.memoria_3"], ["titulo.acto_1", "historia.memoria_4"], ["MERA", "historia.memoria_5"]]},
+		{"id": "imani", "lugar": "imani", "al_cumplir": [["Imani", "historia.imani_1"], ["Imani", "historia.imani_2"]]},
+		{"id": "remedio", "lugar": "imani", "al_cumplir": [["Imani", "historia.remedio_1"], ["Imani", "historia.remedio_2"], ["MERA", "historia.remedio_3"]]},
+		{"id": "nodo", "lugar": "nodo", "al_cumplir": [["Uhl", "historia.nodo_1"], ["MERA", "historia.nodo_2"]]},
+		{"id": "ahogado", "lugar": "nodo", "al_cumplir": [["MERA", "historia.ahogado_1"], ["Imani", "historia.ahogado_2"]]},
+		{"id": "sanar", "lugar": "nodo", "al_cumplir": [["Uhl", "historia.sanar_1"], ["MERA", "historia.sanar_2"], ["Imani", "historia.sanar_3"], ["MERA", "historia.sanar_4"], ["MERA", "historia.sanar_5"]]},
+		{"id": "sable", "lugar": "sable", "al_cumplir": [["Sable", "historia.sable_1"], ["Sable", "historia.sable_2"]]},
+		{"id": "lengua", "lugar": "estelas", "al_cumplir": [["Uhl", "historia.lengua_1"], ["MERA", "historia.lengua_2"]]},
+		{"id": "pacto", "lugar": "sable", "al_cumplir": [["Sable", "historia.pacto_1"], ["Sable", "historia.pacto_2"]]},
+		{"id": "nodo2", "lugar": "nodo2", "al_cumplir": [["Uhl", "historia.nodo2_1"], ["MERA", "historia.nodo2_2"]]},
+		{"id": "gorm", "lugar": "nodo2", "al_cumplir": [["Sable", "historia.gorm_1"]]},
+		{"id": "sanar2", "lugar": "nodo2", "al_cumplir": [["Uhl", "historia.sanar2_1"], ["MERA", "historia.sanar2_2"], ["Sable", "historia.sanar2_3"], ["MERA", "historia.sanar2_4"], ["MERA", "historia.sanar2_5"]]},
+		{"id": "teo", "lugar": "teo", "al_cumplir": [["Teo", "historia.teo_1"], ["Teo", "historia.teo_2"]]},
+		{"id": "piezas", "lugar": "piezas", "al_cumplir": [["MERA", "historia.piezas_1"]]},
+		{"id": "registro", "lugar": "teo", "al_cumplir": [["Teo", "historia.registro_1"], ["MERA", "historia.registro_2"], ["Teo", "historia.registro_3"], ["MERA", "historia.registro_4"]]},
+		{"id": "nodo3", "lugar": "nodo3", "al_cumplir": [["Uhl", "historia.nodo3_1"], ["Sable", "historia.nodo3_2"]]},
+		{"id": "espejismo", "lugar": "nodo3", "al_cumplir": [["MERA", "historia.espejismo_1"]]},
+		{"id": "sanar3", "lugar": "nodo3", "al_cumplir": [["Uhl", "historia.sanar3_1"], ["MERA", "historia.sanar3_2"], ["MERA", "historia.sanar3_3"], ["Teo", "historia.sanar3_4"], ["Imani", "historia.sanar3_5"], ["titulo.acto_2", "historia.sanar3_6"]]},
+		{"id": "reunion", "lugar": "reunion", "al_cumplir": [["Imani", "historia.reunion_1"], ["Teo", "historia.reunion_2"], ["Sable", "historia.reunion_3"], ["MERA", "historia.reunion_4"], ["Sable", "historia.reunion_5"]]},
+		{"id": "sello", "lugar": "cumbre", "al_cumplir": [["Uhl", "historia.sello_1"]]},
+		{"id": "hiemal", "lugar": "cumbre", "al_cumplir": [["MERA", "historia.hiemal_1"]]},
+		{"id": "bajar", "lugar": "cumbre", "al_cumplir": [["Uhl", "historia.bajar_1"], ["MERA", "historia.bajar_2"]]},
+		{"id": "final", "lugar": "corazon", "al_cumplir": []}
+	],
+	"secundarias": [
+		{"id": "diarios", "eventos": ["diario_1", "diario_2", "diario_3"], "al_cumplir": [["MERA", "historia.diarios_1"]]},
+		{"id": "voces", "eventos": ["voz_1", "voz_2", "voz_3"], "al_cumplir": [["Sable", "historia.voces_1"]]},
+		{"id": "companero", "eventos": ["domado"], "al_cumplir": [["MERA", "historia.companero_1"]]}
+	],
+	"diarios": {
+		"diario_1": ["titulo.diario_1", "pagina.diario_1"],
+		"diario_2": ["titulo.diario_2", "pagina.diario_2"],
+		"diario_3": ["titulo.diario_3", "pagina.diario_3"]
+	},
+	"estelas": {
+		"estela_1": ["titulo.estela_1", "pagina.estela_1"],
+		"estela_2": ["titulo.estela_2", "pagina.estela_2"],
+		"estela_3": ["titulo.estela_3", "pagina.estela_3"]
+	},
+	"piezas": {
+		"pieza_1": ["titulo.pieza", "pagina.pieza_1"],
+		"pieza_2": ["titulo.pieza", "pagina.pieza_2"],
+		"pieza_3": ["titulo.pieza", "pagina.pieza_3"]
+	},
+	"voces": {
+		"voz_1": ["Varga", "pagina.voz_1"],
+		"voz_2": ["Ilse", "pagina.voz_2"],
+		"voz_3": ["Bruno", "pagina.voz_3"]
+	},
+	"finales": {
+		"sanar": [["Uhl", "final.sanar_1"], ["titulo.fin_sanar", "final.sanar_2"]],
+		"volver": [["Teo", "final.volver_1"], ["titulo.fin_volver", "final.volver_2"]],
+		"dominar": [["MERA", "final.dominar_1"], ["titulo.fin_dominar", "final.dominar_2"]],
+		"unirse": [["Uhl", "final.unirse_1"], ["titulo.fin_unirse", "final.unirse_2"]],
+		"secreto": [["Uhl", "final.secreto_1"], ["Varga", "final.secreto_2"], ["titulo.fin_secreto", "final.secreto_3"]]
+	},
+	"inscripcion": ["titulo.inscripcion", "pagina.inscripcion"]
+}

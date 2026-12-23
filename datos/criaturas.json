@@ -1,0 +1,17 @@
+{
+	"troton":    {"vida": 70,  "andar": 1.6, "correr": 6.0, "vista": 22, "oido": 9,  "olfato": 25, "dano": 16, "radio": 0.7, "color": "#8a6f4a", "botin": {"carne_cruda": 3, "cuero": 2, "hueso": 2},
+		"domar": {"comidas": {"baya": 1}, "veces": 3, "espera": 6, "carga": true}},
+	"cria":      {"vida": 30, "andar": 1.6, "correr": 5.5, "vista": 18, "oido": 9, "olfato": 20, "dano": 0, "radio": 0.4, "color": "#a88a62", "botin": {"carne_cruda": 1, "cuero": 1},
+		"domar": {"comidas": {"baya": 1}, "veces": 3, "espera": 6, "carga": true}},
+	"rastrillo": {"vida": 20,  "andar": 1.2, "correr": 5.0, "vista": 14, "oido": 10, "olfato": 12, "dano": 0,  "radio": 0.35, "color": "#6a5a6a", "botin": {"carne_cruda": 1}},
+	"tigre":     {"vida": 120, "andar": 1.4, "correr": 6.5, "vista": 18, "oido": 9,  "olfato": 18, "dano": 24, "radio": 0.8, "color": "#c8782a", "cazador": true, "botin": {"carne_cruda": 4, "cuero": 3, "hueso": 2}},
+	"lobo":      {"vida": 45,  "andar": 1.5, "correr": 6.3, "vista": 24, "oido": 13, "olfato": 30, "dano": 9,  "radio": 0.5, "color": "#948470", "cazador": true, "jauria": true, "botin": {"carne_cruda": 2, "cuero": 1, "hueso": 1},
+		"domar": {"comidas": {"carne_cruda": 1, "carne_asada": 2}, "veces": 6, "espera": 20, "rechazo": 0.5, "defiende": true}},
+	"mandibula": {"vida": 60,  "andar": 1.0, "correr": 2.8, "vista": 0,  "oido": 0,  "olfato": 0,  "dano": 14, "radio": 0.8, "color": "#3f5a34", "botin": {"carne_cruda": 2, "cuero": 3}},
+	"ahogado":   {"vida": 420, "caparazon": 0, "andar": 2.6, "correr": 9.0, "vista": 0, "oido": 0, "olfato": 0, "dano": 18, "radio": 1.6, "color": "#2f5a50", "botin": {"corazon_ahogado": 1, "carne_cruda": 5}},
+	"gorm":      {"vida": 500, "caparazon": 0, "andar": 2.0, "correr": 8.5, "vista": 0, "oido": 0, "olfato": 0, "dano": 26, "radio": 1.8, "color": "#706a66", "botin": {"corazon_gorm": 1, "hierro": 4}},
+	"espejismo": {"vida": 380, "caparazon": 0, "andar": 3.0, "correr": 9.5, "vista": 0, "oido": 0, "olfato": 0, "dano": 22, "radio": 1.4, "color": "#c8e8f0", "botin": {"corazon_espejismo": 1, "vidrio": 6}},
+	"hiemal":    {"vida": 600, "caparazon": 0, "andar": 2.4, "correr": 9.0, "vista": 0, "oido": 0, "olfato": 0, "dano": 26, "radio": 1.8, "color": "#b8d0e8", "botin": {"aleacion": 6, "hielo_eterno": 4}},
+	"coro":      {"vida": 700, "caparazon": 0, "andar": 2.0, "correr": 8.0, "vista": 0, "oido": 0, "olfato": 0, "dano": 24, "radio": 1.8, "color": "#7a4ac0", "botin": {}},
+	"guardian":  {"vida": 320, "caparazon": 140, "andar": 2.2, "correr": 8.0, "vista": 18, "oido": 18, "olfato": 0, "dano": 24, "radio": 2.0, "color": "#7a4a5a", "botin": {"concha_guardian": 2, "carne_cruda": 8}}
+}

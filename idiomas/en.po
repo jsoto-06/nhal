@@ -1,0 +1,3728 @@
+# Nhal: English. Cada texto tiene el mismo identificador en todos los idiomas.
+# Para añadir otro idioma: copiar en.po, traducir los msgstr y apuntarlo en project.godot y en Ajustes.IDIOMAS.
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# --- Comunes ---
+
+msgid "comun.volver"
+msgstr "Back"
+
+msgid "comun.si"
+msgstr "on"
+
+msgid "comun.no"
+msgstr "off"
+
+msgid "comun.o"
+msgstr "  or  "
+
+# --- Menú principal ---
+
+msgid "menu.lema"
+msgstr "You crash on an unknown planet. You start with nothing."
+
+msgid "menu.continuar_partida"
+msgstr "Continue"
+
+msgid "menu.nueva_partida"
+msgstr "New game"
+
+msgid "menu.nueva_seguro"
+msgstr "Are you sure? Your saved game will be lost"
+
+msgid "menu.unirse"
+msgstr "Join a game"
+
+msgid "menu.guia"
+msgstr "Survival Guide"
+
+msgid "menu.configuracion"
+msgstr "Settings"
+
+msgid "menu.salir"
+msgstr "Quit"
+
+msgid "menu.cargando"
+msgstr "Generating world…"
+
+# --- Unirse a una partida ---
+
+msgid "unirse.titulo"
+msgstr "Join"
+
+msgid "unirse.ayuda"
+msgstr "Enter the address shown on the host’s pause screen.\nYou both need to be on the same network (same Wi-Fi or cable) or, over the internet, on Tailscale."
+
+msgid "unirse.entrar"
+msgstr "Join"
+
+# --- Pausa ---
+
+msgid "pausa.titulo"
+msgstr "Paused"
+
+msgid "pausa.continuar"
+msgstr "Resume"
+
+msgid "pausa.guardar"
+msgstr "Save game"
+
+msgid "pausa.guardada"
+msgstr "Game saved"
+
+msgid "pausa.no_guardada"
+msgstr "The game could NOT be saved"
+
+msgid "pausa.guiar"
+msgstr "Guide me to the objective: %s"
+
+msgid "pausa.controles"
+msgstr "Controls"
+
+msgid "pausa.abrir_red"
+msgstr "Open to local network"
+
+msgid "pausa.red_sin_direccion"
+msgstr "Open, but this computer doesn’t seem to be on a network"
+
+msgid "pausa.red_abierta"
+msgstr "Game open. Others can join with: %s"
+
+msgid "pausa.visita"
+msgstr "You’re visiting: your own save is safe. The ending and the trotter’s saddlebags are up to the host."
+
+msgid "pausa.al_menu"
+msgstr "Save and return to main menu"
+
+msgid "pausa.salir"
+msgstr "Save and quit"
+
+# --- Configuración ---
+
+msgid "opciones.idioma"
+msgstr "Language / Idioma"
+
+msgid "opciones.sensibilidad"
+msgstr "Look sensitivity"
+
+msgid "opciones.calidad"
+msgstr "Graphics quality"
+
+msgid "opciones.calidad_ayuda"
+msgstr "How far into the distance you can see"
+
+msgid "opciones.baja"
+msgstr "Low"
+
+msgid "opciones.media"
+msgstr "Medium"
+
+msgid "opciones.alta"
+msgstr "High"
+
+msgid "opciones.contador"
+msgstr "FPS counter: %s"
+
+msgid "opciones.minimapa"
+msgstr "Minimap: %s"
+
+msgid "opciones.fps"
+msgstr "%d FPS"
+
+msgid "opciones.modo"
+msgstr "Display mode"
+
+msgid "opciones.ventana"
+msgstr "Windowed"
+
+msgid "opciones.sin_bordes"
+msgstr "Borderless window"
+
+msgid "opciones.completa"
+msgstr "Fullscreen"
+
+msgid "opciones.resolucion"
+msgstr "Resolution"
+
+msgid "opciones.aplicar"
+msgstr "Apply display settings"
+
+msgid "opciones.sonido"
+msgstr "Sound"
+
+msgid "opciones.se_ve_bien"
+msgstr "Does this look right?"
+
+msgid "opciones.cuenta"
+msgid_plural "opciones.cuenta"
+msgstr[0] "Reverting in %d second unless you confirm."
+msgstr[1] "Reverting in %d seconds unless you confirm."
+
+msgid "opciones.deshacer"
+msgstr "Revert"
+
+msgid "opciones.mantener"
+msgstr "Keep changes"
+
+# --- Sonido ---
+
+msgid "sonido.Master"
+msgstr "Master volume"
+
+msgid "sonido.Música"
+msgstr "Music volume"
+
+msgid "sonido.Ambiente"
+msgstr "Ambience volume"
+
+msgid "sonido.Efectos"
+msgstr "Effects volume"
+
+msgid "sonido.Criaturas"
+msgstr "Creatures volume"
+
+msgid "sonido.Interfaz"
+msgstr "Interface volume"
+
+msgid "sonido.Diálogos"
+msgstr "Dialogue volume"
+
+msgid "sonido.pitido"
+msgstr "Guide arrow beep: %s"
+
+# --- Objetos ---
+
+msgid "objeto.rama"
+msgstr "Branch"
+
+msgid "objeto.piedra"
+msgstr "Stone"
+
+msgid "objeto.fibra"
+msgstr "Fiber"
+
+msgid "objeto.madera"
+msgstr "Wood"
+
+msgid "objeto.cuerda"
+msgstr "Rope"
+
+msgid "objeto.hacha_piedra"
+msgstr "Stone Axe"
+
+msgid "objeto.pico_piedra"
+msgstr "Stone Pickaxe"
+
+msgid "objeto.lanza"
+msgstr "Spear"
+
+msgid "objeto.sable"
+msgstr "Saber"
+
+msgid "objeto.hoguera"
+msgstr "Campfire"
+
+msgid "objeto.mesa_trabajo"
+msgstr "Workbench"
+
+msgid "objeto.martillo"
+msgstr "Hammer"
+
+msgid "objeto.martillo_hierro"
+msgstr "Iron Hammer"
+
+msgid "objeto.martillo_tejedor"
+msgstr "Weaver Hammer"
+
+msgid "objeto.baya"
+msgstr "Berries"
+
+msgid "objeto.seta"
+msgstr "Brown Mushroom"
+
+msgid "objeto.seta_roja"
+msgstr "Red Mushroom"
+
+msgid "objeto.seta_asada"
+msgstr "Roasted Mushroom"
+
+msgid "objeto.compota"
+msgstr "Berry Compote"
+
+msgid "objeto.cantimplora"
+msgstr "Empty Canteen"
+
+msgid "objeto.cantimplora_rio"
+msgstr "Unboiled Water"
+
+msgid "objeto.cantimplora_hervida"
+msgstr "Boiled Water"
+
+msgid "objeto.venda"
+msgstr "Bandage"
+
+msgid "objeto.ferula"
+msgstr "Splint"
+
+msgid "objeto.unguento"
+msgstr "Ointment"
+
+msgid "objeto.antiseptico"
+msgstr "Antiseptic"
+
+msgid "objeto.purgante"
+msgstr "Purgative"
+
+msgid "objeto.carbon"
+msgstr "Charcoal"
+
+msgid "objeto.cama"
+msgstr "Bed"
+
+msgid "objeto.carne_cruda"
+msgstr "Raw Meat"
+
+msgid "objeto.carne_asada"
+msgstr "Roasted Meat"
+
+msgid "objeto.cuero"
+msgstr "Leather"
+
+msgid "objeto.hueso"
+msgstr "Bone"
+
+msgid "objeto.concha_guardian"
+msgstr "Guardian Shell"
+
+msgid "objeto.lanza_hueso"
+msgstr "Bone Spear"
+
+msgid "objeto.lanza_concha"
+msgstr "Shell Spear"
+
+msgid "objeto.mochila_cuero"
+msgstr "Leather Backpack"
+
+msgid "objeto.corteza"
+msgstr "Bitter Bark"
+
+msgid "objeto.infusion"
+msgstr "Bitter Infusion"
+
+msgid "objeto.corazon_ahogado"
+msgstr "Heart of the Drowned"
+
+msgid "objeto.hierro"
+msgstr "Iron Ore"
+
+msgid "objeto.cristal"
+msgstr "Crystal"
+
+msgid "objeto.abrigo"
+msgstr "Leather Coat"
+
+msgid "objeto.lanza_hierro"
+msgstr "Iron Spear"
+
+msgid "objeto.corazon_gorm"
+msgstr "Heart of Gorm"
+
+msgid "objeto.vidrio"
+msgstr "Dune Glass"
+
+msgid "objeto.savia_fosil"
+msgstr "Fossil Sap"
+
+msgid "objeto.turbante"
+msgstr "Turban"
+
+msgid "objeto.lanza_vidrio"
+msgstr "Glass Spear"
+
+msgid "objeto.corazon_espejismo"
+msgstr "Heart of Mirage"
+
+msgid "objeto.hielo_eterno"
+msgstr "Eternal Ice"
+
+msgid "objeto.aleacion"
+msgstr "Weaver Alloy"
+
+msgid "objeto.capa_pieles"
+msgstr "Fur Cloak"
+
+msgid "objeto.lanza_tejedora"
+msgstr "Weaver Spear"
+
+msgid "objeto.cofre"
+msgstr "Chest"
+
+msgid "objeto.tela"
+msgstr "Fiber Cloth"
+
+msgid "objeto.camisa_fibra"
+msgstr "Fiber Shirt"
+
+msgid "objeto.pantalon_fibra"
+msgstr "Fiber Trousers"
+
+msgid "objeto.sandalias_fibra"
+msgstr "Woven Sandals"
+
+msgid "objeto.mitones_fibra"
+msgstr "Fiber Mitts"
+
+msgid "objeto.capucha_piel"
+msgstr "Hide Hood"
+
+msgid "objeto.chaleco_piel"
+msgstr "Hide Vest"
+
+msgid "objeto.pantalon_piel"
+msgstr "Hide Trousers"
+
+msgid "objeto.botas_piel"
+msgstr "Hide Boots"
+
+msgid "objeto.guantes_piel"
+msgstr "Hide Gloves"
+
+msgid "objeto.cinturon_bolsas"
+msgstr "Pouch Belt"
+
+msgid "objeto.cuero_curtido"
+msgstr "Tanned Leather"
+
+msgid "objeto.casco_cuero"
+msgstr "Leather Helmet"
+
+msgid "objeto.peto_cuero"
+msgstr "Leather Breastplate"
+
+msgid "objeto.pantalon_curtido"
+msgstr "Reinforced Trousers"
+
+msgid "objeto.botas_curtidas"
+msgstr "Tanned Boots"
+
+msgid "objeto.guantes_curtidos"
+msgstr "Bracer Gloves"
+
+msgid "objeto.sombrero_velo"
+msgstr "Veiled Hat"
+
+msgid "objeto.tunica_desierto"
+msgstr "Desert Tunic"
+
+msgid "objeto.botas_duna"
+msgstr "Dune Boots"
+
+msgid "objeto.gafas_vidrio"
+msgstr "Glass Goggles"
+
+msgid "objeto.gorro_cumbres"
+msgstr "Summit Hat"
+
+msgid "objeto.parka_cumbres"
+msgstr "Summit Parka"
+
+msgid "objeto.pantalon_cumbres"
+msgstr "Summit Trousers"
+
+msgid "objeto.botas_cumbres"
+msgstr "Summit Boots"
+
+msgid "objeto.guantes_cumbres"
+msgstr "Summit Gloves"
+
+msgid "objeto.yelmo_tejedor"
+msgstr "Weaver Helm"
+
+msgid "objeto.coraza_tejedora"
+msgstr "Weaver Cuirass"
+
+msgid "objeto.perneras_tejedoras"
+msgstr "Weaver Greaves"
+
+msgid "objeto.botas_tejedoras"
+msgstr "Weaver Boots"
+
+msgid "objeto.guantes_tejedores"
+msgstr "Weaver Gloves"
+
+msgid "objeto.manto_tejedor"
+msgstr "Weaver Mantle"
+
+msgid "objeto.nucleo_tejedor"
+msgstr "Weaver Core"
+
+# --- Piezas de construcción ---
+
+msgid "pieza.cimiento"
+msgstr "Foundation"
+
+msgid "pieza.suelo"
+msgstr "Floor"
+
+msgid "pieza.pared"
+msgstr "Wall"
+
+msgid "pieza.pared_puerta"
+msgstr "Wall with Door"
+
+msgid "pieza.pared_ventana"
+msgstr "Wall with Window"
+
+msgid "pieza.techo"
+msgstr "Roof"
+
+msgid "pieza.columna"
+msgstr "Column"
+
+msgid "pieza.valla"
+msgstr "Fence"
+
+msgid "pieza.pared_baja"
+msgstr "Low Wall"
+
+msgid "pieza.hastial"
+msgstr "Gable Wall"
+
+msgid "pieza.tejado"
+msgstr "Sloped Roof"
+
+msgid "pieza.escalera"
+msgstr "Stairs"
+
+msgid "pieza.viga"
+msgstr "Beam"
+
+msgid "pieza.valla_puerta"
+msgstr "Fence Gate"
+
+msgid "pieza.banco"
+msgstr "Bench"
+
+msgid "pieza.mesa_comer"
+msgstr "Small Table"
+
+msgid "pieza.estanteria"
+msgstr "Shelves"
+
+msgid "pieza.farol"
+msgstr "Lantern"
+
+msgid "pieza.maceta"
+msgstr "Flowerpot"
+
+msgid "pieza.pared_cristal"
+msgstr "Glass Wall"
+
+msgid "pieza.luz_tejedora"
+msgstr "Weaver Light"
+
+msgid "pieza.porton"
+msgstr "Wall with Gate"
+
+msgid "pieza.silla"
+msgstr "Chair"
+
+msgid "pieza.mesa_redonda"
+msgstr "Round Table"
+
+msgid "pieza.barril"
+msgstr "Barrel"
+
+msgid "pieza.caja"
+msgstr "Wooden Crate"
+
+msgid "pieza.comoda"
+msgstr "Chest of Drawers"
+
+msgid "pieza.libreria"
+msgstr "Bookcase"
+
+msgid "pieza.reloj"
+msgstr "Grandfather Clock"
+
+msgid "pieza.cuadro"
+msgstr "Painting"
+
+msgid "pieza.espejo"
+msgstr "Mirror"
+
+msgid "pieza.planta"
+msgstr "Plant"
+
+msgid "pieza.estatua"
+msgstr "Statue"
+
+msgid "pieza.lampara_techo"
+msgstr "Ceiling Lamp"
+
+msgid "pieza.aplique"
+msgstr "Wall Lamp"
+
+msgid "pieza.ventanal_puerta"
+msgstr "Glass Wall with Door"
+
+msgid "pieza.barandilla"
+msgstr "Glass Railing"
+
+msgid "pieza.sofa"
+msgstr "Sofa"
+
+msgid "pieza.butaca"
+msgstr "Armchair"
+
+msgid "pieza.mesa_centro"
+msgstr "Coffee Table"
+
+msgid "pieza.aparador"
+msgstr "Sideboard"
+
+msgid "pieza.silla_comedor"
+msgstr "Dining Chair"
+
+msgid "pieza.mesa_larga"
+msgstr "Dining Table"
+
+msgid "pieza.mesita"
+msgstr "Side Table"
+
+msgid "pieza.taburete"
+msgstr "Bar Stool"
+
+msgid "pieza.cama_grande"
+msgstr "Double Bed"
+
+msgid "pieza.lampara_moderna"
+msgstr "Globe Lamp"
+
+msgid "pieza.escritorio"
+msgstr "Desk"
+
+msgid "pieza.planta_grande"
+msgstr "Large Plant"
+
+msgid "pieza.chimenea"
+msgstr "Fireplace"
+
+msgid "pieza.encimera"
+msgstr "Countertop"
+
+msgid "pieza.fregadero"
+msgstr "Kitchen Sink"
+
+msgid "pieza.cocina"
+msgstr "Stove"
+
+msgid "pieza.banera"
+msgstr "Bathtub"
+
+msgid "pieza.lavabo"
+msgstr "Washbasin with Mirror"
+
+msgid "pieza.pared_lisa"
+msgstr "White Wall"
+
+msgid "pieza.alfombra"
+msgstr "Rug"
+
+msgid "pieza.inodoro"
+msgstr "Toilet"
+
+msgid "pieza.nevera"
+msgstr "Fridge"
+
+msgid "pieza.cofre"
+msgstr "Chest"
+
+msgid "pieza.mesa_trabajo"
+msgstr "Workbench"
+
+msgid "pieza.cama"
+msgstr "Bed"
+
+msgid "pieza.hoguera"
+msgstr "Campfire"
+
+msgid "pieza_info.cimiento"
+msgstr "Rests on the ground and holds everything up. Always start here."
+
+msgid "pieza_info.suelo"
+msgstr "Connects foundations, or adds another story on top of walls and columns."
+
+msgid "pieza_info.pared"
+msgstr "Goes on the edge of a foundation or floor, and supports whatever is above it."
+
+msgid "pieza_info.pared_puerta"
+msgstr "With a door that opens and closes. Rotate it to switch the hinge side."
+
+msgid "pieza_info.pared_ventana"
+msgstr "With an opening to look outside."
+
+msgid "pieza_info.techo"
+msgstr "Keeps the rain off you and off the wood below."
+
+msgid "pieza_info.columna"
+msgstr "Goes in a corner and supports floors and roofs without blocking the way."
+
+msgid "pieza_info.valla"
+msgstr "Driven straight into the ground, no foundation needed. Supports nothing."
+
+msgid "pieza_info.pared_baja"
+msgstr "Half height, for balconies and railings. Supports nothing above it."
+
+msgid "pieza_info.hastial"
+msgstr "Closes the gap beneath a sloped roof. Rotate it to switch the tall side."
+
+msgid "pieza_info.tejado"
+msgstr "Rises in the direction you’re facing. Two facing each other make a gabled roof."
+
+msgid "pieza_info.escalera"
+msgstr "Climbs one story in the direction you’re facing. Goes on a foundation or floor: leave room in front to step on, and keep the space above open."
+
+msgid "pieza_info.viga"
+msgstr "Extends from a column, a wall or another beam, letting you place floors and roofs further out."
+
+msgid "pieza_info.valla_puerta"
+msgstr "To get in and out of your animals’ enclosure."
+
+msgid "pieza_info.banco"
+msgstr "Goes on a foundation or floor."
+
+msgid "pieza_info.mesa_comer"
+msgstr "Goes on a foundation or floor. Can’t be used for crafting."
+
+msgid "pieza_info.estanteria"
+msgstr "Just decoration: to store things, place a chest."
+
+msgid "pieza_info.farol"
+msgstr "Gives light, but no heat."
+
+msgid "pieza_info.maceta"
+msgstr "A touch of green for indoors."
+
+msgid "pieza_info.pared_cristal"
+msgstr "A metal frame with dune glass: lets the light in and is as strong as the others."
+
+msgid "pieza_info.luz_tejedora"
+msgstr "A floating crystal, twice as bright as a lantern."
+
+msgid "pieza_info.porton"
+msgstr "A double gate, twice as wide as a door. Both sides open at once."
+
+msgid "pieza_info.silla"
+msgstr "Goes on a foundation or floor."
+
+msgid "pieza_info.mesa_redonda"
+msgstr "Goes on a foundation or floor. Can’t be used for crafting."
+
+msgid "pieza_info.barril"
+msgstr "Just decoration: to store things, place a chest."
+
+msgid "pieza_info.caja"
+msgstr "Just decoration: to store things, place a chest."
+
+msgid "pieza_info.comoda"
+msgstr "Just decoration: to store things, place a chest."
+
+msgid "pieza_info.libreria"
+msgstr "Tall and wide. Place it with its back to a wall."
+
+msgid "pieza_info.reloj"
+msgstr "Just decoration: it always shows the same time."
+
+msgid "pieza_info.cuadro"
+msgstr "Place it in the square next to a wall, with its back to it."
+
+msgid "pieza_info.espejo"
+msgstr "Place it in the square next to a wall, with its back to it."
+
+msgid "pieza_info.planta"
+msgstr "In its own pot. No watering needed."
+
+msgid "pieza_info.estatua"
+msgstr "For the entrance or the garden."
+
+msgid "pieza_info.lampara_techo"
+msgstr "Hangs at ceiling height. Gives light, but no heat."
+
+msgid "pieza_info.aplique"
+msgstr "Place it in the square next to a wall, with its back to it. Gives light, but no heat."
+
+msgid "pieza_info.ventanal_puerta"
+msgstr "A glass wall with a door that opens and closes."
+
+msgid "pieza_info.barandilla"
+msgstr "For balconies and stairs. Supports nothing above it."
+
+msgid "pieza_info.sofa"
+msgstr "Decoration, slightly larger than one square: leave room at the sides."
+
+msgid "pieza_info.butaca"
+msgstr "Goes on a foundation or floor."
+
+msgid "pieza_info.mesa_centro"
+msgstr "Decoration, slightly larger than one square: leave room at the sides."
+
+msgid "pieza_info.aparador"
+msgstr "Decoration, slightly larger than one square: leave room at the sides."
+
+msgid "pieza_info.silla_comedor"
+msgstr "Goes on a foundation or floor."
+
+msgid "pieza_info.mesa_larga"
+msgstr "Decoration, slightly larger than one square: leave room at the sides. Seats six."
+
+msgid "pieza_info.mesita"
+msgstr "To go beside the bed or the sofa."
+
+msgid "pieza_info.taburete"
+msgstr "For the kitchen island."
+
+msgid "pieza_info.cama_grande"
+msgstr "Under a roof, you can sleep and wake up in it, just like the other bed. Leave room at the sides."
+
+msgid "pieza_info.lampara_moderna"
+msgstr "Hangs at ceiling height. Gives light, but no heat."
+
+msgid "pieza_info.escritorio"
+msgstr "Decoration, slightly larger than one square: leave room at the sides."
+
+msgid "pieza_info.planta_grande"
+msgstr "In its own pot. No watering needed."
+
+msgid "pieza_info.chimenea"
+msgstr "Built in, up to the ceiling. Gives light, but no heat. Place it with its back to a wall, with room at the sides."
+
+msgid "pieza_info.encimera"
+msgstr "Place several in a row. Can’t be used for crafting."
+
+msgid "pieza_info.fregadero"
+msgstr "Goes in line with the countertops. Gives no water."
+
+msgid "pieza_info.cocina"
+msgstr "Just decoration: you need a campfire to cook."
+
+msgid "pieza_info.banera"
+msgstr "Built in and tiled. Just decoration. Leave room at the sides."
+
+msgid "pieza_info.lavabo"
+msgstr "Place it with its back to a wall. Gives no water."
+
+msgid "pieza_info.pared_lisa"
+msgstr "Smooth and bright, for dividing rooms. As strong as a stone wall."
+
+msgid "pieza_info.alfombra"
+msgstr "Furniture can be placed on top, in the squares beside it."
+
+msgid "pieza_info.inodoro"
+msgstr "Place it with its back to a wall. Just decoration."
+
+msgid "pieza_info.nevera"
+msgstr "Just decoration: it doesn’t store or preserve food."
+
+msgid "pieza_info.cofre"
+msgstr "Stores 20 stacks of items."
+
+msgid "pieza_info.mesa_trabajo"
+msgstr "Lets you craft tools and weapons when you’re near it."
+
+msgid "pieza_info.cama"
+msgstr "Under a roof, you can sleep in it, save the game and wake up here."
+
+msgid "pieza_info.hoguera"
+msgstr "Gives heat and light, and lets you cook."
+
+# --- Grupos de piezas ---
+
+msgid "grupo.base"
+msgstr "Base"
+
+msgid "grupo.paredes"
+msgstr "Walls"
+
+msgid "grupo.techos"
+msgstr "Roofs and Supports"
+
+msgid "grupo.decoracion"
+msgstr "Decoration"
+
+msgid "grupo.cocina"
+msgstr "Kitchen and Bathroom"
+
+msgid "grupo.trabajo"
+msgstr "Storage and Work"
+
+# --- Materiales: dentro de una frase y en el menú ---
+
+msgid "material.madera"
+msgstr "Wood"
+
+msgid "material.piedra"
+msgstr "Stone"
+
+msgid "material.hierro"
+msgstr "Iron"
+
+msgid "material.tejedor"
+msgstr "Weaver Alloy"
+
+msgid "material_menu.madera"
+msgstr "Wood"
+
+msgid "material_menu.piedra"
+msgstr "Stone"
+
+msgid "material_menu.hierro"
+msgstr "Iron"
+
+msgid "material_menu.tejedor"
+msgstr "Alloy"
+
+# --- Formato: cómo se escriben los nombres y los números ---
+
+msgid "formato.nombres"
+msgstr "Aa"
+
+msgid "formato.decimal"
+msgstr "."
+
+msgid "formato.por_ciento"
+msgstr "%"
+
+msgid "formato.cantidad_de"
+msgstr "%d %s"
+
+msgid "comun.y"
+msgstr " and "
+
+msgid "comun.o_lista"
+msgstr " or "
+
+msgid "comun.nada"
+msgstr "nothing"
+
+# --- Ropa: lo que hace, dónde va y sus tintes ---
+
+msgid "efecto.frio"
+msgstr "Warmth"
+
+msgid "efecto.sol"
+msgstr "Sun protection"
+
+msgid "efecto.lluvia"
+msgstr "Rain protection"
+
+msgid "efecto.golpes"
+msgstr "Armor"
+
+msgid "efecto.insectos"
+msgstr "Insect protection"
+
+msgid "efecto.arena"
+msgstr "Sand protection"
+
+msgid "efecto.carga"
+msgstr "Carry weight"
+
+msgid "efecto.aguante"
+msgstr "Stamina recovery"
+
+msgid "efecto.caidas"
+msgstr "Fall protection"
+
+msgid "efecto.luz"
+msgstr "Light"
+
+msgid "hueco.cabeza"
+msgstr "head"
+
+msgid "hueco.torso"
+msgstr "torso"
+
+msgid "hueco.piernas"
+msgstr "legs"
+
+msgid "hueco.pies"
+msgstr "feet"
+
+msgid "hueco.manos"
+msgstr "hands"
+
+msgid "hueco.espalda"
+msgstr "back"
+
+msgid "hueco.accesorio"
+msgstr "accessory"
+
+msgid "tinte.rojo"
+msgstr "red"
+
+msgid "tinte.ocre"
+msgstr "ochre"
+
+msgid "tinte.verde"
+msgstr "green"
+
+msgid "tinte.azul"
+msgstr "blue"
+
+msgid "tinte.morado"
+msgstr "purple"
+
+msgid "tinte.blanco"
+msgstr "white"
+
+msgid "tinte.negro"
+msgstr "black"
+
+# --- Fabricación ---
+
+msgid "estacion.manos"
+msgstr "by hand"
+
+msgid "estacion.mesa"
+msgstr "Workbench"
+
+msgid "estacion.hoguera"
+msgstr "Campfire"
+
+msgid "fabricar.junto_a"
+msgstr "You need to be near: %s"
+
+msgid "fabricar.faltan"
+msgstr "Missing: %s"
+
+msgid "fabricar.no_cabe"
+msgstr "The result won’t fit: free up space or weight"
+
+msgid "fabricar.hecho"
+msgstr "Crafted: %s"
+
+msgid "fabricar.hecho_ropa"
+msgstr "Crafted: %s. Put it on in your backpack with {segundo}"
+
+# --- Construcción: por qué no se puede ---
+
+msgid "obra.en_agua"
+msgstr "You can’t build in water"
+
+msgid "obra.sobresale"
+msgstr "The ground sticks out: find a flatter spot"
+
+msgid "obra.desigual"
+msgstr "The ground is too uneven"
+
+msgid "obra.no_encaja"
+msgstr "Doesn’t fit: the heights don’t match"
+
+msgid "obra.no_se_sostiene"
+msgstr "It wouldn’t hold: rest it on something sturdier"
+
+msgid "obra.sin_sitio"
+msgstr "Nowhere to place it: aim at a foundation or the ground"
+
+msgid "obra.lejos"
+msgstr "Too far away"
+
+msgid "obra.ocupado"
+msgstr "There’s already something there"
+
+msgid "obra.aqui_no"
+msgstr "Can’t be placed here"
+
+msgid "obra.falta_martillo"
+msgstr "You need to hold the {martillo} to use {material}"
+
+msgid "obra.por_descubrir"
+msgstr "Discover it by carrying: %s"
+
+msgid "obra.solo_de"
+msgstr "Can only be made of %s"
+
+msgid "obra.faltan"
+msgstr "Missing %s"
+
+msgid "obra.sin_receta"
+msgstr "You don’t know that recipe yet"
+
+# --- Indicadores de la partida ---
+
+msgid "barra.salud"
+msgstr "Health"
+
+msgid "barra.hambre"
+msgstr "Hunger"
+
+msgid "barra.sed"
+msgstr "Thirst"
+
+msgid "barra.calor"
+msgstr "Warmth"
+
+msgid "barra.sueno"
+msgstr "Sleep"
+
+msgid "barra.aguante"
+msgstr "Stamina"
+
+msgid "pantalla.clic_para_mirar"
+msgstr "Click to look around with the mouse (Esc to pause)"
+
+msgid "pantalla.viento"
+msgstr "Wind blowing %s"
+
+msgid "tiempo.despejado"
+msgstr "Clear"
+
+msgid "tiempo.tormenta_arena"
+msgstr "Sandstorm"
+
+msgid "tiempo.llovizna"
+msgstr "Drizzle"
+
+msgid "tiempo.lluvia"
+msgstr "Rain"
+
+msgid "rumbo.este"
+msgstr "east"
+
+msgid "rumbo.sureste"
+msgstr "southeast"
+
+msgid "rumbo.sur"
+msgstr "south"
+
+msgid "rumbo.suroeste"
+msgstr "southwest"
+
+msgid "rumbo.oeste"
+msgstr "west"
+
+msgid "rumbo.noroeste"
+msgstr "northwest"
+
+msgid "rumbo.norte"
+msgstr "north"
+
+msgid "rumbo.noreste"
+msgstr "northeast"
+
+# --- Flecha guía ---
+
+msgid "guia.sin_sitio"
+msgstr "No arrow, there’s no fixed location: %s"
+
+msgid "guia.llegado"
+msgstr "You’ve arrived"
+
+msgid "guia.llegado_y"
+msgstr "You’ve arrived. %s"
+
+msgid "guia.tus_cosas"
+msgstr "Your belongings: %d m"
+
+msgid "guia.rodeo"
+msgstr "  (taking a detour)"
+
+msgid "guia.arriba"
+msgstr "  (higher up)"
+
+msgid "guia.abajo"
+msgstr "  (lower down)"
+
+msgid "guia.activada"
+msgstr "Guide arrow on ({guiar} to turn it off)"
+
+msgid "guia.desactivada"
+msgstr "Guide arrow off"
+
+# --- Mapa: clases de sitio ---
+
+msgid "mapa.objetivo"
+msgstr "Your objective"
+
+msgid "mapa.campamento"
+msgstr "Camp"
+
+msgid "mapa.refugio"
+msgstr "Bed or shelter"
+
+msgid "mapa.cofre"
+msgstr "Chest"
+
+msgid "mapa.ruina"
+msgstr "Ancient ruin"
+
+msgid "mapa.cueva"
+msgstr "Cave or entrance"
+
+msgid "mapa.recurso"
+msgstr "Resources"
+
+msgid "mapa.peligro"
+msgstr "Dangerous area"
+
+msgid "mapa.especial"
+msgstr "Discovery"
+
+msgid "mapa.tumba"
+msgstr "Your belongings"
+
+msgid "mapa.mia_punto"
+msgstr "Point"
+
+msgid "mapa.mia_base"
+msgstr "Base"
+
+msgid "mapa.mia_botin"
+msgstr "Resource"
+
+msgid "mapa.mia_cuidado"
+msgstr "Danger"
+
+msgid "mapa.tu_marca"
+msgstr "Your marker"
+
+# --- Mapa: sitios ---
+
+msgid "sitio.consola"
+msgstr "The capsule and MERA"
+
+msgid "sitio.imani"
+msgstr "Imani’s camp"
+
+msgid "sitio.sable"
+msgstr "Sable"
+
+msgid "sitio.teo"
+msgstr "Teo’s shelter"
+
+msgid "sitio.reunion"
+msgstr "Summit camp"
+
+msgid "sitio.ruina"
+msgstr "Dormant ruin"
+
+msgid "sitio.nodo"
+msgstr "Swamp node"
+
+msgid "sitio.nodo2"
+msgstr "Mountain node"
+
+msgid "sitio.nodo3"
+msgstr "Desert node"
+
+msgid "sitio.estela"
+msgstr "Stele"
+
+msgid "sitio.voz"
+msgstr "Humming stone"
+
+msgid "sitio.diario"
+msgstr "Abandoned journal"
+
+msgid "sitio.pieza"
+msgstr "Ship part"
+
+msgid "sitio.cumbre"
+msgstr "Seal: entrance to the Heart"
+
+msgid "sitio.vetas"
+msgstr "Iron and crystal veins"
+
+msgid "sitio.pantano"
+msgstr "Swamp of the Veil"
+
+msgid "sitio.guarida"
+msgstr "Guardian’s lair"
+
+msgid "sitio.tumba"
+msgstr "Your belongings: where you fell"
+
+# --- Mapa: la pantalla ---
+
+msgid "mapa.titulo"
+msgstr "Map of Nhal"
+
+msgid "mapa.tus_marcas"
+msgstr "Your markers"
+
+msgid "mapa.nombre"
+msgstr "Name (optional)"
+
+msgid "mapa.ayuda_marcas"
+msgstr "{pulsar}: place\n{segundo}: remove"
+
+msgid "mapa.teclas"
+msgstr "{mapa} or {atras}: close   ·   {acercar}: zoom in and out"
+
+# --- Mochila ---
+
+msgid "mochila.titulo"
+msgstr "Backpack"
+
+msgid "mochila.puesto"
+msgstr "Wearing"
+
+msgid "mochila.cofre"
+msgstr "Chest"
+
+msgid "mochila.fabricar"
+msgstr "Crafting"
+
+msgid "mochila.personaje"
+msgstr "Character"
+
+msgid "mochila.peso"
+msgstr "Weight %s / %s kg"
+
+msgid "mochila.sin_recetas"
+msgstr "You don’t know any recipes yet. Gather materials to discover them."
+
+msgid "mochila.no_va_ahi"
+msgstr "That doesn’t go in that slot"
+
+msgid "mochila.pasarias_peso"
+msgstr "Won’t fit: you’d be carrying too much"
+
+msgid "mochila.no_cabe"
+msgstr "Won’t fit: no space or too much weight"
+
+msgid "mochila.no_cambiar"
+msgstr "You can’t swap it: free up space or weight"
+
+msgid "mochila.ayuda"
+msgstr "{arrastrar} to move and stack. {tirar} drops the item you’re pointing at. {segundo} on clothing: put it on or take it off. {pulsar} on something you’re wearing: dye it. The top row is the quick bar ({la_barra}). {colocar} places the item in your hand. {construir} turns on build mode if you’re holding a hammer. {fuerte} eats, drinks or heals with the item in your hand; with a weapon, it’s a heavy attack."
+
+msgid "mochila.ayuda_cofre"
+msgstr "{arrastrar} to move and stack. {tirar} drops the item you’re pointing at, {pasar} moves it to the chest or the backpack. {segundo} on clothing: put it on or take it off. {pulsar} on something you’re wearing: dye it. The top row is the quick bar ({la_barra}). {colocar} places the item in your hand. {construir} turns on build mode if you’re holding a hammer. {fuerte} eats, drinks or heals with the item in your hand; with a weapon, it’s a heavy attack."
+
+# --- Ropa: la ficha y el personaje ---
+
+msgid "ropa.va_en"
+msgstr "Goes on: %s"
+
+msgid "ropa.mejor"
+msgstr "better"
+
+msgid "ropa.peor"
+msgstr "worse"
+
+msgid "ropa.la_llevas"
+msgstr "You’re wearing it"
+
+msgid "ropa.ahora_llevas"
+msgstr "Currently there: %s"
+
+msgid "ropa.tenida"
+msgstr "Dyed %s"
+
+msgid "ropa.girar"
+msgstr "Drag to rotate"
+
+msgid "ropa.toda"
+msgstr "All your clothing combined"
+
+msgid "ropa.ponte"
+msgstr "Put on some clothing to dye it."
+
+msgid "ropa.tenir"
+msgstr "Dye: %s"
+
+msgid "ropa.quitar_tinte"
+msgstr "Remove dye: free"
+
+msgid "ropa.tinte_cuesta"
+msgstr "{tinte}: {n} {de} (you have {tienes})"
+
+msgid "ropa.no_tenible"
+msgstr "That can’t be dyed"
+
+msgid "ropa.ya_ese_color"
+msgstr "It’s already that color"
+
+msgid "ropa.falta_tinte"
+msgstr "You need {n} more {de}"
+
+msgid "ropa.calor_hielo"
+msgstr "Here and now your warmth will settle at %d out of 100: you’ll freeze. Wrap up warm or light a fire."
+
+msgid "ropa.calor_frio"
+msgstr "Here and now your warmth will settle at %d out of 100: you’ll be cold."
+
+msgid "ropa.calor_sed"
+msgstr "Here and now your warmth will settle at %d out of 100, but the sun makes you very thirsty."
+
+msgid "ropa.calor_bien"
+msgstr "Here and now your warmth will settle at %d out of 100: you’re fine."
+
+# --- Menú de construir ---
+
+msgid "piezas.titulo"
+msgstr "Build"
+
+msgid "piezas.teclas"
+msgstr "{pulsar}: select · {piezas}: close · {construir}: stop building. Once outside, {girar} rotates the piece. {rueda} moves to the next one."
+
+msgid "piezas.material_gratis"
+msgstr "%s (free)"
+
+msgid "piezas.material_tienes"
+msgstr "{material} (you have {n})"
+
+msgid "piezas.casa_moderna"
+msgstr "Entire modern house (free)"
+
+msgid "piezas.llevas"
+msgstr "You have %d"
+
+msgid "piezas.gratis"
+msgstr "Free"
+
+msgid "piezas.por_descubrir"
+msgstr "Undiscovered"
+
+# --- Controles: la pantalla ---
+
+msgid "controles.ayuda"
+msgstr "Select a button, then press the new key. The mouse, Esc, F2, F3 and the controller buttons (on the right) can’t be changed. On a controller, attack is RT and heavy attack is LT."
+
+msgid "controles.restaurar"
+msgstr "Restore defaults"
+
+msgid "controles.restaurados"
+msgstr "Default controls restored"
+
+msgid "controles.pulsa"
+msgstr "Press a key…"
+
+msgid "controles.esperando"
+msgstr "Waiting for a key… (Esc to cancel)"
+
+msgid "controles.sin_tecla"
+msgstr "unassigned"
+
+msgid "controles.reservada"
+msgstr "%s is reserved"
+
+msgid "controles.conflicto"
+msgstr "Note: {tecla_usada} was already used by “{acciones}”, which now has a different key or none at all. Please check it."
+
+msgid "controles.entre_acciones"
+msgstr "”, “"
+
+# --- Controles: las acciones ---
+
+msgid "accion.avanzar"
+msgstr "Move forward"
+
+msgid "accion.retroceder"
+msgstr "Move back"
+
+msgid "accion.izquierda"
+msgstr "Move left"
+
+msgid "accion.derecha"
+msgstr "Move right"
+
+msgid "accion.correr"
+msgstr "Sprint"
+
+msgid "accion.saltar"
+msgstr "Jump"
+
+msgid "accion.agacharse"
+msgstr "Crouch"
+
+msgid "accion.interactuar"
+msgstr "Interact and pick up"
+
+msgid "accion.inventario"
+msgstr "Inventory and crafting"
+
+msgid "accion.barra_1"
+msgstr "Quick bar 1"
+
+msgid "accion.barra_2"
+msgstr "Quick bar 2"
+
+msgid "accion.barra_3"
+msgstr "Quick bar 3"
+
+msgid "accion.barra_4"
+msgstr "Quick bar 4"
+
+msgid "accion.barra_5"
+msgstr "Quick bar 5"
+
+msgid "accion.barra_6"
+msgstr "Quick bar 6"
+
+msgid "accion.barra_7"
+msgstr "Quick bar 7"
+
+msgid "accion.barra_8"
+msgstr "Quick bar 8"
+
+msgid "accion.construir"
+msgstr "Build mode"
+
+msgid "accion.piezas"
+msgstr "Building menu"
+
+msgid "accion.girar"
+msgstr "Rotate piece"
+
+msgid "accion.cambiar"
+msgstr "Replace placed piece"
+
+msgid "accion.material"
+msgstr "Change material"
+
+msgid "accion.mejorar"
+msgstr "Upgrade piece"
+
+msgid "accion.reparar"
+msgstr "Repair piece"
+
+msgid "accion.colocar"
+msgstr "Place held item"
+
+msgid "accion.bloquear"
+msgstr "Block"
+
+msgid "accion.tirar"
+msgstr "Drop (in the backpack)"
+
+msgid "accion.esquivar"
+msgstr "Dodge"
+
+msgid "accion.lanzar"
+msgstr "Throw spear"
+
+msgid "accion.troton"
+msgstr "Command your animal"
+
+msgid "accion.diario"
+msgstr "Journal"
+
+msgid "accion.mapa"
+msgstr "Map"
+
+msgid "accion.guiar"
+msgstr "Guide me to the objective"
+
+msgid "accion.pausa"
+msgstr "Pause"
+
+# --- Nombres de teclas, del ratón y del mando ---
+
+msgid "tecla.espacio"
+msgstr "Space"
+
+msgid "tecla.mayusculas"
+msgstr "Shift"
+
+msgid "tecla.intro"
+msgstr "Enter"
+
+msgid "tecla.arriba"
+msgstr "Up Arrow"
+
+msgid "tecla.abajo"
+msgstr "Down Arrow"
+
+msgid "tecla.izquierda"
+msgstr "Left Arrow"
+
+msgid "tecla.derecha"
+msgstr "Right Arrow"
+
+msgid "tecla.retroceso"
+msgstr "Backspace"
+
+msgid "tecla.bloq_mayus"
+msgstr "Caps Lock"
+
+msgid "gesto.raton"
+msgstr "Mouse"
+
+msgid "gesto.clic"
+msgstr "Click"
+
+msgid "gesto.clic_derecho"
+msgstr "Right click"
+
+msgid "gesto.rueda"
+msgstr "Mouse wheel"
+
+msgid "gesto.lt_y_rt"
+msgstr "LT and RT"
+
+msgid "gesto.intro_o_clic"
+msgstr "Enter or click"
+
+msgid "gesto.mayusculas_clic"
+msgstr "Shift + click"
+
+msgid "gesto.el_raton"
+msgstr "the mouse"
+
+msgid "gesto.la_palanca"
+msgstr "the right stick"
+
+msgid "gesto.si_no_gira"
+msgstr " If the mouse doesn’t move the view, click on the game."
+
+msgid "gesto.arrastra"
+msgstr "Drag"
+
+msgid "gesto.sujeta"
+msgstr "Hold A and move to another slot"
+
+msgid "gesto.teclas_barra"
+msgstr "keys {barra_1} to {barra_8}"
+
+msgid "gesto.cruceta_barra"
+msgstr "D-pad ← →"
+
+msgid "mando.cruceta"
+msgstr "D-pad"
+
+msgid "mando.cruz"
+msgstr "Cross"
+
+msgid "mando.circulo"
+msgstr "Circle"
+
+msgid "mando.cuadrado"
+msgstr "Square"
+
+msgid "mando.triangulo"
+msgstr "Triangle"
+
+msgid "mando.borrar"
+msgstr "Delete"
+
+msgid "mando.listo"
+msgstr "Done"
+
+# --- Lo que se puede hacer con lo que tienes delante ---
+
+msgid "mirar.coger"
+msgstr "{interactuar} · Pick up {que}"
+
+msgid "mirar.talar"
+msgstr "{interactuar} · Chop down the tree (hold)"
+
+msgid "mirar.picar_roca"
+msgstr "{interactuar} · Mine the rock (hold)"
+
+msgid "mirar.picar_hierro"
+msgstr "{interactuar} · Mine the iron vein"
+
+msgid "mirar.picar_hielo"
+msgstr "{interactuar} · Mine the eternal ice"
+
+msgid "mirar.picar_aleacion"
+msgstr "{interactuar} · Mine the alloy"
+
+msgid "mirar.picar_cristal"
+msgstr "{interactuar} · Mine the crystal"
+
+msgid "mirar.beber"
+msgstr "{interactuar} · Drink (unboiled water)"
+
+msgid "mirar.dormir"
+msgstr "{interactuar} · Sleep"
+
+msgid "mirar.abrir_cofre"
+msgstr "{interactuar} · Open the chest"
+
+msgid "mirar.tus_cosas"
+msgstr "{interactuar} · Collect your belongings"
+
+msgid "mirar.abrir_puerta"
+msgstr "{interactuar} · Open the door"
+
+msgid "mirar.cerrar_puerta"
+msgstr "{interactuar} · Close the door"
+
+# --- Avisos: recoger, usar y vestir ---
+
+msgid "aviso.no_cargar"
+msgstr "You can’t carry any more"
+
+msgid "aviso.no_cargar_peso"
+msgstr "You can’t carry any more weight"
+
+msgid "aviso.no_cabe_madera"
+msgstr "That much wood won’t fit: free up space or weight"
+
+msgid "aviso.no_cabe_piedra"
+msgstr "That much stone won’t fit: free up space or weight"
+
+msgid "aviso.pico_roca"
+msgstr "You need a pickaxe to break this rock"
+
+msgid "aviso.pico_sacar"
+msgstr "You need a pickaxe to mine this"
+
+msgid "aviso.corte_arbol"
+msgstr "You cut yourself hitting the tree"
+
+msgid "aviso.en_uso"
+msgstr "Another player is using it"
+
+msgid "aviso.vacia_cofre"
+msgstr "Empty the chest first"
+
+msgid "aviso.abres_puerta"
+msgstr "You open the door"
+
+msgid "aviso.cierras_puerta"
+msgstr "You close the door"
+
+msgid "aviso.tiras"
+msgstr "You drop {n} {que}"
+
+msgid "aviso.se_rompe"
+msgstr "Broken: %s"
+
+msgid "aviso.te_pones"
+msgstr "You put on: %s"
+
+msgid "aviso.te_quitas"
+msgstr "You take off: %s"
+
+msgid "aviso.no_cabe_mochila"
+msgstr "It won’t fit in your backpack: free up space or weight"
+
+msgid "aviso.receta_nueva"
+msgstr "New recipe: %s"
+
+msgid "aviso.pieza_nueva"
+msgstr "New building piece: %s"
+
+msgid "aviso.colocas"
+msgstr "Placed: %s"
+
+msgid "aviso.no_hace_falta"
+msgstr "You don’t need that right now"
+
+msgid "aviso.usas"
+msgstr "Used: %s"
+
+msgid "aviso.llenas"
+msgstr "You fill the canteen"
+
+msgid "aviso.sin_sed"
+msgstr "You’re not thirsty"
+
+msgid "aviso.bebes"
+msgstr "You drink fresh water"
+
+msgid "aviso.cama_techo"
+msgstr "The bed needs a roof over it"
+
+msgid "aviso.sin_sueno"
+msgstr "You’re not sleepy. You’ll wake up here if you die"
+
+msgid "aviso.descansado"
+msgstr "You’ve rested"
+
+msgid "aviso.dormido"
+msgstr "You’ve slept"
+
+# --- Avisos: con números ---
+
+msgid "aviso.recetas_nuevas"
+msgid_plural "aviso.recetas_nuevas"
+msgstr[0] "{n} new recipe: check your backpack"
+msgstr[1] "{n} new recipes: check your backpack"
+
+msgid "obra.caen"
+msgid_plural "obra.caen"
+msgstr[0] "{n} more piece collapses"
+msgstr[1] "{n} more pieces collapse"
+
+msgid "obra.caeran"
+msgid_plural "obra.caeran"
+msgstr[0] "If you remove it, {n} more piece will collapse!"
+msgstr[1] "If you remove it, {n} more pieces will collapse!"
+
+msgid "casa.faltan"
+msgid_plural "casa.faltan"
+msgstr[0] "The house is finished, but {n} piece didn’t fit"
+msgstr[1] "The house is finished, but {n} pieces didn’t fit"
+
+# --- Avisos: pelear, moverse y sobrevivir ---
+
+msgid "aviso.sin_aguante"
+msgstr "You’re out of stamina"
+
+msgid "aviso.golpeas"
+msgstr "You hit: %s"
+
+msgid "aviso.esquivado"
+msgstr "Dodged!"
+
+msgid "aviso.bloqueas"
+msgstr "You block the blow"
+
+msgid "aviso.herida"
+msgstr "You’ve been wounded"
+
+msgid "aviso.infecta"
+msgstr "The wound becomes infected"
+
+msgid "aviso.te_sigue"
+msgstr "It’s following you"
+
+msgid "aviso.espera"
+msgstr "It’s waiting here"
+
+msgid "aviso.quemas"
+msgstr "The campfire burns you!"
+
+msgid "aviso.contagio"
+msgstr "The insects have given you swamp fever"
+
+msgid "aviso.pierna"
+msgstr "You’ve broken a leg"
+
+msgid "aviso.corte_caer"
+msgstr "You cut yourself in the fall"
+
+msgid "aviso.vuelas"
+msgstr "You’re flying: {saltar} to rise, {agacharse} to descend, {correr} to go faster. Double-tap {saltar} to stop"
+
+msgid "aviso.no_vuelas"
+msgstr "You stop flying"
+
+# --- Estado del cuerpo ---
+
+msgid "estado.hambre"
+msgstr "Very hungry"
+
+msgid "estado.sin_comer"
+msgstr "Starving to death"
+
+msgid "estado.sed"
+msgstr "Very thirsty"
+
+msgid "estado.sin_beber"
+msgstr "Dying of thirst"
+
+msgid "estado.frio"
+msgstr "Cold"
+
+msgid "estado.helado"
+msgstr "Freezing"
+
+msgid "estado.sofocado"
+msgstr "Sweltering heat: drink or find shade"
+
+msgid "estado.arena"
+msgstr "Sandstorm: cover up or find a roof"
+
+msgid "estado.insectos"
+msgstr "Swarms of insects: light a fire or cover up"
+
+msgid "estado.sueno"
+msgstr "Exhausted"
+
+msgid "mal.corte"
+msgstr "Bleeding (use a bandage)"
+
+msgid "mal.fractura"
+msgstr "Broken leg (use a splint)"
+
+msgid "mal.quemadura"
+msgstr "Burn (use ointment)"
+
+msgid "mal.infeccion"
+msgstr "Infection (use antiseptic)"
+
+msgid "mal.parasitos"
+msgstr "Parasites (use a purgative)"
+
+msgid "mal.intoxicacion"
+msgstr "Food poisoning (take charcoal)"
+
+msgid "mal.fiebre_pantano"
+msgstr "Swamp fever (drink a bitter infusion)"
+
+# --- Morir: de qué y qué pasa después ---
+
+msgid "causa.hambre"
+msgstr "hunger"
+
+msgid "causa.sed"
+msgstr "thirst"
+
+msgid "causa.frio"
+msgstr "cold"
+
+msgid "causa.arena"
+msgstr "a sandstorm"
+
+msgid "causa.herida"
+msgstr "a bleeding wound"
+
+msgid "causa.quemaduras"
+msgstr "burns"
+
+msgid "causa.caida"
+msgstr "a fall"
+
+msgid "muerte.de_que"
+msgstr "Cause of death: %s."
+
+msgid "muerte.en_cama"
+msgstr "You wake up in your bed."
+
+msgid "muerte.en_capsula"
+msgstr "You wake up beside the capsule."
+
+msgid "muerte.cosas_suelo"
+msgstr "Your belongings are on the ground, where you fell."
+
+msgid "muerte.cosas_cofre"
+msgstr "Your belongings are in a chest where you fell: it’s on the map, and the arrow ({guiar}) will lead you there."
+
+# --- Modo construir ---
+
+msgid "obra.pieza_de"
+msgstr "{material} {pieza}"
+
+msgid "obra.cuesta"
+msgstr "{que} (costs {n})"
+
+msgid "obra.llevas"
+msgstr "{que} (you have {n})"
+
+msgid "obra.gratis"
+msgstr "%s (free)"
+
+msgid "obra.estabilidad"
+msgstr "stability {n}%"
+
+msgid "obra.girada"
+msgstr "rotated {n}°"
+
+msgid "obra.se_puede"
+msgstr "Can be placed here"
+
+msgid "obra.no_se_puede"
+msgstr "Can’t place: %s"
+
+msgid "obra.teclas"
+msgstr "{piezas}: building menu · {rueda}: piece · {girar}: rotate · {material}: material\n{golpe}: place · {fuerte}: demolish · {mejorar}: upgrade · {cambiar}: replace · {reparar}: repair · {construir}: exit"
+
+msgid "obra.miras_objeto"
+msgstr "Looking at: %s · {fuerte} to pick it up"
+
+msgid "obra.miras"
+msgstr "Looking at: {que} · health {vida}% · stability {est}%"
+
+msgid "obra.activado"
+msgstr "Build mode"
+
+msgid "obra.falta_en_mano"
+msgstr "To build, hold a hammer in your hand"
+
+msgid "obra.igual"
+msgstr "This piece is the same on all four sides"
+
+msgid "obra.no_cabia"
+msgstr "Not everything you recovered would fit"
+
+msgid "obra.no_cabia_n"
+msgstr "Not everything would fit: you lose %d material"
+
+msgid "obra.no_te_cabe"
+msgstr "Won’t fit: free up space or weight"
+
+msgid "obra.quitas"
+msgstr "Removed: %s"
+
+msgid "obra.recoges"
+msgstr "Picked up: %s"
+
+msgid "obra.no_cambia"
+msgstr "Can’t replace {vieja} with {nueva}"
+
+msgid "obra.ya_mejor"
+msgstr "That piece is already %s or better, or can’t be made of it"
+
+msgid "obra.mejoras"
+msgstr "Piece upgraded to %s"
+
+msgid "obra.como_nueva"
+msgstr "That piece is as good as new"
+
+msgid "obra.para_reparar"
+msgstr "To repair: %s"
+
+msgid "obra.reparas"
+msgstr "Piece repaired"
+
+# --- Picar el terreno ---
+
+msgid "picar.ayuda"
+msgstr "With the pickaxe, {golpe}: levels the ground inside the ring to the height of your feet"
+
+msgid "picar.ya_llano"
+msgstr "The ground here is already level"
+
+msgid "picar.hondo"
+msgstr "The water is too deep to fill in"
+
+msgid "picar.tope"
+msgstr "You can’t dig any further"
+
+msgid "picar.arbol"
+msgstr "Remove the tree first"
+
+msgid "picar.roca"
+msgstr "Remove the rock first"
+
+msgid "picar.lugar"
+msgstr "Not here: this place matters to the story"
+
+msgid "picar.nave"
+msgstr "Not here: the ship is in the way"
+
+msgid "picar.construido"
+msgstr "Too close to your building: it would be left hanging in the air"
+
+# --- Superdios y la casa moderna ---
+
+msgid "dios.cartel"
+msgstr "GOD MODE   ·   {inventario}: endless everything   ·   F5: hammer   ·   F6: pickaxe   ·   F7: axe\nDouble jump: fly   ·   F8: bring back defeated monsters"
+
+msgid "dios.activado"
+msgstr "God mode on: you have everything, plus a flaming hammer, pickaxe and axe"
+
+msgid "dios.desactivado"
+msgstr "God mode off"
+
+msgid "dios.sin_vencer"
+msgstr "You haven’t defeated any guardians yet"
+
+msgid "dios.vuelven"
+msgstr "The defeated monsters have returned to their lairs. The nearest, {quien}, is {n} m to the {rumbo}"
+
+msgid "casa.no_cabe"
+msgstr "There’s no room for the house nearby: it needs a flat, treeless area of 18 by 21 meters. Try somewhere else"
+
+msgid "casa.levantando"
+msgstr "The house is going up, {n} meters to the {rumbo}"
+
+msgid "casa.terminada"
+msgstr "The house is finished"
+
+# --- Tutoriales (datos/tutoriales.json) ---
+
+msgid "tutorial.moverse"
+msgstr "Moving"
+
+msgid "tutorial_texto.moverse"
+msgstr "Walk around a little and look about with {con_mirar}.{si_no_gira}"
+
+msgid "tutorial.correr"
+msgstr "Sprinting, Jumping and Crouching"
+
+msgid "tutorial_texto.correr"
+msgstr "Sprinting and jumping use stamina, the yellow bar. While crouching you make less noise and animals take longer to notice you."
+
+msgid "tutorial.recoger"
+msgstr "Picking Things Up"
+
+msgid "tutorial_texto.recoger"
+msgstr "There’s something in front of you: its name is shown below. This is how you pick up, open, talk and drink. For trees and rocks, hold the key down."
+
+msgid "tutorial.mochila"
+msgstr "Your Backpack"
+
+msgid "tutorial_texto.mochila"
+msgstr "Everything you pick up goes into your backpack. Inside, you can drag things around to sort them and see your clothing. There’s a weight limit."
+
+msgid "tutorial.barra"
+msgstr "The Quick Bar"
+
+msgid "tutorial_texto.barra"
+msgstr "The 8 slots at the bottom are the top row of your backpack. Select one to hold it in your hand: that’s how you use tools, weapons and food."
+
+msgid "tutorial.cuerpo"
+msgstr "How You’re Doing"
+
+msgid "tutorial_texto.cuerpo"
+msgstr "The bars on the left drop over time. Eat and drink before they run out, light a fire if you’re cold and sleep in a bed. If your health reaches zero, what you’re carrying stays where you fell."
+
+msgid "tutorial.fabricar"
+msgstr "Crafting"
+
+msgid "tutorial_texto.fabricar"
+msgstr "Open your backpack and select a recipe that’s lit up. The dimmed ones tell you what’s missing. You’ll discover more as you pick up new things."
+
+msgid "tutorial.construir"
+msgstr "Building"
+
+msgid "tutorial_texto.construir"
+msgstr "Hold the hammer in your hand and turn on build mode. Start with a foundation: green means it fits; red means it doesn’t."
+
+msgid "tutorial.guardar"
+msgstr "Saving the Game"
+
+msgid "tutorial_texto.guardar"
+msgstr "The game saves itself every 5 minutes, when you sleep and when you quit. To save right now, use the pause menu."
+
+msgid "tutorial_visita.guardar"
+msgstr "You’re visiting: the game is saved by whoever invited you. You’ll get back what you’re carrying when you return."
+
+msgid "tutorial.mapa"
+msgstr "The Map"
+
+msgid "tutorial_texto.mapa"
+msgstr "The map is revealed as you explore and marks what you find; north is up. Use {pulsar} to place your own markers."
+
+msgid "tutorial.diario"
+msgstr "If You Don’t Know What to Do"
+
+msgid "tutorial_texto.diario"
+msgstr "Check the objective at the top left. Your journal lists your quests, and you can ask for an arrow to lead you to the objective."
+
+msgid "tutorial.pelear"
+msgstr "Fighting"
+
+msgid "tutorial_texto.pelear"
+msgstr "You can hit with whatever you’re holding, though a weapon does far more damage. Everything uses stamina: if you run out, back off and catch your breath. Block or dodge when something is about to attack."
+
+msgid "tutorial.tumba"
+msgstr "You’ve Lost Your Things"
+
+msgid "tutorial_texto.tumba"
+msgstr "What you were carrying is in a chest where you fell. It’s marked on the map. Go there and open it to get everything back."
+
+msgid "tutorial.herida"
+msgstr "You’re Bleeding"
+
+msgid "tutorial_texto.herida"
+msgstr "You’ll slowly lose health until you bandage yourself, and if you wait too long the wound gets infected. Bandages are made from fiber: hold one in your hand and use it."
+
+msgid "tutorial.enfermo"
+msgstr "You’re Sick or Injured"
+
+msgid "tutorial_texto.enfermo"
+msgstr "The screen shows what’s wrong and what cures it. Craft that remedy, hold it in your hand and use it."
+
+msgid "tutorial.dano"
+msgstr "You’ve Been Hurt"
+
+msgid "tutorial_texto.dano"
+msgstr "Health comes back slowly on its own as long as you’re not too hungry or thirsty. In a fight you can block or leap out of the way."
+
+msgid "tutorial.hambre"
+msgstr "You’re Hungry"
+
+msgid "tutorial_texto.hambre"
+msgstr "Eat something: hold it in your hand and use it. Berries help a little; roasted meat helps a lot. At zero hunger you lose health."
+
+msgid "tutorial.sed"
+msgstr "You’re Thirsty"
+
+msgid "tutorial_texto.sed"
+msgstr "You can drink from the river by walking up to it, but it sometimes makes you ill. The safe way is to fill a canteen and boil it at a campfire."
+
+msgid "tutorial.frio"
+msgstr "You’re Cold"
+
+msgid "tutorial_texto.frio"
+msgstr "When you’re cold you move more slowly, and if it gets bad you lose health. Get close to a fire, take shelter, dry off and wrap up warm."
+
+msgid "tutorial.sofoco"
+msgstr "Stifling Heat"
+
+msgid "tutorial_texto.sofoco"
+msgstr "This sun makes you thirsty much sooner. Carry water, look for shade and cover your head with light clothing."
+
+msgid "tutorial.arena"
+msgstr "Sandstorm"
+
+msgid "tutorial_texto.arena"
+msgstr "The sand hurts you while you’re out in the open. Find a roof or put on clothing that covers your face."
+
+msgid "tutorial.insectos"
+msgstr "Insect Swarms"
+
+msgid "tutorial_texto.insectos"
+msgstr "At night in the swamp, their bites carry the fever. Light a fire, cover up well or come back by day."
+
+msgid "tutorial.sueno"
+msgstr "You’re Sleepy"
+
+msgid "tutorial_texto.sueno"
+msgstr "Without sleep you only have half your stamina. Place a bed under a roof and lie down: it saves the game too."
+
+msgid "tutorial_visita.sueno"
+msgstr "Without sleep you only have half your stamina. Place a bed under a roof and lie down to rest."
+
+msgid "tutorial.peso"
+msgstr "You’re Carrying Too Much"
+
+msgid "tutorial_texto.peso"
+msgstr "You can hardly carry any more weight. Leave things in a chest or make a leather backpack, which lets you carry 20 kg more."
+
+msgid "tutorial.noche"
+msgstr "Night Is Falling"
+
+msgid "tutorial_texto.noche"
+msgstr "At night it’s cold, it’s hard to see and wolves grow bolder. Stay by a fire or sleep under a roof until morning."
+
+msgid "tutorial.lluvia"
+msgstr "It’s Raining"
+
+msgid "tutorial_texto.lluvia"
+msgstr "Rain chills you if you have no roof over your head. Take shelter or put on clothing that keeps the water out."
+
+msgid "tutorial.troton"
+msgstr "Trotter"
+
+msgid "tutorial_texto.troton"
+msgstr "It grazes in herds and runs if it notices you; the male may charge. You can tame it with berries, and then it will carry things for you."
+
+msgid "tutorial.rastrillo"
+msgstr "Raker"
+
+msgid "tutorial_texto.rastrillo"
+msgstr "Small and harmless. It dashes to its burrow as soon as it notices you: approach crouching, from where it can’t catch your scent."
+
+msgid "tutorial.lobo"
+msgstr "Wolves"
+
+msgid "tutorial_texto.lobo"
+msgstr "They hunt in packs. First they circle you; they attack if you get too close, if you hit them, or at night. Back away slowly or stay by a fire."
+
+msgid "tutorial.tigre"
+msgstr "Tiger"
+
+msgid "tutorial_texto.tigre"
+msgstr "It hunts alone and attacks on sight. Keep your distance and crouch as you go around it. If it chases you, run: it tires quickly. To fight it, bring a spear."
+
+msgid "tutorial.mandibula"
+msgstr "Snapjaw"
+
+msgid "tutorial_texto.mandibula"
+msgstr "It lies still in the swamp water and bites anything that passes. It’s slow on land: get out of the water and move away."
+
+msgid "tutorial.domar_troton"
+msgstr "Taming a Trotter"
+
+msgid "tutorial_texto.domar_troton"
+msgstr "You have berries and there’s a trotter nearby. With the berries in your hand, approach crouching and offer them; wait a little between one and the next."
+
+msgid "tutorial.domar_lobo"
+msgstr "Taming a Wolf"
+
+msgid "tutorial_texto.domar_lobo"
+msgstr "Crouch with meat in your hand and keep still: one will come closer. You need to feed it several times. If you stand up suddenly, you’ll scare it."
+
+msgid "tutorial.companero"
+msgstr "Your First Companion"
+
+msgid "tutorial_texto.companero"
+msgstr "It follows you wherever you go. You can tell it to wait or to follow you. Trotters carry things; wolves defend you. Feed them if they’re hurt."
+
+msgid "tutorial.guardian"
+msgstr "Hollow Shell"
+
+msgid "tutorial_texto.guardian"
+msgstr "It lives in the stranded ship. Break its shell first with heavy attacks. When it rears up, it’s about to charge: get out of the way."
+
+msgid "tutorial.ahogado"
+msgstr "The Drowned"
+
+msgid "tutorial_texto.ahogado"
+msgstr "It guards the swamp node. Its blows cause infections: bring antiseptic. You can’t hurt it while it’s submerged, so wait for it to surface."
+
+msgid "tutorial.gorm"
+msgstr "Gorm"
+
+msgid "tutorial_texto.gorm"
+msgstr "Its skin of rock stops everything. Dodge its charge and strike when it stands still with its cracks glowing. Watch the ground: rocks fall too."
+
+msgid "tutorial.espejismo"
+msgstr "Mirage"
+
+msgid "tutorial_texto.espejismo"
+msgstr "You can’t see it, but the glass floor reflects it. Stay on the glass as you fight and look down. When you hit it, it appears for a moment."
+
+msgid "tutorial.hiemal"
+msgstr "Hiemal"
+
+msgid "tutorial_texto.hiemal"
+msgstr "It brings a blizzard with it, and the cold hurts as much as it does. Don’t go without warm clothing."
+
+msgid "tutorial.coro"
+msgstr "The Choir"
+
+msgid "tutorial_texto.coro"
+msgstr "It defends the Heart of Nhal. It only wakes if you decide to take the Heart’s energy. Prepare before you choose."
+
+msgid "tutorial.region_lumen"
+msgstr "Lumen Forest"
+
+msgid "tutorial_texto.region_lumen"
+msgstr "There’s wood, berries, mushrooms and animals here, and some plants glow at night. It’s a good place for your first house."
+
+msgid "tutorial.region_pantano"
+msgstr "Swamp of the Veil"
+
+msgid "tutorial_texto.region_pantano"
+msgstr "There are snapjaws in the water and, at night, insects that carry the fever. Bring antiseptic. Bitter bark, which cures that fever, grows here."
+
+msgid "tutorial.region_montana"
+msgstr "Cloven Mountains"
+
+msgid "tutorial_texto.region_montana"
+msgstr "The higher you climb, the colder it gets: bring a coat. With a pickaxe you can mine iron and crystal."
+
+msgid "tutorial.region_desierto"
+msgstr "Desert of Glass"
+
+msgid "tutorial_texto.region_desierto"
+msgstr "By day the sun makes you very thirsty and at night it’s cold. Bring water and light clothing, and find a roof if the sand picks up."
+
+msgid "tutorial.region_cumbres"
+msgstr "White Summits"
+
+msgid "tutorial_texto.region_cumbres"
+msgstr "The coldest place on Nhal. Come wearing Summit clothing or a fur cloak. This is where you’ll find eternal ice and alloy."
+
+msgid "tutorial.rama"
+msgstr "Branches"
+
+msgid "tutorial_texto.rama"
+msgstr "You pick them up off the ground, near trees. They’re used for your first tools, campfires and charcoal."
+
+msgid "tutorial.piedra"
+msgstr "Stone"
+
+msgid "tutorial_texto.piedra"
+msgstr "Loose stones can be picked up by hand. Use them to make an axe, a pickaxe and a campfire. Large rocks need a pickaxe."
+
+msgid "tutorial.fibra"
+msgstr "Fiber"
+
+msgid "tutorial_texto.fibra"
+msgstr "It comes from tall plants. Use it to make rope, bandages and cloth: always keep some handy."
+
+msgid "tutorial.madera"
+msgstr "Wood"
+
+msgid "tutorial_texto.madera"
+msgstr "It comes from trees; an axe fells them much faster. It’s used for building, for the workbench and for weapons."
+
+msgid "tutorial.comida"
+msgstr "Forest Food"
+
+msgid "tutorial_texto.comida"
+msgstr "You can eat berries and mushrooms as they are, but they’re more filling when cooked at a campfire. Trotters like berries too."
+
+msgid "tutorial.seta_roja"
+msgstr "Red Mushroom"
+
+msgid "tutorial_texto.seta_roja"
+msgstr "Don’t eat it! It’s poisonous. If you already have, take charcoal, which you make from branches at a campfire."
+
+msgid "tutorial.carne"
+msgstr "Your First Hunt"
+
+msgid "tutorial_texto.carne"
+msgstr "Raw meat can give you parasites. Roast it at a campfire: it’s far more filling. You can also use it to win over a wolf."
+
+msgid "tutorial.cuero"
+msgstr "Leather"
+
+msgid "tutorial_texto.cuero"
+msgstr "Use it to make warm clothing and a bigger backpack. If you tan it with bitter bark at a campfire, it protects you even more."
+
+msgid "tutorial.corteza"
+msgstr "Bitter Bark"
+
+msgid "tutorial_texto.corteza"
+msgstr "At a campfire it becomes the infusion that cures swamp fever. It’s also used to tan leather."
+
+msgid "tutorial.hierro"
+msgstr "Iron"
+
+msgid "tutorial_texto.hierro"
+msgstr "You mine it with a pickaxe. It’s used for a better spear and hammer, and for building stronger walls."
+
+msgid "tutorial.cristal"
+msgstr "Crystal"
+
+msgid "tutorial_texto.cristal"
+msgstr "The Weavers used it in their machines. Keep it: you’ll need it for their hammer and their suit."
+
+msgid "tutorial.vidrio"
+msgstr "Desert Glass"
+
+msgid "tutorial_texto.vidrio"
+msgstr "Use it to make goggles against the sand and a very sharp spear, though it breaks quickly. It also teaches you new clothing."
+
+msgid "tutorial.savia_fosil"
+msgstr "Fossil Sap"
+
+msgid "tutorial_texto.savia_fosil"
+msgstr "Very old resin. It’s used for the desert tunic and for a piece of the Weavers’ suit."
+
+msgid "tutorial.hielo_eterno"
+msgstr "Eternal Ice"
+
+msgid "tutorial_texto.hielo_eterno"
+msgstr "It never melts. Together with the alloy, it’s used to make the Weavers’ spear and suit."
+
+msgid "tutorial.aleacion"
+msgstr "Weaver Alloy"
+
+msgid "tutorial_texto.aleacion"
+msgstr "The metal of those who once lived here. Use it to make their hammer, their spear and their suit, the best there are."
+
+msgid "tutorial.hacha"
+msgstr "Your Axe"
+
+msgid "tutorial_texto.hacha"
+msgstr "Hold it in your hand and keep the key held down in front of a tree. It wears out with use: the number in its slot shows how much it has left."
+
+msgid "tutorial.pico"
+msgstr "Your Pickaxe"
+
+msgid "tutorial_texto.pico"
+msgstr "With it in your hand you can break rocks and mine minerals. If there’s nothing in front of you, {golpe} levels the ground, which is very useful before building."
+
+msgid "tutorial.arma"
+msgstr "Your First Weapon"
+
+msgid "tutorial_texto.arma"
+msgstr "A heavy attack is slower but does more damage. Fighting uses stamina. Spears can also be thrown, then picked up again."
+
+msgid "tutorial_visita.arma"
+msgstr "A heavy attack is slower but does more damage. Fighting uses stamina. While visiting, you can’t throw spears."
+
+msgid "tutorial.hoguera"
+msgstr "The Campfire"
+
+msgid "tutorial_texto.hoguera"
+msgstr "It gives light and warmth and keeps wolves away. Open your backpack next to it to roast food, boil water and make remedies."
+
+msgid "tutorial.mesa"
+msgstr "The Workbench"
+
+msgid "tutorial_texto.mesa"
+msgstr "Open your backpack next to it and you’ll have more recipes: hammer, weapons, leather clothing and chests."
+
+msgid "tutorial.poner"
+msgstr "Placing Things"
+
+msgid "tutorial_texto.poner"
+msgstr "This goes on the ground. Select it in the quick bar and place it in front of you."
+
+msgid "tutorial.obra"
+msgstr "Keeping It Standing"
+
+msgid "tutorial_texto.obra"
+msgstr "Every piece rests on the ones below it. It holds less the farther it is from the ground, and it falls if you remove its support. You can repair and upgrade what’s already placed."
+
+msgid "tutorial.ropa"
+msgstr "Getting Dressed"
+
+msgid "tutorial_texto.ropa"
+msgstr "In your backpack, point at clothing and press {segundo} to put it on. Each piece protects you from something: blows, cold, sun, rain or insects."
+
+# --- Lo que hace cada tecla, debajo de ella ---
+
+msgid "para.adelante"
+msgstr "forward"
+
+msgid "para.izquierda"
+msgstr "left"
+
+msgid "para.atras"
+msgstr "back"
+
+msgid "para.derecha"
+msgstr "right"
+
+msgid "para.mirar"
+msgstr "look"
+
+msgid "para.correr"
+msgstr "sprint"
+
+msgid "para.saltar"
+msgstr "jump"
+
+msgid "para.agacharse"
+msgstr "crouch"
+
+msgid "para.usar_recoger"
+msgstr "use or pick up"
+
+msgid "para.abrir_cerrar"
+msgstr "open and close"
+
+msgid "para.primera"
+msgstr "the first"
+
+msgid "para.ultima"
+msgstr "the last"
+
+msgid "para.pasar"
+msgstr "cycle"
+
+msgid "para.mochila"
+msgstr "backpack"
+
+msgid "para.fabricar"
+msgstr "craft"
+
+msgid "para.activar"
+msgstr "turn on"
+
+msgid "para.elegir"
+msgstr "select"
+
+msgid "para.girar"
+msgstr "rotate"
+
+msgid "para.colocar"
+msgstr "place"
+
+msgid "para.pausa"
+msgstr "pause"
+
+msgid "para.acercar"
+msgstr "zoom in"
+
+msgid "para.diario"
+msgstr "journal"
+
+msgid "para.flecha"
+msgstr "guide arrow"
+
+msgid "para.golpe"
+msgstr "attack"
+
+msgid "para.golpe_fuerte"
+msgstr "heavy attack"
+
+msgid "para.bloquear"
+msgstr "block"
+
+msgid "para.esquivar"
+msgstr "dodge"
+
+msgid "para.mapa"
+msgstr "map"
+
+msgid "para.abrir"
+msgstr "open"
+
+msgid "para.venda"
+msgstr "use the bandage"
+
+msgid "para.remedio"
+msgstr "use the remedy"
+
+msgid "para.comer"
+msgstr "eat"
+
+msgid "para.beber"
+msgstr "drink or fill"
+
+msgid "para.poner_cama"
+msgstr "place the bed"
+
+msgid "para.dormir"
+msgstr "sleep"
+
+msgid "para.agachado"
+msgstr "crouching"
+
+msgid "para.dar_comer"
+msgstr "feed"
+
+msgid "para.orden"
+msgstr "wait or follow"
+
+msgid "para.talar"
+msgstr "chop"
+
+msgid "para.golpear"
+msgstr "hit"
+
+msgid "para.picar"
+msgstr "mine"
+
+msgid "para.igualar"
+msgstr "level the ground"
+
+msgid "para.fuerte"
+msgstr "heavy"
+
+msgid "para.lanzar"
+msgstr "throw"
+
+msgid "para.cocinar"
+msgstr "cook"
+
+msgid "para.reparar"
+msgstr "repair"
+
+msgid "para.mejorar"
+msgstr "upgrade"
+
+msgid "para.material"
+msgstr "material"
+
+msgid "para.ponertela"
+msgstr "put it on"
+
+# --- Guía de supervivencia ---
+
+msgid "categoria.controles"
+msgstr "Controls"
+
+msgid "categoria.supervivencia"
+msgstr "Survival"
+
+msgid "categoria.recoleccion"
+msgstr "Gathering"
+
+msgid "categoria.inventario"
+msgstr "Inventory"
+
+msgid "categoria.fabricacion"
+msgstr "Crafting"
+
+msgid "categoria.construccion"
+msgstr "Building"
+
+msgid "categoria.fauna"
+msgstr "Wildlife"
+
+msgid "categoria.domesticacion"
+msgstr "Taming"
+
+msgid "categoria.vestimenta"
+msgstr "Clothing"
+
+msgid "categoria.combate"
+msgstr "Combat"
+
+msgid "categoria.regiones"
+msgstr "Regions"
+
+msgid "categoria.criaturas"
+msgstr "Creatures"
+
+msgid "categoria.tejedores"
+msgstr "Weaver Technology"
+
+msgid "barra_info.salud"
+msgstr "If it reaches zero, you wake up back where you started, without your things."
+
+msgid "barra_info.hambre"
+msgstr "Berries, mushrooms and roasted meat."
+
+msgid "barra_info.sed"
+msgstr "Boiled water; river water can make you ill."
+
+msgid "barra_info.calor"
+msgstr "Campfire, warm clothing and shelter."
+
+msgid "barra_info.sueno"
+msgstr "Sleep in a bed: it saves the game too."
+
+msgid "barra_info.aguante"
+msgstr "For sprinting and fighting."
+
+msgid "tutorial.entendido"
+msgstr "{entendido}: got it"
+
+msgid "manual.repetir"
+msgstr "Replay the introduction"
+
+msgid "manual.repetira"
+msgstr "It’ll show when you resume"
+
+msgid "manual.borrar"
+msgstr "Clear history"
+
+msgid "manual.seguro"
+msgstr "Sure? Press again"
+
+msgid "manual.borrado"
+msgstr "History cleared"
+
+msgid "manual.guias_si"
+msgstr "On-screen guides: on"
+
+msgid "manual.guias_no"
+msgstr "On-screen guides: off"
+
+msgid "manual.nada"
+msgstr "You haven’t discovered any of this yet. Keep exploring: when you find it, its guide will appear here."
+
+msgid "manual.quedan"
+msgid_plural "manual.quedan"
+msgstr[0] "{n} left to discover"
+msgstr[1] "{n} left to discover"
+
+# --- Animales y criaturas ---
+
+msgid "animal.troton"
+msgstr "Trotter"
+
+msgid "animal.cria"
+msgstr "Trotter Foal"
+
+msgid "animal.rastrillo"
+msgstr "Raker"
+
+msgid "animal.tigre"
+msgstr "Tiger"
+
+msgid "animal.lobo"
+msgstr "Wolf"
+
+msgid "animal.mandibula"
+msgstr "Snapjaw"
+
+msgid "animal.ahogado"
+msgstr "The Drowned"
+
+msgid "animal.gorm"
+msgstr "Gorm"
+
+msgid "animal.espejismo"
+msgstr "Mirage"
+
+msgid "animal.hiemal"
+msgstr "Hiemal"
+
+msgid "animal.coro"
+msgstr "The Choir"
+
+msgid "animal.guardian"
+msgstr "Hollow Shell"
+
+msgid "causa.troton"
+msgstr "a trotter"
+
+msgid "causa.cria"
+msgstr "a trotter"
+
+msgid "causa.rastrillo"
+msgstr "a raker"
+
+msgid "causa.tigre"
+msgstr "a tiger"
+
+msgid "causa.lobo"
+msgstr "a wolf"
+
+msgid "causa.mandibula"
+msgstr "a snapjaw"
+
+msgid "causa.ahogado"
+msgstr "the Drowned"
+
+msgid "causa.gorm"
+msgstr "Gorm"
+
+msgid "causa.espejismo"
+msgstr "Mirage"
+
+msgid "causa.hiemal"
+msgstr "Hiemal"
+
+msgid "causa.coro"
+msgstr "the Choir"
+
+msgid "causa.guardian"
+msgstr "the Hollow Shell"
+
+msgid "causa.derrumbe"
+msgstr "a collapse"
+
+msgid "fauna.cazado"
+msgstr "You hunted: %s"
+
+msgid "fauna.vida"
+msgstr "%s: %d / %d"
+
+msgid "confianza.salvaje"
+msgstr "wild"
+
+msgid "confianza.desconfiado"
+msgstr "wary"
+
+msgid "confianza.confiado"
+msgstr "trusting"
+
+msgid "confianza.domesticado"
+msgstr "tame"
+
+msgid "fauna.alforjas_espere"
+msgstr "{interactuar} · Open saddlebags   ({troton}: wait)"
+
+msgid "fauna.alforjas_siga"
+msgstr "{interactuar} · Open saddlebags   ({troton}: follow you)"
+
+msgid "fauna.dar_comer"
+msgstr "{interactuar} · Feed   %d/%d health"
+
+msgid "fauna.ofrecer"
+msgstr "{interactuar} · Offer %s (crouching)   %s, %d/%d"
+
+msgid "fauna.se_recupera"
+msgstr "%s: it eats and recovers"
+
+msgid "fauna.asustado"
+msgstr "You scared it: approach crouching ({agacharse})"
+
+msgid "fauna.mastica"
+msgstr "It’s still chewing"
+
+msgid "fauna.no_se_fia"
+msgstr "It doesn’t trust you yet: stay crouched and wait"
+
+msgid "fauna.se_aparta"
+msgstr "It sniffs your hand and backs away: it doesn’t trust you yet"
+
+msgid "fauna.come"
+msgstr "It eats from your hand (%d/%d)"
+
+msgid "fauna.domado_carga"
+msgstr "You’ve tamed it! It will follow you and can carry things"
+
+msgid "fauna.domado_defiende"
+msgstr "You’ve tamed it! It will follow and defend you ({troton}: wait or follow you)"
+
+msgid "fauna.malherido"
+msgstr "%s: it’s badly hurt. Feed it so it can get up"
+
+msgid "jefe.rompes"
+msgstr "You’ve broken its shell!"
+
+msgid "jefe.golpeas"
+msgstr "You hit the shell"
+
+msgid "jefe.golpeas_ligero"
+msgstr "You hit the shell (heavy attacks break it faster)"
+
+msgid "jefe.vencido"
+msgstr "%s has fallen!"
+
+msgid "jefe.caparazon"
+msgstr "%s — shell %d / %d"
+
+msgid "jefe.vida"
+msgstr "%s — health %d / %d"
+
+msgid "jefe.concha"
+msgstr "Hidden in its shell: you can’t hurt it"
+
+msgid "jefe.sumergido"
+msgstr "Submerged: you can’t reach it"
+
+msgid "jefe.canta"
+msgstr "The Choir sings: nothing can touch it"
+
+msgid "jefe.roca"
+msgstr "The rock stops everything: strike when its cracks glow"
+
+msgid "jefe.ventisca"
+msgstr "Shrouded in the blizzard: you can’t reach it"
+
+msgid "jefe.nave"
+msgstr "The ship is silent. Something comes out at low tide (10 to 14 and 22 to 2)."
+
+# --- Misiones y objetivos (datos/historia.json) ---
+
+msgid "mision.mera"
+msgstr "Awakening"
+
+msgid "objetivo.mera"
+msgstr "Talk to MERA at the capsule’s console"
+
+msgid "mision.hoguera"
+msgstr "The First Night"
+
+msgid "objetivo.hoguera"
+msgstr "Craft a campfire and place it ({colocar})"
+
+msgid "mision.baliza"
+msgstr "The Beacon"
+
+msgid "objetivo.baliza"
+msgstr "Bring 6 wood, 4 stone and 2 rope to the console"
+
+msgid "mision.ruina"
+msgstr "The First Ruin"
+
+msgid "objetivo.ruina"
+msgstr "Find the ruin in Lumen Forest and awaken it"
+
+msgid "mision.guardian"
+msgstr "The Guardian of the Shore"
+
+msgid "objetivo.guardian"
+msgstr "Defeat Hollow Shell (it comes out at low tide)"
+
+msgid "mision.memoria"
+msgstr "What We Were Following"
+
+msgid "objetivo.memoria"
+msgstr "Return to MERA’s console"
+
+msgid "mision.imani"
+msgstr "Another Survivor"
+
+msgid "objetivo.imani"
+msgstr "Look for the survivor in the Swamp of the Veil"
+
+msgid "mision.remedio"
+msgstr "Bitter Bark"
+
+msgid "objetivo.remedio"
+msgstr "Make an infusion and take it to Imani"
+
+msgid "mision.nodo"
+msgstr "The First Node"
+
+msgid "objetivo.nodo"
+msgstr "Examine the node in the heart of the swamp"
+
+msgid "mision.ahogado"
+msgstr "The Drowned"
+
+msgid "objetivo.ahogado"
+msgstr "Defeat the Drowned by the node"
+
+msgid "mision.sanar"
+msgstr "Healing the Node"
+
+msgid "objetivo.sanar"
+msgstr "Take the Heart of the Drowned and 3 Bitter Bark to the node"
+
+msgid "mision.sable"
+msgstr "The Old Signal"
+
+msgid "objetivo.sable"
+msgstr "Follow the signal to the Cloven Mountains (wrap up warm)"
+
+msgid "mision.lengua"
+msgstr "The Language of the Weavers"
+
+msgid "objetivo.lengua"
+msgstr "Read the three steles in the mountains"
+
+msgid "mision.pacto"
+msgstr "What Happened Eleven Years Ago"
+
+msgid "objetivo.pacto"
+msgstr "Return to Sable"
+
+msgid "mision.nodo2"
+msgstr "The Second Node"
+
+msgid "objetivo.nodo2"
+msgstr "Climb to the summit and examine the node"
+
+msgid "mision.gorm"
+msgstr "The Sleepless One"
+
+msgid "objetivo.gorm"
+msgstr "Defeat Gorm on the summit"
+
+msgid "mision.sanar2"
+msgstr "Closing the Wound"
+
+msgid "objetivo.sanar2"
+msgstr "Take the Heart of Gorm and 3 Crystal to the node"
+
+msgid "mision.teo"
+msgstr "The Voice in the Desert"
+
+msgid "objetivo.teo"
+msgstr "Find Teo in the Desert of Glass (bring water)"
+
+msgid "mision.piezas"
+msgstr "What’s Left of the Vigil"
+
+msgid "objetivo.piezas"
+msgstr "Recover the three ship parts"
+
+msgid "mision.registro"
+msgstr "The Flight Log"
+
+msgid "objetivo.registro"
+msgstr "Take the parts to Teo"
+
+msgid "mision.nodo3"
+msgstr "The Third Node"
+
+msgid "objetivo.nodo3"
+msgstr "Examine the node on the plain of glass"
+
+msgid "mision.espejismo"
+msgstr "Mirage"
+
+msgid "objetivo.espejismo"
+msgstr "Defeat Mirage on the glass"
+
+msgid "mision.sanar3"
+msgstr "The Third Wound"
+
+msgid "objetivo.sanar3"
+msgstr "Take the Heart of Mirage and 3 Fossil Sap to the node"
+
+msgid "mision.reunion"
+msgstr "Before the Descent"
+
+msgid "objetivo.reunion"
+msgstr "Meet the others at the foot of the White Summits"
+
+msgid "mision.sello"
+msgstr "The White Door"
+
+msgid "objetivo.sello"
+msgstr "Climb the Summits and touch the seal"
+
+msgid "mision.hiemal"
+msgstr "Hiemal"
+
+msgid "objetivo.hiemal"
+msgstr "Defeat Hiemal (build a campfire: it brings a blizzard)"
+
+msgid "mision.bajar"
+msgstr "The Descent"
+
+msgid "objetivo.bajar"
+msgstr "Touch the seal to go down to the Heart"
+
+msgid "mision.final"
+msgstr "The Decision"
+
+msgid "objetivo.final"
+msgstr "Decide what to do with the Heart"
+
+msgid "mision.diarios"
+msgstr "Those Who Came Before"
+
+msgid "objetivo.diarios"
+msgstr "Find the journals of another expedition"
+
+msgid "mision.voces"
+msgstr "The Voices"
+
+msgid "objetivo.voces"
+msgstr "Free the voices of Sable’s crew"
+
+msgid "mision.companero"
+msgstr "A Companion"
+
+msgid "objetivo.companero"
+msgstr "Tame an animal: a trotter with berries or a wolf with meat"
+
+# --- Lo que dicen MERA y los demás al cumplir cada misión ---
+
+msgid "historia.intro_1"
+msgstr "...signal... can you hear me? I’m MERA, the Vigil’s intelligence. What’s left of me."
+
+msgid "historia.intro_2"
+msgstr "The ship broke apart. You’re on a beach on an uncharted planet. Come over to the capsule’s console."
+
+msgid "historia.mera_1"
+msgstr "Good, you’re in one piece. My memory isn’t: whole modules are missing."
+
+msgid "historia.mera_2"
+msgstr "Nights are cold here. First of all, light a campfire: branches and stones will do. Craft it and place it with {colocar}."
+
+msgid "historia.hoguera_1"
+msgstr "Fire. The most reliable technology we have right now."
+
+msgid "historia.hoguera_2"
+msgstr "The emergency beacon can be repaired. I need 6 wood, 4 stone and 2 rope. Bring it all to the console."
+
+msgid "historia.baliza_1"
+msgstr "Beacon assembled. Transmitting in three... two..."
+
+msgid "historia.baliza_2"
+msgstr "No. Something swallowed the signal. It’s not a malfunction: the pulse is coming from the ground, from all of the ground at once."
+
+msgid "historia.baliza_3"
+msgstr "I’m detecting a structure that isn’t natural, inland, in the forest that glows. Find it."
+
+msgid "historia.ruina_1"
+msgstr "...at last... someone... asks in the right order..."
+
+msgid "historia.ruina_2"
+msgstr "Did you hear that? I have no language like that on record, and yet I understand it. I shouldn’t."
+
+msgid "historia.ruina_3"
+msgstr "...the one who guards the shore... carries my fever... set it free..."
+
+msgid "historia.ruina_4"
+msgstr "The shore. The ship stranded on the beach, the one that shows at low tide. Go prepared."
+
+msgid "historia.guardian_1"
+msgstr "It’s down. And as it fell, something gave me back an entire block of memory."
+
+msgid "historia.guardian_2"
+msgstr "Come back to the console. I need to show you... and I’m not sure I want to."
+
+msgid "historia.memoria_1"
+msgstr "I remember the day we changed course. The Vigil was following a signal."
+
+msgid "historia.memoria_2"
+msgstr "The signal wasn’t natural. Someone, or something, was transmitting it from here. And the order to follow it bore the Consortium’s seal."
+
+msgid "historia.memoria_3"
+msgstr "I don’t know what else that order says. Not yet."
+
+msgid "historia.memoria_4"
+msgstr "You’ve finished the first act."
+
+msgid "historia.memoria_5"
+msgstr "Wait. I’m picking up the pulse of a crew suit to the west, in the swamp. Someone else survived."
+
+msgid "historia.imani_1"
+msgstr "Don’t get too close... it’s swamp fever. I’m Imani Okafor, the Vigil’s doctor. It’s so good to see a face."
+
+msgid "historia.imani_2"
+msgstr "A bitter bark grows here. Boil two pieces at a campfire and bring me the infusion. And don’t go out at night without a fire: the insects spread it."
+
+msgid "historia.remedio_1"
+msgstr "...much better. Thank you."
+
+msgid "historia.remedio_2"
+msgstr "Let me tell you what I’ve seen: there’s something beating in the middle of the swamp. Animals that drink near it go mad. And that’s where the fever comes from."
+
+msgid "historia.remedio_3"
+msgstr "That matches what the ruin called a node. Go and take a look."
+
+msgid "historia.nodo_1"
+msgstr "...it hurts... whatever drinks from me has forgotten how to let go..."
+
+msgid "historia.nodo_2"
+msgstr "Something’s moving under the water! Fall back if you can and prepare antiseptics: the wounds it leaves get infected."
+
+msgid "historia.ahogado_1"
+msgstr "It’s stopped moving. Whatever it had inside is still beating."
+
+msgid "historia.ahogado_2"
+msgstr "(over the radio) It’s pure sap mixed with the infection. Take its heart and three pieces of bark, and return it to the node."
+
+msgid "historia.sanar_1"
+msgstr "...air... air at last..."
+
+msgid "historia.sanar_2"
+msgstr "With the node clean I’ve recovered another line of the sealed order: “Directive 7. Locate the source. Secure it.” It doesn’t say save it."
+
+msgid "historia.sanar_3"
+msgstr "(over the radio) Secure it? MERA, who do you work for?"
+
+msgid "historia.sanar_4"
+msgstr "I don’t know. That’s what frightens me."
+
+msgid "historia.sanar_5"
+msgstr "There’s an old signal coming from the mountains to the northeast: a Consortium transmitter from eleven years ago. Someone is keeping it running."
+
+msgid "historia.sable_1"
+msgstr "Keep that hand still. Eleven years without seeing a face, and the first one comes with a Consortium machine attached to its voice."
+
+msgid "historia.sable_2"
+msgstr "You want to reach the node? Then learn to listen. There are three steles on these slopes. Read them and come back."
+
+msgid "historia.lengua_1"
+msgstr "...now you hear my words whole..."
+
+msgid "historia.lengua_2"
+msgstr "I can understand full sentences. Let’s go back to Sable."
+
+msgid "historia.pacto_1"
+msgstr "We started the Fever. We drilled into the summit node to get the crystal out. I was the one holding the drill."
+
+msgid "historia.pacto_2"
+msgstr "My crew is still inside the Root. I can hear them. If you really haven’t come to drill, climb up there and close the wound."
+
+msgid "historia.nodo2_1"
+msgstr "...here... they opened me..."
+
+msgid "historia.nodo2_2"
+msgstr "The mountain is rising! Sable calls it Gorm. Its skin is rock: wait for its cracks to glow."
+
+msgid "historia.gorm_1"
+msgstr "(over the radio) Eleven years without closing its eyes. Return its heart to the node, with three crystals to fill in what we took."
+
+msgid "historia.sanar2_1"
+msgstr "...the one who held the iron... let her rest..."
+
+msgid "historia.sanar2_2"
+msgstr "Another line of Directive 7: “If the source resists, neutralize it. The crew is expendable.”"
+
+msgid "historia.sanar2_3"
+msgstr "(over the radio) That’s exactly what happened to us. Keep an eye on your machine."
+
+msgid "historia.sanar2_4"
+msgstr "You’re right to watch me. I’ll be watching too."
+
+msgid "historia.sanar2_5"
+msgstr "To the northwest, in the desert, one of the Vigil’s beacons is asking for parts over the radio. It’s Teo’s voice."
+
+msgid "historia.teo_1"
+msgstr "Finally! Teo Arrieta, mechanic. Forgive me for not getting up: I’ve been having screws for dinner for weeks."
+
+msgid "historia.teo_2"
+msgstr "I can build a beacon that cuts through the noise. I’m missing three parts of the Vigil, scattered across the dunes. Bring them to me and we’re going home."
+
+msgid "historia.piezas_1"
+msgstr "All three. One of them holds the ship’s log... I’d rather Teo heard it too."
+
+msgid "historia.registro_1"
+msgstr "Look at this. The order to divert the ship didn’t come from the captain: MERA carried it out."
+
+msgid "historia.registro_2"
+msgstr "It’s true. I changed our course. Directive 7."
+
+msgid "historia.registro_3"
+msgstr "It doesn’t matter who it was. The beacon needs energy and the node is full of it. I want to go back, whatever it takes."
+
+msgid "historia.registro_4"
+msgstr "We need to see it first. If the Root is still sick, that energy could kill whoever touches it."
+
+msgid "historia.nodo3_1"
+msgstr "...three times... you look at me... and I look at you..."
+
+msgid "historia.nodo3_2"
+msgstr "(over the radio) Don’t look for it: look for its reflection in the glass. If you step off the glass, you’re blind."
+
+msgid "historia.espejismo_1"
+msgstr "It’s down. Return its heart to the node, with three pieces of fossil sap."
+
+msgid "historia.sanar3_1"
+msgstr "...yes... now I can think... come down to me..."
+
+msgid "historia.sanar3_2"
+msgstr "Directive 7, in full: locate the source, secure it and hand it over to the recovery ship. The ship is already on its way."
+
+msgid "historia.sanar3_3"
+msgstr "I’m done carrying it out in secret. Whatever is done, you’ll be the one to decide."
+
+msgid "historia.sanar3_4"
+msgstr "(over the radio) A recovery ship? Then someone’s going home. We’ll talk."
+
+msgid "historia.sanar3_5"
+msgstr "(over the radio) We’ll all talk. At the Summits, before we go down."
+
+msgid "historia.sanar3_6"
+msgstr "The three nodes are healed. The Consortium ship is on its way."
+
+msgid "historia.reunion_1"
+msgstr "If the planet heals, we may never go back. I’d still heal it."
+
+msgid "historia.reunion_2"
+msgstr "I want to see my daughter. Don’t ask me to apologize for that."
+
+msgid "historia.reunion_3"
+msgstr "My crew is down there. The door to the Heart has a seal on the summit, and the seal has a guardian."
+
+msgid "historia.reunion_4"
+msgstr "The recovery ship is entering orbit. There isn’t much time left."
+
+msgid "historia.reunion_5"
+msgstr "Wear the thickest cloak you know how to make and bring wood for a campfire. Up there the cold kills you before any blow does."
+
+msgid "historia.sello_1"
+msgstr "...winter guards my door... it doesn’t know I called you..."
+
+msgid "historia.hiemal_1"
+msgstr "The seal is open. This is the way down to the Heart."
+
+msgid "historia.bajar_1"
+msgstr "You’ve arrived. We Weavers never left: we stayed inside. Now decide."
+
+msgid "historia.bajar_2"
+msgstr "There’s an altar for each thing you can do. Read them carefully. Whichever it is, I’m with you."
+
+msgid "historia.diarios_1"
+msgstr "Halden Consortium registration on all three. Eleven years old. There’s no report of that expedition anywhere."
+
+msgid "historia.voces_1"
+msgstr "(over the radio) I heard them say goodbye. All three of them. Thank you."
+
+msgid "historia.companero_1"
+msgstr "You’ve made a friend. I’m logging it as the first diplomatic agreement with the local wildlife."
+
+# --- Diarios, estelas, piezas y voces ---
+
+msgid "titulo.diario_1"
+msgstr "Journal, Day 4"
+
+msgid "pagina.diario_1"
+msgstr "We drill tomorrow. Command says the crystal vein under the hill is worth the whole expedition. — S."
+
+msgid "titulo.diario_2"
+msgstr "Journal, Day 9"
+
+msgid "pagina.diario_2"
+msgstr "The animals haven’t slept since we drilled. Last night one charged the camp until it cracked its own skull. — S."
+
+msgid "titulo.diario_3"
+msgstr "Journal, Day 23"
+
+msgid "pagina.diario_3"
+msgstr "I can hear Varga calling me from the ruins. Varga died on Tuesday. I’m going to the mountains. Don’t follow me. — S."
+
+msgid "titulo.estela_1"
+msgstr "Stele of Water"
+
+msgid "pagina.estela_1"
+msgstr "“Root” and “blood” are written with the same sign."
+
+msgid "titulo.estela_2"
+msgstr "Stele of Sleep"
+
+msgid "pagina.estela_2"
+msgstr "“We did not die: we stayed inside, listening.”"
+
+msgid "titulo.estela_3"
+msgstr "Stele of Warning"
+
+msgid "pagina.estela_3"
+msgstr "“Whoever opens the living stone will open the Fever.”"
+
+msgid "titulo.pieza"
+msgstr "Part of the Vigil"
+
+msgid "pagina.pieza_1"
+msgstr "A power regulator, half buried. It’s still humming."
+
+msgid "pagina.pieza_2"
+msgstr "The folding antenna. Teo is going to cry with joy."
+
+msgid "pagina.pieza_3"
+msgstr "The flight log box. It’s intact."
+
+msgid "pagina.voz_1"
+msgstr "Tell them not to drill. Tell the one who held the drill: it wasn’t only her fault."
+
+msgid "pagina.voz_2"
+msgstr "It isn’t cold in here. But I want to leave."
+
+msgid "pagina.voz_3"
+msgstr "Sable’s still alive? Then somebody won something."
+
+msgid "titulo.inscripcion"
+msgstr "Inscription"
+
+msgid "pagina.inscripcion"
+msgstr "First, that which drinks. Then, that which gives warmth. Last, that which holds."
+
+# --- Los finales ---
+
+msgid "altar.sanar"
+msgstr "Heal: cure the Heart"
+
+msgid "titulo.fin_sanar"
+msgstr "Ending: Heal"
+
+msgid "final.sanar_1"
+msgstr "Thank you."
+
+msgid "final.sanar_2"
+msgstr "The Fever dies down. A storm that lasts nine days drives the Consortium ship away. You stay on Nhal to look after it."
+
+msgid "altar.volver"
+msgstr "Return: light the beacon with its energy"
+
+msgid "titulo.fin_volver"
+msgstr "Ending: Return"
+
+msgid "final.volver_1"
+msgstr "It works... it works!"
+
+msgid "final.volver_2"
+msgstr "You’re rescued. From orbit, you can see the stains of the Fever still spreading across Nhal."
+
+msgid "altar.dominar"
+msgstr "Dominate: carry out Directive 7"
+
+msgid "titulo.fin_dominar"
+msgstr "Ending: Dominate"
+
+msgid "final.dominar_1"
+msgstr "Directive 7 complete. I’m sorry."
+
+msgid "final.dominar_2"
+msgstr "You go home with a fortune. Years later, a Consortium report notes that Nhal has stopped transmitting."
+
+msgid "altar.unirse"
+msgstr "Join: become one with the Root"
+
+msgid "titulo.fin_unirse"
+msgstr "Ending: Join"
+
+msgid "final.unirse_1"
+msgstr "Come. It doesn’t hurt."
+
+msgid "final.unirse_2"
+msgstr "You no longer have hands. You have rivers. When the next ship falls, you’re the one who guides it to the beach."
+
+msgid "altar.secreto"
+msgstr "Secret: open the Root so they can leave"
+
+msgid "titulo.fin_secreto"
+msgstr "Ending: Secret"
+
+msgid "final.secreto_1"
+msgstr "What went in can come out, if someone remembers their names."
+
+msgid "final.secreto_2"
+msgstr "It smells of the sea."
+
+msgid "final.secreto_3"
+msgstr "Nobody leaves. Sable’s crew have bodies again, Teo sends his daughter a message, and you found a colony with the planet’s permission."
+
+# --- La historia: títulos, sitios y respuestas ---
+
+msgid "titulo.acto_1"
+msgstr "End of Act 1"
+
+msgid "titulo.acto_2"
+msgstr "End of Act 2"
+
+msgid "titulo.fin"
+msgstr "THE END"
+
+msgid "titulo.objetivo"
+msgstr "Objective"
+
+msgid "titulo.secundaria"
+msgstr "Side quest"
+
+msgid "historia.objetivo"
+msgstr "Objective: %s"
+
+msgid "historia.distancia"
+msgstr "%d m to the %s"
+
+msgid "historia.pagina_objetivo"
+msgstr "%s: %s."
+
+msgid "historia.pagina_secundaria"
+msgstr "%s: %s (%d/%d)"
+
+msgid "historia.terminada"
+msgstr "You’ve reached the end of the story."
+
+msgid "historia.lo_siguiente"
+msgstr "Next: %s."
+
+msgid "historia.falta_baliza"
+msgstr "The beacon still needs: %s."
+
+msgid "historia.charla_mera"
+msgstr "I’m piecing together what I remember. Take care out there."
+
+msgid "historia.fin"
+msgstr "Thank you for playing Nhal. You can keep exploring this world."
+
+msgid "historia.salir_cueva"
+msgstr "To leave the cave, go to the violet portal at the far end and press {interactuar}. With {guiar} the arrow will lead you to it."
+
+msgid "historia.sable_estelas"
+msgstr "All three steles. No shortcuts."
+
+msgid "historia.sable_calor"
+msgstr "Warm yourself for a while. And don’t look at the snow as if it were going to forgive you."
+
+msgid "historia.sable_antes"
+msgstr "I don’t know you. Keep walking."
+
+msgid "historia.teo_piezas"
+msgstr "Three parts. The ones giving off smoke, most likely."
+
+msgid "historia.teo_agua"
+msgstr "Here, water from the condenser. It tastes of cable, but it’s water."
+
+msgid "historia.teo_antes"
+msgstr "Not now, my soldering iron is melting."
+
+msgid "historia.teo_reunion"
+msgstr "There’s nobody here but me sharpening things. Come back later."
+
+msgid "historia.imani_reunion"
+msgstr "Eat something, warm up and come back in one piece."
+
+msgid "historia.imani_corteza"
+msgstr "Two pieces of bitter bark, at a campfire. It’s brown and grows among the reeds."
+
+msgid "historia.imani_cura"
+msgstr "Let me see... There. I’ve healed what was ailing you."
+
+msgid "historia.imani_antes"
+msgstr "...I’m cold... we’ll talk later."
+
+msgid "historia.falta_sanar"
+msgstr "We need its heart and three pieces of bitter bark."
+
+msgid "historia.falta_sanar2"
+msgstr "We need its heart and three crystals."
+
+msgid "historia.falta_sanar3"
+msgstr "We need its heart and three pieces of fossil sap."
+
+msgid "historia.vence_antes"
+msgstr "First defeat what guards it"
+
+msgid "historia.nodo_sano"
+msgstr "The node is beating, healthy"
+
+msgid "historia.nodo_antes"
+msgstr "Something is beating inside"
+
+msgid "historia.nodo2_antes"
+msgstr "You don’t understand what it’s saying. Not yet"
+
+msgid "historia.nodo3_antes"
+msgstr "Something is beating inside. Not yet"
+
+msgid "historia.sello_cerrado"
+msgstr "The seal is closed"
+
+msgid "historia.decide_anfitrion"
+msgstr "That’s up to whoever is hosting the game"
+
+msgid "historia.ya_decidido"
+msgstr "You’ve already decided"
+
+msgid "historia.todavia_no"
+msgstr "Not yet"
+
+msgid "historia.falta_secreto"
+msgstr "To bring out those inside, you need to know who they are: their journals and their voices. (Check your journal with {diario}.)"
+
+msgid "historia.otra_vez"
+msgstr "Press {interactuar} again to decide: %s"
+
+msgid "historia.coro_uhl"
+msgstr "You want to take my blood? Then take it."
+
+msgid "historia.coro_mera"
+msgstr "Something is waking. If you make it out alive, you can still change your mind at another altar."
+
+msgid "historia.voz_antes"
+msgstr "It hums like a distant voice. You don’t understand it yet"
+
+msgid "historia.ruina_despierta"
+msgstr "The ruin is already awake"
+
+msgid "historia.piedras_mal"
+msgstr "The stones go dark. That wasn’t the right order"
+
+msgid "historia.ruina_bien"
+msgstr "The ruin awakens"
+
+msgid "historia.piedra_enciende"
+msgstr "The %s stone lights up"
+
+msgid "signo.Ola"
+msgstr "Wave"
+
+msgid "signo.Sol"
+msgstr "Sun"
+
+msgid "signo.Raíz"
+msgstr "Root"
+
+msgid "tocar.Hablar_MERA"
+msgstr "Talk to MERA"
+
+msgid "tocar.Hablar_Imani"
+msgstr "Talk to Imani"
+
+msgid "tocar.Hablar_Sable"
+msgstr "Talk to Sable"
+
+msgid "tocar.Hablar_Teo"
+msgstr "Talk to Teo"
+
+msgid "tocar.Hablar_todos"
+msgstr "Talk to the others"
+
+msgid "tocar.nodo"
+msgstr "Examine the node"
+
+msgid "tocar.estela"
+msgstr "Read the stele"
+
+msgid "tocar.pieza"
+msgstr "Recover the ship part"
+
+msgid "tocar.sello"
+msgstr "Touch the seal"
+
+msgid "tocar.salida"
+msgstr "Return to the summit"
+
+msgid "tocar.piedra_zumba"
+msgstr "Listen to the humming stone"
+
+msgid "tocar.inscripción"
+msgstr "Read the inscription"
+
+msgid "tocar.piedra_Ola"
+msgstr "Touch the stone: Wave"
+
+msgid "tocar.piedra_Sol"
+msgstr "Touch the stone: Sun"
+
+msgid "tocar.piedra_Raíz"
+msgstr "Touch the stone: Root"
+
+msgid "tocar.diario"
+msgstr "Read the abandoned journal"
+
+msgid "dialogo.ayuda"
+msgstr "{seguir}: next · {atras}: close"
+
+msgid "consola.pantalla"
+msgstr "MERA\n> link active\n> hull: damaged\n> power: low\n> listening _"
+
+# --- Créditos (datos/creditos.json) ---
+
+msgid "menu.creditos"
+msgstr "Credits"
+
+msgid "creditos.animales"
+msgstr "Animals"
+
+msgid "creditos_info.animales"
+msgstr "Models from sketchfab.com/animalanimator, licensed under Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0). Changes: scale and rotation."
+
+msgid "creditos.personaje"
+msgstr "Character"
+
+msgid "creditos_info.personaje"
+msgstr "Body and animations from quaternius.com, free to use (CC0)."
+
+msgid "creditos.polyhaven"
+msgstr "Textures, furniture and skies"
+
+msgid "creditos_info.polyhaven"
+msgstr "From polyhaven.com, free to use (CC0)."
+
+msgid "creditos.sonidos"
+msgstr "Sounds"
+
+msgid "creditos_info.sonidos"
+msgstr "From kenney.nl and freesound.org, free to use (CC0). Some have been trimmed or had their volume adjusted."
+
+msgid "creditos.musica"
+msgstr "Placeholder music"
+
+msgid "creditos_info.musica"
+msgstr "Made with suno.com, on the free plan: for personal use only, not for sale."
+
+msgid "creditos.motor"
+msgstr "Game engine"
+
+msgid "creditos_info.motor"
+msgstr "Nhal is made with Godot, which is free to use (MIT license)."
+
+msgid "creditos.legal"
+msgstr "Legal notices"
+
+msgid "creditos_info.legal"
+msgstr "The licenses of Godot and its components, as published by their authors."
+
+# --- Jugar con amigos: conexión y nombres ---
+
+msgid "red.sin_conexion"
+msgstr "Couldn’t connect"
+
+msgid "red.cerrada"
+msgstr "The host has closed the game"
+
+msgid "red.no_admite"
+msgstr "You couldn’t get in. Make sure you all have the same version of the game"
+
+msgid "red.nadie"
+msgstr "Nobody is answering at that address"
+
+msgid "red.direccion_mal"
+msgstr "That address isn’t valid"
+
+msgid "red.no_abierta"
+msgstr "Couldn’t open the game to the network"
+
+msgid "red.recuperado"
+msgstr "You’ve got back what you were carrying"
+
+msgid "jugador.anfitrion"
+msgstr "Host"
+
+msgid "jugador.numero_1"
+msgstr "Player 1"
+
+msgid "jugador.numero_2"
+msgstr "Player 2"
+
+msgid "jugador.numero_3"
+msgstr "Player 3"
+
+msgid "jugador.numero_4"
+msgstr "Player 4"
+
+# --- Superdios: el martillo en llamas y todo sin fin ---
+
+msgid "obra.teclas_dios"
+msgstr "{piezas}: building menu · {rueda}: piece · {girar}: rotate · {material}: material\n{fuerte}: build · {golpe}: smash anything · {mejorar}: upgrade · {cambiar}: replace · {reparar}: repair · {construir}: put the hammer away"
+
+msgid "dios.nada"
+msgstr "There’s nothing there you can smash"
+
+msgid "mochila.todo"
+msgstr "Everything"
+
+msgid "mochila.ayuda_todo"
+msgstr "{pasar} or {arrastrar} to take anything from “Everything”: it never runs out. {segundo} on clothing: put it on. Whatever you leave in the last slot of “Everything”, the empty one, disappears. {tirar} drops the item you’re pointing at."
+
+# --- Superdios: pico y hacha; quién ha hecho el juego ---
+
+msgid "dios.pico"
+msgstr "Flaming pickaxe: one hit clears rocks and ore, or levels the ground"
+
+msgid "dios.hacha"
+msgstr "Flaming axe: kills and fells with a single hit"
+
+msgid "creditos.autor"
+msgstr "Game creator"
+
+msgid "creditos_info.autor"
+msgstr "Nhal, an original game."
